@@ -8835,6 +8835,14 @@
     "effects": []
   },
   {
+    "name": "Candy",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Candy Apple",
     "type": "",
     "crosses": "Blueberry x Pineapple",
@@ -35488,7 +35496,18 @@
     "name": "Nectarine Jelly",
     "type": "",
     "crosses": "Peach Panther x Govt. Oasis",
-    "terpenes": [],
+    "terpenes": [
+      "β-Caryophyllene",
+      "α-Humulene",
+      "δ-Limonene",
+      "α-Bisabolol",
+      "β-Myrcene",
+      "Linalool",
+      "β-Pinene",
+      "α-Pinene",
+      "Fenchol",
+      "Caryophyllene Oxide"
+    ],
     "flavors": [
       "Citrus",
       "Funk",
@@ -52581,6 +52600,14 @@
     "name": "Tropical Fresca",
     "type": "",
     "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Tropical Fumez",
+    "type": "",
+    "crosses": "Tropicanna Cookies x Candy Fumez",
     "terpenes": [],
     "flavors": [],
     "effects": []
