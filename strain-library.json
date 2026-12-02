@@ -46346,6 +46346,30 @@
     "effects": []
   },
   {
+    "name": "Skunk Gas",
+    "type": "",
+    "crosses": "Green Lantern x Double OG x Long Valley Royal Kush Skunk",
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Humulene",
+      "Linalool"
+    ],
+    "flavors": [
+      "Heavy Fuel",
+      "Dank Skunk",
+      "Spicy-Herbal",
+      "Subtle Citrus",
+      "Menthol"
+    ],
+    "effects": [
+      "Happy",
+      "Stoney",
+      "Relaxing",
+      "Unwinding"
+    ]
+  },
+  {
     "name": "skunk haze",
     "type": "Hybrid",
     "crosses": "Skunk x Haze",
