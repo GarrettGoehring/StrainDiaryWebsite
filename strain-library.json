@@ -12406,6 +12406,35 @@
     "effects": []
   },
   {
+    "name": "Creamosa",
+    "type": "",
+    "crosses": "",
+    "terpenes": [
+      "β-Caryophyllene",
+      "β-Limonene",
+      "α-Humulene",
+      "α-Pinene",
+      "Linalool",
+      "β-Pinene",
+      "β-Ocimene",
+      "Guaiol",
+      "Trans-β-Farnesene",
+      "Terpineol",
+      "Myrcene",
+      "α-Bisabolol",
+      "Fenchol",
+      "Camphene",
+      "Nerolidol",
+      "Fenchone",
+      "Borneol",
+      "Terpinolene",
+      "Citronellol",
+      "Sabinene"
+    ],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Crème de la Crème",
     "type": "",
     "crosses": "",
@@ -35633,10 +35662,7 @@
       "Citronellol",
       "Geraniol",
       "Sabinene",
-      "β-Ocimene",
-      "Beta-Pinene",
-      "Trans-Beta-Farnesene",
-      "Alpha-Pinene"
+      "β-Ocimene"
     ],
     "flavors": [
       "Floral",

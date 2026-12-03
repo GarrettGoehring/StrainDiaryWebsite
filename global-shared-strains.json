@@ -1,5 +1,71 @@
 [
   {
+    "name": "Mashup",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "63%",
+    "rating": 7,
+    "flavors": [
+      "Bread",
+      "Earthy",
+      "Gas",
+      "Spice"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-03T02:37:14.076Z"
+  },
+  {
+    "name": "Neon Panther",
+    "brand": "Moon Valley Cannabis",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "68%",
+    "rating": 9,
+    "flavors": [
+      "Floral",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Linalool",
+      "β-Caryophyllene",
+      "Myrcene",
+      "β-Pinene",
+      "Trans-β-Farnesene",
+      "α-Humulene",
+      "Fenchol",
+      "Terpineol",
+      "α-Pinene",
+      "Nerolidol",
+      "Valencene",
+      "α-Bisabolol",
+      "Camphene",
+      "Borneol",
+      "Fenchone",
+      "Terpinolene",
+      "Citronellol",
+      "Geraniol",
+      "Sabinene",
+      "β-Ocimene"
+    ],
+    "effects": [
+      "Calm",
+      "Creative",
+      "Focused",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-03T00:46:12.571Z"
+  },
+  {
     "name": "Mango Banana #9 + Mega Peaches",
     "brand": "710 Labs",
     "form": "Concentrate",
@@ -495,28 +561,6 @@
     "sharedAt": "2026-11-26T05:17:17.181Z"
   },
   {
-    "name": "Mashup",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "63%",
-    "rating": 7,
-    "flavors": [
-      "Bread",
-      "Earthy",
-      "Gas",
-      "Spice"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Happy",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-11-26T05:17:16.922Z"
-  },
-  {
     "name": "Vaso de Fruta",
     "brand": "Heritage Hash Co.",
     "form": "Concentrate",
@@ -953,50 +997,6 @@
       "Euphoric"
     ],
     "sharedAt": "2026-11-23T21:10:56.214Z"
-  },
-  {
-    "name": "Neon Panther",
-    "brand": "Moon Valley Cannabis",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "68%",
-    "rating": 9,
-    "flavors": [
-      "Floral",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Linalool",
-      "β-Caryophyllene",
-      "Myrcene",
-      "Beta-Pinene",
-      "Trans-Beta-Farnesene",
-      "α-Humulene",
-      "Fenchol",
-      "Terpineol",
-      "Alpha-Pinene",
-      "Nerolidol",
-      "Valencene",
-      "α-Bisabolol",
-      "Camphene",
-      "Borneol",
-      "Fenchone",
-      "Terpinolene",
-      "Citronellol",
-      "Geraniol",
-      "Sabinene",
-      "β-Ocimene"
-    ],
-    "effects": [
-      "Calm",
-      "Creative",
-      "Focused",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-11-23T21:10:52.040Z"
   },
   {
     "name": "Wakanda",
