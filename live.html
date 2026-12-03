@@ -1059,73 +1059,79 @@
         if (!ctx) throw new Error("Image export is unavailable.");
 
         const background = ctx.createLinearGradient(0, 0, 1080, 1920);
-        background.addColorStop(0, "#123b2a");
-        background.addColorStop(1, "#06150e");
+        background.addColorStop(0, "#173d2c");
+        background.addColorStop(.55, "#0b2118");
+        background.addColorStop(1, "#06130d");
         ctx.fillStyle = background;
         ctx.fillRect(0, 0, 1080, 1920);
-        let photoBottom = 0;
-        if (data.hasPhoto) {
-          const photo = document.getElementById("cup-photo");
-          if (!photo) throw new Error("Cup picture is unavailable.");
-          await photo.decode();
-          if (!photo.naturalWidth || !photo.naturalHeight) throw new Error("Cup picture is unavailable.");
-          const box = { x: 0, y: 0, w: 1080, h: 550 };
-          const ratio = Math.max(box.w / photo.naturalWidth, box.h / photo.naturalHeight);
-          const w = photo.naturalWidth * ratio, h = photo.naturalHeight * ratio;
-          ctx.drawImage(photo, box.x + (box.w - w) / 2, box.y + (box.h - h) / 2, w, h);
-          const shade = ctx.createLinearGradient(0, 230, 0, 600);
-          shade.addColorStop(0, "rgba(6,21,14,0)");
-          shade.addColorStop(1, "#0a2117");
-          ctx.fillStyle = shade;
-          ctx.fillRect(0, 225, 1080, 375);
-          photoBottom = 550;
-        }
-
-        function fitText(value, maxWidth, font) {
-          ctx.font = font;
+        ctx.textBaseline = "top";
+        function fitText(value, maxWidth) {
           let text = String(value || "");
           if (ctx.measureText(text).width <= maxWidth) return text;
           while (text.length && ctx.measureText(text + "…").width > maxWidth) text = text.slice(0, -1);
           return text + "…";
         }
-        ctx.textBaseline = "top";
-        ctx.fillStyle = "#80efaa";
-        ctx.font = "bold 31px system-ui, -apple-system, sans-serif";
-        ctx.fillText("STRAIN DIARY · FINAL RESULTS", 70, photoBottom ? 495 : 85);
-        ctx.fillStyle = "#f3fff5";
-        ctx.font = "bold 68px system-ui, -apple-system, sans-serif";
-        ctx.fillText(fitText(data.title, 940, ctx.font), 70, photoBottom ? 567 : 160);
-        ctx.fillStyle = "#a8c4b3";
-        ctx.font = "36px system-ui, -apple-system, sans-serif";
-        ctx.fillText(fitText(category + " · " + (ranked.length > 10 ? "Top 10" : "Leaderboard"), 940, ctx.font), 70, photoBottom ? 653 : 250);
-
-        const listTop = photoBottom ? 755 : 380;
-        const rowHeight = Math.min(112, Math.floor((1800 - listTop) / Math.min(ranked.length, 10)));
+        function line(x1, y, x2, color) {
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(x1, y);
+          ctx.lineTo(x2, y);
+          ctx.stroke();
+        }
+        ctx.fillStyle = "#86ecab";
+        ctx.font = "bold 26px system-ui, -apple-system, sans-serif";
+        ctx.fillText("STRAIN DIARY   /   COMPETITION RESULTS", 76, 175);
+        line(76, 224, 1004, "#396551");
+        if (data.hasPhoto) {
+          const photo = document.getElementById("cup-photo");
+          if (!photo) throw new Error("Cup picture is unavailable.");
+          await photo.decode();
+          if (!photo.naturalWidth || !photo.naturalHeight) throw new Error("Cup picture is unavailable.");
+          // Contain the whole image so an event logo or trophy is never cropped.
+          const box = { x: 76, y: 262, w: 928, h: 330 };
+          ctx.fillStyle = "#102c20";
+          ctx.fillRect(box.x, box.y, box.w, box.h);
+          const ratio = Math.min(box.w / photo.naturalWidth, box.h / photo.naturalHeight);
+          const w = photo.naturalWidth * ratio, h = photo.naturalHeight * ratio;
+          ctx.drawImage(photo, box.x + (box.w - w) / 2, box.y + (box.h - h) / 2, w, h);
+        }
+        const titleY = data.hasPhoto ? 626 : 310;
+        ctx.fillStyle = "#f2fff5";
+        ctx.font = "bold 65px Georgia, serif";
+        ctx.fillText(fitText(data.title, 928), 76, titleY);
+        ctx.fillStyle = "#93c5a7";
+        ctx.font = "bold 29px system-ui, -apple-system, sans-serif";
+        ctx.fillText(fitText(category.toUpperCase() + "  ·  " + (ranked.length > 10 ? "TOP 10" : "FINAL STANDINGS"), 928), 76, titleY + 92);
+        const listTop = data.hasPhoto ? 790 : 495;
+        const listBottom = 1670;
+        const rowHeight = Math.min(110, (listBottom - listTop) / Math.min(ranked.length, 10));
         ranked.slice(0, 10).forEach((entry, index) => {
           const y = listTop + index * rowHeight;
-          ctx.fillStyle = index < 3 ? ["#56431f", "#303c3d", "#47372e"][index] : "#143124";
-          ctx.beginPath();
-          ctx.roundRect(55, y, 970, rowHeight - 12, 18);
-          ctx.fill();
-          ctx.fillStyle = index < 3 ? ["#f6d26e", "#dce5e6", "#e9aa82"][index] : "#80efaa";
-          ctx.font = "bold 48px system-ui, -apple-system, sans-serif";
-          ctx.fillText(String(competitionPlace(ranked, index)), 82, y + 21);
-          ctx.fillStyle = "#f3fff5";
+          const place = competitionPlace(ranked, index);
+          const medal = { 1: "#f6d26e", 2: "#dce5e6", 3: "#e9aa82" }[place] || "#80efaa";
+          line(76, y, 1004, "#355748");
+          ctx.fillStyle = medal;
+          ctx.font = "bold 42px system-ui, -apple-system, sans-serif";
+          ctx.fillText(String(place).padStart(2, "0"), 82, y + 21);
           const label = category + " #" + (entry.catNumber ?? entry.number);
           const name = data.namesPublic && entry.name ? " · " + entry.name : "";
-          ctx.font = "bold 33px system-ui, -apple-system, sans-serif";
-          ctx.fillText(fitText(label + name, 690, ctx.font), 170, y + 23);
-          ctx.font = "bold 42px system-ui, -apple-system, sans-serif";
+          ctx.fillStyle = "#f3fff5";
+          ctx.font = "bold 31px system-ui, -apple-system, sans-serif";
+          ctx.fillText(fitText(label + name, 680), 172, y + 25);
           ctx.textAlign = "right";
-          ctx.fillText(entry.total.toFixed(1), 995, y + 19);
+          ctx.fillStyle = "#f3fff5";
+          ctx.font = "bold 40px system-ui, -apple-system, sans-serif";
+          ctx.fillText(entry.total.toFixed(1), 996, y + 20);
           ctx.textAlign = "left";
         });
+        line(76, 1710, 1004, "#396551");
         ctx.fillStyle = "#a8c4b3";
-        ctx.font = "28px system-ui, -apple-system, sans-serif";
-        ctx.fillText("See the full results at", 70, 1830);
+        ctx.font = "27px system-ui, -apple-system, sans-serif";
+        ctx.fillText("VIEW FULL RESULTS", 76, 1738);
         ctx.fillStyle = "#80efaa";
-        ctx.font = "bold 29px system-ui, -apple-system, sans-serif";
-        ctx.fillText("straindiary.com/live.html#" + code, 70, 1866);
+        ctx.font = "bold 28px system-ui, -apple-system, sans-serif";
+        ctx.fillText("straindiary.com/live.html#" + code, 76, 1778);
         const blob = await new Promise(resolve => canvas.toBlob(resolve, "image/png"));
         if (!blob) throw new Error("Image export failed.");
         return blob;
