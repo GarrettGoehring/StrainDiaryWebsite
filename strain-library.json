@@ -12408,7 +12408,7 @@
   {
     "name": "Creamosa",
     "type": "",
-    "crosses": "",
+    "crosses": "Ice Cream Cake x Mimosa",
     "terpenes": [
       "β-Caryophyllene",
       "β-Limonene",
@@ -36245,6 +36245,20 @@
     "crosses": "",
     "terpenes": [],
     "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "November Mashup",
+    "type": "",
+    "crosses": "Papaya + Toad Venom + Lemon Headz",
+    "terpenes": [],
+    "flavors": [
+      "Creamy Melon",
+      "Funk",
+      "Lemon",
+      "Papaya",
+      "Pine"
+    ],
     "effects": []
   },
   {
