@@ -30550,10 +30550,25 @@
   {
     "name": "Lemon Heads #4",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "crosses": "Lemon G x Face Off OG BX",
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Myrcene",
+      "Pinene",
+      "Terpinolene"
+    ],
+    "flavors": [
+      "Candy",
+      "Citrus",
+      "Hint Of Gas",
+      "Lemon"
+    ],
+    "effects": [
+      "Energetic",
+      "Relaxed",
+      "Uplifted"
+    ]
   },
   {
     "name": "Lemon Heads #4 x 710 Chem",
@@ -31314,6 +31329,29 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "lemonheads #4",
+    "type": "",
+    "crosses": "Lemon G x Face Off OG BX",
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Myrcene",
+      "Pinene",
+      "Terpinolene"
+    ],
+    "flavors": [
+      "Candy",
+      "Hint Of Gas",
+      "Lemon",
+      "Citrus"
+    ],
+    "effects": [
+      "Relaxed",
+      "Uplifted",
+      "Energetic"
+    ]
   },
   {
     "name": "lemonheadz",

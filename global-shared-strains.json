@@ -5,6 +5,26 @@
     "form": "Concentrate",
     "extractType": "Live Rosin",
     "type": "Hybrid",
+    "potency": "69%",
+    "rating": 9.200000000000001,
+    "flavors": [
+      "Creamy",
+      "Fruit",
+      "Gassy",
+      "Lemon",
+      "Melon",
+      "Sweet"
+    ],
+    "terpenes": [],
+    "effects": [],
+    "sharedAt": "2026-12-04T23:14:18.063Z"
+  },
+  {
+    "name": "Mashup",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
     "potency": "63%",
     "rating": 7,
     "flavors": [
@@ -219,26 +239,6 @@
       "Uplifted"
     ],
     "sharedAt": "2026-11-28T03:21:12.252Z"
-  },
-  {
-    "name": "Mashup",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "69%",
-    "rating": 9.200000000000001,
-    "flavors": [
-      "Creamy",
-      "Fruit",
-      "Gassy",
-      "Lemon",
-      "Melon",
-      "Sweet"
-    ],
-    "terpenes": [],
-    "effects": [],
-    "sharedAt": "2026-11-28T03:21:09.292Z"
   },
   {
     "name": "WhiteThorn Rose",
