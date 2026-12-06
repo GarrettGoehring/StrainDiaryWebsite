@@ -1,5 +1,115 @@
 [
   {
+    "name": "Wakanda",
+    "brand": "Ay Papi",
+    "form": "Concentrate",
+    "extractType": "Hash",
+    "type": "Sativa",
+    "potency": "64%",
+    "rating": 9,
+    "flavors": [
+      "Floral",
+      "Fruit",
+      "Funk",
+      "Herbal",
+      "Sour"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Creative",
+      "Energetic",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-06T20:09:35.534Z"
+  },
+  {
+    "name": "Mashup",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "63%",
+    "rating": 8,
+    "flavors": [
+      "Bread",
+      "Earthy",
+      "Gas",
+      "Spice"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-06T20:09:09.424Z"
+  },
+  {
+    "name": "Liferaft #44",
+    "brand": "Private stock",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "74%",
+    "rating": 8.200000000000001,
+    "flavors": [
+      "Earthy",
+      "Fruit Cocktail",
+      "Gassy"
+    ],
+    "terpenes": [
+      "Camphene",
+      "D-limonene",
+      "β myrcene",
+      "E-caryophyllene",
+      "Ocimenes",
+      "Alpha-pinene",
+      "Linalool",
+      "Beta pinene",
+      "Terpineol",
+      "Endo-Fenchyl Alcohol"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-06T19:46:39.662Z"
+  },
+  {
+    "name": "Blumosa",
+    "brand": "Rosin Tech Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "69%",
+    "rating": 7.300000000000001,
+    "flavors": [
+      "Berry",
+      "Blueberry",
+      "Citrus",
+      "Earthy",
+      "Grapefruit",
+      "Orange",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Linalool"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-06T16:22:19.970Z"
+  },
+  {
     "name": "Garlic juice #24",
     "brand": "Private stock",
     "form": "Concentrate",
@@ -330,28 +440,6 @@
     "terpenes": [],
     "effects": [],
     "sharedAt": "2026-12-05T08:46:53.210Z"
-  },
-  {
-    "name": "Mashup",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "63%",
-    "rating": 7,
-    "flavors": [
-      "Bread",
-      "Earthy",
-      "Gas",
-      "Spice"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Happy",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-12-03T02:37:14.076Z"
   },
   {
     "name": "Neon Panther",
@@ -1069,30 +1157,6 @@
       "Euphoric"
     ],
     "sharedAt": "2026-11-23T21:10:56.214Z"
-  },
-  {
-    "name": "Wakanda",
-    "brand": "Ay Papi",
-    "form": "Concentrate",
-    "extractType": "Hash",
-    "type": "Sativa",
-    "potency": "64%",
-    "rating": 8,
-    "flavors": [
-      "Floral",
-      "Fruit",
-      "Funk",
-      "Herbal",
-      "Sour"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Creative",
-      "Energetic",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-11-23T21:10:49.847Z"
   },
   {
     "name": "Gorilla Dosha",

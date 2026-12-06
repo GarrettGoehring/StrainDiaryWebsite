@@ -6922,11 +6922,29 @@
   },
   {
     "name": "Blumosa",
-    "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "type": "Hybrid",
+    "crosses": "Blue Cookies x Mimosa",
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Linalool"
+    ],
+    "flavors": [
+      "Berry",
+      "Blueberry",
+      "Citrus",
+      "Earthy",
+      "Grapefruit",
+      "Orange",
+      "Sweet",
+      "Tropical"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Relaxed",
+      "Uplifted"
+    ]
   },
   {
     "name": "Bluniverse #6",
@@ -31582,6 +31600,34 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Liferaft #44",
+    "type": "Sativa",
+    "crosses": "Castaway x Tahiti lime",
+    "terpenes": [
+      "Camphene",
+      "D-limonene",
+      "β myrcene",
+      "E-caryophyllene",
+      "Ocimenes",
+      "Alpha-pinene",
+      "Linalool",
+      "Beta pinene",
+      "Terpineol",
+      "Endo-Fenchyl Alcohol"
+    ],
+    "flavors": [
+      "Earthy",
+      "Fruit Cocktail",
+      "Gassy"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ]
   },
   {
     "name": "lifter",
