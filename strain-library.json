@@ -16238,12 +16238,42 @@
     "effects": []
   },
   {
+    "name": "Franco's Lemon Cheese",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Lemon"
+    ],
+    "effects": [
+      "Uplifted",
+      "Talkative"
+    ]
+  },
+  {
     "name": "frank",
     "type": "",
     "crosses": "",
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Freeze Cheese '89",
+    "type": "",
+    "crosses": "Friesland Indica 1989 x Big Buddha Cheese",
+    "terpenes": [],
+    "flavors": [
+      "Cheese",
+      "Skunk",
+      "Citrus",
+      "Hashish"
+    ],
+    "effects": [
+      "Relaxed",
+      "Couch-Lock",
+      "Body-Buzz"
+    ]
   },
   {
     "name": "Freeze Cup",
@@ -16275,12 +16305,58 @@
     ]
   },
   {
+    "name": "French Cookies",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Grape",
+      "Sweet",
+      "Cookie"
+    ],
+    "effects": [
+      "Euphoric",
+      "Happy"
+    ]
+  },
+  {
     "name": "French Crepe",
     "type": "",
     "crosses": "",
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Frencheese",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Cheese"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric",
+      "Happy",
+      "Talkative"
+    ]
+  },
+  {
+    "name": "Fresh Candy",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Caramel",
+      "Sweet",
+      "Candy"
+    ],
+    "effects": [
+      "Relaxed",
+      "Body-Buzz",
+      "Happy"
+    ]
   },
   {
     "name": "Fresh Squeez",
@@ -16321,6 +16397,20 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Frisian Dew",
+    "type": "",
+    "crosses": "Super Skunk x Purple Star",
+    "terpenes": [],
+    "flavors": [
+      "Mango",
+      "Pine"
+    ],
+    "effects": [
+      "Sleepy",
+      "Euphoric"
+    ]
   },
   {
     "name": "Frog Poison",
@@ -16439,12 +16529,45 @@
     ]
   },
   {
+    "name": "Frosted Gelato",
+    "type": "",
+    "crosses": "Brain Damage x Gelato 41",
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene"
+    ],
+    "flavors": [
+      "Creamy"
+    ],
+    "effects": [
+      "Euphoric",
+      "Uplifted",
+      "Energetic",
+      "Happy",
+      "Sleepy",
+      "Relaxed"
+    ]
+  },
+  {
     "name": "Frosted Grapes",
     "type": "",
     "crosses": "",
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Frosted Guava",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Sweet",
+      "Diesel"
+    ],
+    "effects": [
+      "Relaxed"
+    ]
   },
   {
     "name": "Frosted Onion",
@@ -22777,6 +22900,37 @@
     ]
   },
   {
+    "name": "Green Magic",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Sweet",
+      "Chocolate",
+      "Spicy"
+    ],
+    "effects": [
+      "Relaxed"
+    ]
+  },
+  {
+    "name": "Green Poison",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Sweet",
+      "Citrus"
+    ],
+    "effects": [
+      "Relaxed",
+      "Happy",
+      "Calming",
+      "Munchies",
+      "Couch-Lock"
+    ]
+  },
+  {
     "name": "green ribbon",
     "type": "Hybrid",
     "crosses": "Green Crack x Trainwreck x Afghanica x White Rhino",
@@ -22811,6 +22965,22 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Green-O-Matic",
+    "type": "",
+    "crosses": "Moroccan x White Dwarf x Lowryder",
+    "terpenes": [],
+    "flavors": [
+      "Lemon",
+      "Berry",
+      "Diesel"
+    ],
+    "effects": [
+      "Relaxed",
+      "Sleepy",
+      "Hungry"
+    ]
   },
   {
     "name": "Grenada",
@@ -23027,6 +23197,21 @@
     ]
   },
   {
+    "name": "Guava Berry Kush",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Guava",
+      "Berry",
+      "Kush"
+    ],
+    "effects": [
+      "Relaxed",
+      "Happy"
+    ]
+  },
+  {
     "name": "Guava Bomb",
     "type": "Hybrid",
     "crosses": "Grandi Guava x La Bomba",
@@ -23061,6 +23246,20 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Guava Chem",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Tropical",
+      "Diesel"
+    ],
+    "effects": [
+      "Sleepy",
+      "Creative"
+    ]
   },
   {
     "name": "Guava Cocktail",
@@ -23353,6 +23552,48 @@
     "effects": []
   },
   {
+    "name": "Guayaka",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Sweet"
+    ],
+    "effects": [
+      "Relaxed",
+      "Happy",
+      "Energetic"
+    ]
+  },
+  {
+    "name": "Guerrilla’s Gusto",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": [
+      "Relaxed",
+      "Sleepy",
+      "Happy"
+    ]
+  },
+  {
+    "name": "Guillotine",
+    "type": "",
+    "crosses": "ruderalis x NYC Diesel",
+    "terpenes": [],
+    "flavors": [
+      "Earthy",
+      "Diesel",
+      "Pungent",
+      "Citrus"
+    ],
+    "effects": [
+      "Relaxed",
+      "Focused"
+    ]
+  },
+  {
     "name": "Guilty Pleazure",
     "type": "",
     "crosses": "",
@@ -23608,6 +23849,24 @@
     ]
   },
   {
+    "name": "Gypsy Kush",
+    "type": "",
+    "crosses": "Black Domina x Afghani x Ginger Ale",
+    "terpenes": [],
+    "flavors": [
+      "Sweet",
+      "Flowery",
+      "Spicy"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric",
+      "Cerebral",
+      "Body-Buzz",
+      "Balanced"
+    ]
+  },
+  {
     "name": "HA OG",
     "type": "",
     "crosses": "",
@@ -23735,6 +23994,21 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Haoma",
+    "type": "",
+    "crosses": "Purps x Afghani",
+    "terpenes": [],
+    "flavors": [
+      "Sweet",
+      "Fruity"
+    ],
+    "effects": [
+      "Relaxed",
+      "Sociable",
+      "Calming"
+    ]
   },
   {
     "name": "Hardcore Chem",
@@ -32314,6 +32588,37 @@
     ]
   },
   {
+    "name": "Malawi",
+    "type": "",
+    "crosses": "Old Killer Malawi x 3rd generation New Malawi Killer",
+    "terpenes": [],
+    "flavors": [
+      "Woody",
+      "Lemon"
+    ],
+    "effects": [
+      "Relaxed",
+      "Sleepy"
+    ]
+  },
+  {
+    "name": "Malawi Gold",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Spicy",
+      "Earthy",
+      "Fresh"
+    ],
+    "effects": [
+      "Cerebral",
+      "Energetic",
+      "Uplifting",
+      "Euphoric"
+    ]
+  },
+  {
     "name": "Malibu Kush",
     "type": "",
     "crosses": "",
@@ -32635,6 +32940,19 @@
     "effects": []
   },
   {
+    "name": "Mango Sapphire",
+    "type": "",
+    "crosses": "OG Kush x Afghan",
+    "terpenes": [],
+    "flavors": [
+      "Sweet"
+    ],
+    "effects": [
+      "Relaxed",
+      "Sleepy"
+    ]
+  },
+  {
     "name": "mango sherbet",
     "type": "Hybrid",
     "crosses": "Sunset Sherbet x Mango",
@@ -32650,6 +32968,22 @@
     ],
     "effects": [
       "Relaxed",
+      "Happy",
+      "Uplifted"
+    ]
+  },
+  {
+    "name": "Mango Skunk",
+    "type": "",
+    "crosses": "Mango x Widow",
+    "terpenes": [],
+    "flavors": [
+      "Mango",
+      "Skunk",
+      "Tropical"
+    ],
+    "effects": [
+      "Euphoric",
       "Happy",
       "Uplifted"
     ]
@@ -32672,6 +33006,20 @@
       "Happy",
       "Relaxed",
       "Uplifted"
+    ]
+  },
+  {
+    "name": "Mango X Widow",
+    "type": "",
+    "crosses": "Mango x Widow",
+    "terpenes": [],
+    "flavors": [
+      "Tropical",
+      "Earthy"
+    ],
+    "effects": [
+      "Energetic",
+      "Creative"
     ]
   },
   {
@@ -32729,6 +33077,19 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Maple Leaf",
+    "type": "",
+    "crosses": "Mango x Widow",
+    "terpenes": [],
+    "flavors": [],
+    "effects": [
+      "Relaxed",
+      "Sleepy",
+      "Happy",
+      "Giggly"
+    ]
   },
   {
     "name": "Maple Limez",
@@ -32841,6 +33202,20 @@
       "Relaxed",
       "Happy",
       "Uplifted"
+    ]
+  },
+  {
+    "name": "Marionberry Kush",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Pineapple",
+      "Blueberry",
+      "Pine"
+    ],
+    "effects": [
+      "Happy"
     ]
   },
   {
@@ -46286,6 +46661,19 @@
     ]
   },
   {
+    "name": "Skunk XL",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Sweet"
+    ],
+    "effects": [
+      "Relaxed",
+      "Energetic"
+    ]
+  },
+  {
     "name": "skunkberry",
     "type": "Hybrid",
     "crosses": "Skunk x Blueberry",
@@ -46358,6 +46746,44 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Skyrocket",
+    "type": "",
+    "crosses": "Skywalker Saga x Grapefruit Superstar",
+    "terpenes": [],
+    "flavors": [
+      "Grapefruit",
+      "Grape",
+      "Citrus",
+      "Spicy",
+      "Diesel"
+    ],
+    "effects": [
+      "Relaxed",
+      "Happy",
+      "Uplifted"
+    ]
+  },
+  {
+    "name": "Skyscraper Kush",
+    "type": "",
+    "crosses": "707 Headband x Sin City Kush",
+    "terpenes": [],
+    "flavors": [
+      "Sweet",
+      "Diesel",
+      "Citrus",
+      "Herbal"
+    ],
+    "effects": [
+      "Relaxed",
+      "Happy",
+      "Strong",
+      "Couch-Lock",
+      "Calming",
+      "Lazy"
+    ]
   },
   {
     "name": "skywalker",
@@ -48641,6 +49067,21 @@
     ]
   },
   {
+    "name": "Sterling Haze",
+    "type": "",
+    "crosses": "Haze 1 x Northern Lights",
+    "terpenes": [],
+    "flavors": [
+      "Woody",
+      "Spicy"
+    ],
+    "effects": [
+      "Relaxed",
+      "Happy",
+      "Uplifted"
+    ]
+  },
+  {
     "name": "sticky buns",
     "type": "Hybrid",
     "crosses": "Cookies x Seed Junky Genetics collab",
@@ -48757,6 +49198,20 @@
     "effects": []
   },
   {
+    "name": "Strawberries And Cream",
+    "type": "",
+    "crosses": "Strawberry Cough x The White",
+    "terpenes": [],
+    "flavors": [
+      "Strawberry",
+      "Creamy"
+    ],
+    "effects": [
+      "Relaxed",
+      "Happy"
+    ]
+  },
+  {
     "name": "Strawberries and Creme",
     "type": "",
     "crosses": "",
@@ -48771,6 +49226,31 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Strawberry AKeil",
+    "type": "",
+    "crosses": "AK-47 x Bubble Gum",
+    "terpenes": [],
+    "flavors": [
+      "Strawberry"
+    ],
+    "effects": [
+      "Uplifted",
+      "Relaxed"
+    ]
+  },
+  {
+    "name": "Strawberry Amnesia",
+    "type": "",
+    "crosses": "Strawberry Cough x Amnesia",
+    "terpenes": [],
+    "flavors": [
+      "Strawberry"
+    ],
+    "effects": [
+      "Relaxed"
+    ]
   },
   {
     "name": "Strawberry Apple Killer",
@@ -49032,6 +49512,21 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Strawberry Glue",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Berry",
+      "Strawberry",
+      "Sweet",
+      "Creamy"
+    ],
+    "effects": [
+      "Relaxed"
+    ]
   },
   {
     "name": "strawberry guava",
@@ -49331,6 +49826,22 @@
     ]
   },
   {
+    "name": "Strawberry Skunk",
+    "type": "",
+    "crosses": "Super Star x Moroccan x Afghani",
+    "terpenes": [],
+    "flavors": [
+      "Strawberry",
+      "Fruity"
+    ],
+    "effects": [
+      "Relaxed",
+      "Cerebral",
+      "Strong",
+      "Body-Buzz"
+    ]
+  },
+  {
     "name": "Strawberry Sliders",
     "type": "",
     "crosses": "",
@@ -49345,6 +49856,52 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Strawberry Sorbet",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Strawberry",
+      "Creamy",
+      "Sweet",
+      "Candy",
+      "Citrus",
+      "Herbal"
+    ],
+    "effects": [
+      "Giggly"
+    ]
+  },
+  {
+    "name": "Strawberry Sour Diesel",
+    "type": "",
+    "crosses": "Strawberry Cough x Sour Diesel",
+    "terpenes": [],
+    "flavors": [
+      "Citrus",
+      "Lemon",
+      "Berry"
+    ],
+    "effects": [
+      "Uplifted"
+    ]
+  },
+  {
+    "name": "Strawberry Sour Haze",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Strawberry",
+      "Sour"
+    ],
+    "effects": [
+      "Relaxed",
+      "Happy",
+      "Uplifted"
+    ]
   },
   {
     "name": "Strawberry Split",
@@ -50245,6 +50802,20 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Super Silver Sour Diesel Haze",
+    "type": "",
+    "crosses": "Super Silver Haze x Sour Diesel",
+    "terpenes": [],
+    "flavors": [
+      "Citrus",
+      "Pine"
+    ],
+    "effects": [
+      "Uplifted",
+      "Energetic"
+    ]
   },
   {
     "name": "super skunk",

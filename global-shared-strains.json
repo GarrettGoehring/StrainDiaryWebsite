@@ -1,5 +1,75 @@
 [
   {
+    "name": "Garlic juice #24",
+    "brand": "Private stock",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "74%",
+    "rating": 8.8,
+    "flavors": [
+      "Citrus",
+      "Diesel",
+      "Garlic"
+    ],
+    "terpenes": [
+      "Alpha-Bisabolol",
+      "D-Limonene",
+      "Beta-Myrcene",
+      "Ocimenes",
+      "Guaiol"
+    ],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Happy",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-06T06:03:54.643Z"
+  },
+  {
+    "name": "Super boof",
+    "brand": "Ideal",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "75%",
+    "rating": 8.5,
+    "flavors": [
+      "Cherry",
+      "Citrus",
+      "Sweet"
+    ],
+    "terpenes": [
+      "β-Caryophyllene",
+      "d-Limonene"
+    ],
+    "effects": [
+      "Energetic",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-05T21:43:09.323Z"
+  },
+  {
+    "name": "Moroccan Peaches",
+    "brand": "",
+    "form": "Concentrate",
+    "extractType": "Fresh Press",
+    "type": "Sativa",
+    "potency": "70%",
+    "rating": 7,
+    "flavors": [],
+    "terpenes": [
+      "β-Caryophyllene",
+      "α-Humulene",
+      "α-Terpineol"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-05T21:43:09.051Z"
+  },
+  {
     "name": "Zakura",
     "brand": "Have Hash",
     "form": "Concentrate",
@@ -1048,34 +1118,6 @@
     "sharedAt": "2026-11-23T20:32:03.419Z"
   },
   {
-    "name": "Garlic juice #24",
-    "brand": "Private stock",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "74%",
-    "rating": 8.8,
-    "flavors": [
-      "Citrus",
-      "Diesel",
-      "Garlic"
-    ],
-    "terpenes": [
-      "Alpha-Bisabolol",
-      "D-Limonene",
-      "Beta-Myrcene",
-      "Ocimenes",
-      "Guaiol"
-    ],
-    "effects": [
-      "Calm",
-      "Focused",
-      "Happy",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-11-23T06:05:18.988Z"
-  },
-  {
     "name": "Scottis Cake",
     "brand": "CAM",
     "form": "Flower",
@@ -2115,31 +2157,6 @@
     "sharedAt": "2026-11-16T05:06:52.461Z"
   },
   {
-    "name": "Super boof",
-    "brand": "Ideal",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "75%",
-    "rating": 8.5,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Sweet"
-    ],
-    "terpenes": [
-      "β-Caryophyllene",
-      "d-Limonene"
-    ],
-    "effects": [
-      "Energetic",
-      "Happy",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-11-15T15:27:46.548Z"
-  },
-  {
     "name": "Super Boof",
     "brand": "Matrix: Fresh Press Rosin",
     "form": "Concentrate",
@@ -2185,23 +2202,6 @@
       "Uplifted"
     ],
     "sharedAt": "2026-11-13T05:55:07.107Z"
-  },
-  {
-    "name": "Moroccan Peaches",
-    "brand": "",
-    "form": "Concentrate",
-    "extractType": "Fresh Press",
-    "type": "Sativa",
-    "potency": "70%",
-    "rating": 7,
-    "flavors": [],
-    "terpenes": [
-      "β-Caryophyllene",
-      "α-Humulene",
-      "α-Terpineol"
-    ],
-    "effects": [],
-    "sharedAt": "2026-11-10T16:42:54.492Z"
   },
   {
     "name": "Tropicana Punch",
