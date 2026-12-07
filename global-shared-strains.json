@@ -1,5 +1,89 @@
 [
   {
+    "name": "Trop-Cherry x Honey Banana #33",
+    "brand": "Only Grow Organic",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "73%",
+    "rating": 8,
+    "flavors": [
+      "Banana",
+      "Candy",
+      "Fruit Punch",
+      "Funk",
+      "Rotten",
+      "Tropical"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-06T22:35:55.319Z"
+  },
+  {
+    "name": "Whitethorn Rose · The Bryantist",
+    "brand": "The Bryantist",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "68%",
+    "rating": 9.4,
+    "flavors": [
+      "Cherry",
+      "Citrus",
+      "Fruit Punch",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Myrcene",
+      "Caryophyllene"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-06T22:35:55.103Z"
+  },
+  {
+    "name": "Blumosa",
+    "brand": "Rosin Tech Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "69%",
+    "rating": 7.300000000000001,
+    "flavors": [
+      "Berry",
+      "Blueberry",
+      "Citrus",
+      "Earthy",
+      "Grapefruit",
+      "Orange",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Linalool"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-06T22:35:54.900Z"
+  },
+  {
     "name": "Wakanda",
     "brand": "Ay Papi",
     "form": "Concentrate",
@@ -77,37 +161,6 @@
       "Uplifted"
     ],
     "sharedAt": "2026-12-06T19:46:39.662Z"
-  },
-  {
-    "name": "Blumosa",
-    "brand": "Rosin Tech Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "69%",
-    "rating": 7.300000000000001,
-    "flavors": [
-      "Berry",
-      "Blueberry",
-      "Citrus",
-      "Earthy",
-      "Grapefruit",
-      "Orange",
-      "Sweet",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Linalool"
-    ],
-    "effects": [
-      "Creative",
-      "Focused",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-06T16:22:19.970Z"
   },
   {
     "name": "Garlic juice #24",
@@ -628,35 +681,6 @@
       "Giggly"
     ],
     "sharedAt": "2026-11-26T07:30:13.545Z"
-  },
-  {
-    "name": "Whitethorn Rose · The Bryantist",
-    "brand": "The Bryantist",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Sativa",
-    "potency": "68%",
-    "rating": 9.4,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Fruit Punch",
-      "Sweet",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Myrcene",
-      "Caryophyllene"
-    ],
-    "effects": [
-      "Creative",
-      "Focused",
-      "Happy",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-11-26T05:34:05.216Z"
   },
   {
     "name": "LMNO-Z · 710 Labs",
