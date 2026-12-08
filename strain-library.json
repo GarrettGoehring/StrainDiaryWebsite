@@ -12401,7 +12401,7 @@
   },
   {
     "name": "Creamosa",
-    "type": "",
+    "type": "Sativa",
     "crosses": "Ice Cream Cake x Mimosa",
     "terpenes": [
       "β-Caryophyllene",
@@ -12425,8 +12425,15 @@
       "Citronellol",
       "Sabinene"
     ],
-    "flavors": [],
-    "effects": []
+    "flavors": [
+      "Cake",
+      "Dough"
+    ],
+    "effects": [
+      "Calm",
+      "Relaxed",
+      "Uplifted"
+    ]
   },
   {
     "name": "Crème de la Crème",

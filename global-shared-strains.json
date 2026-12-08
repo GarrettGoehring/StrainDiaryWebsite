@@ -1,5 +1,70 @@
 [
   {
+    "name": "Trop-Cherry x Honey Banana #33",
+    "brand": "Only Grow Organic",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "73%",
+    "rating": 8,
+    "flavors": [
+      "Banana",
+      "Candy",
+      "Fruit Punch",
+      "Funk",
+      "Rotten",
+      "Tropical"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-08T16:12:19.671Z"
+  },
+  {
+    "name": "Creamosa",
+    "brand": "Have Hash",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "68%",
+    "rating": 6,
+    "flavors": [
+      "Cake",
+      "Dough"
+    ],
+    "terpenes": [
+      "β-Caryophyllene",
+      "β-Limonene",
+      "α-Humulene",
+      "α-Pinene",
+      "Linalool",
+      "β-Pinene",
+      "β-Ocimene",
+      "Guaiol",
+      "Trans-β-Farnesene",
+      "Terpineol",
+      "Myrcene",
+      "α-Bisabolol",
+      "Fenchol",
+      "Camphene",
+      "Nerolidol",
+      "Fenchone",
+      "Borneol",
+      "Terpinolene",
+      "Citronellol",
+      "Sabinene"
+    ],
+    "effects": [
+      "Calm",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-08T16:12:19.483Z"
+  },
+  {
     "name": "Orange Drip",
     "brand": "ColdFire",
     "form": "Concentrate",
@@ -547,30 +612,6 @@
     "terpenes": [],
     "effects": [],
     "sharedAt": "2026-12-07T20:21:10.703Z"
-  },
-  {
-    "name": "Trop-Cherry x Honey Banana #33",
-    "brand": "Only Grow Organic",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "73%",
-    "rating": 8,
-    "flavors": [
-      "Banana",
-      "Candy",
-      "Fruit Punch",
-      "Funk",
-      "Rotten",
-      "Tropical"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Focused",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-12-06T22:35:55.319Z"
   },
   {
     "name": "Whitethorn Rose · The Bryantist",
