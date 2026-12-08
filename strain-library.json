@@ -12616,7 +12616,8 @@
       "Fenchone",
       "Terpinolene",
       "β-Ocimene",
-      "α-Terpinene"
+      "α-Terpinene",
+      "γ-Terpinene"
     ],
     "flavors": [
       "Biscotti",
@@ -16309,7 +16310,24 @@
       "Fenchol",
       "Limonene",
       "β-Caryophyllene",
-      "Myrcene"
+      "Myrcene",
+      "Linalool",
+      "α-Humulene",
+      "Trans-β-Farnesene",
+      "α-Pinene",
+      "Terpineol",
+      "Guaiol",
+      "α-Bisabolol",
+      "β-Pinene",
+      "Nerolidol",
+      "Borneol",
+      "Camphene",
+      "Terpinolene",
+      "β-Ocimene",
+      "Fenchone",
+      "Citronellol",
+      "γ-Terpinene",
+      "α-Terpinene"
     ],
     "flavors": [
       "Citrus",
@@ -24210,6 +24228,14 @@
     "name": "Hashmelt OG",
     "type": "",
     "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Haus - WTTC - Live Rosin - 1g",
+    "type": "",
+    "crosses": "Papaya x Runtz #5",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -37415,7 +37441,10 @@
     "name": "Onion Rings",
     "type": "",
     "crosses": "",
-    "terpenes": [],
+    "terpenes": [
+      "α-Humulene",
+      "α-Terpineol"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -37695,7 +37724,9 @@
       "Terpinolene",
       "Fenchone",
       "β-Ocimene",
-      "Terpinene"
+      "Terpinene",
+      "Isopulegol",
+      "γ-Terpinene"
     ],
     "flavors": [
       "Citrus",
@@ -56173,7 +56204,8 @@
       "Terpinolene",
       "Geraniol",
       "Eucalyptol",
-      "Terpinene"
+      "Terpinene",
+      "γ-Terpinene"
     ],
     "flavors": [
       "Fruit",
