@@ -11423,6 +11423,14 @@
     ]
   },
   {
+    "name": "Citrus Cooler",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Citrus Daze",
     "type": "",
     "crosses": "",
@@ -49613,6 +49621,14 @@
     ]
   },
   {
+    "name": "Strawberry Goddess",
+    "type": "",
+    "crosses": "Strawberry Goddess + Yoga Goddess #69",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "strawberry guava",
     "type": "Hybrid",
     "crosses": "Papaya x Unknown",
@@ -50925,7 +50941,27 @@
     "name": "Super Sour",
     "type": "",
     "crosses": "",
-    "terpenes": [],
+    "terpenes": [
+      "β-Caryophyllene",
+      "β-Limonene",
+      "α-Humulene",
+      "Myrcene",
+      "Linalool",
+      "α-Bisabolol",
+      "Valencene",
+      "β-Pinene",
+      "Trans-β-Farnesene",
+      "Nerolidol",
+      "α-Pinene",
+      "Fenchol",
+      "Terpineol",
+      "Camphene",
+      "Borneol",
+      "Terpinolene",
+      "Fenchone",
+      "β-Ocimene",
+      "Citronellol"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -55711,6 +55747,14 @@
     "name": "Yogoz",
     "type": "",
     "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Yoshi",
+    "type": "",
+    "crosses": "Moonbow x Oishii",
     "terpenes": [],
     "flavors": [],
     "effects": []
