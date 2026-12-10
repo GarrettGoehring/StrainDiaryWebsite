@@ -1,5 +1,36 @@
 [
   {
+    "name": "Blumosa",
+    "brand": "Rosin Tech Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "69%",
+    "rating": 7.300000000000001,
+    "flavors": [
+      "Berry",
+      "Blueberry",
+      "Citrus",
+      "Earthy",
+      "Grapefruit",
+      "Orange",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Linalool"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-10T05:44:23.571Z"
+  },
+  {
     "name": "Trop-Cherry x Honey Banana #33",
     "brand": "Only Grow Organic",
     "form": "Concentrate",
@@ -21,7 +52,88 @@
       "Focused",
       "Relaxed"
     ],
-    "sharedAt": "2026-12-08T16:12:19.671Z"
+    "sharedAt": "2026-12-10T05:44:22.272Z"
+  },
+  {
+    "name": "Whitethorn Rose · The Bryantist",
+    "brand": "The Bryantist",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "68%",
+    "rating": 9.4,
+    "flavors": [
+      "Cherry",
+      "Citrus",
+      "Fruit Punch",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Myrcene",
+      "Caryophyllene"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-10T05:44:22.048Z"
+  },
+  {
+    "name": "Mashup",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "63%",
+    "rating": 8,
+    "flavors": [
+      "Bread",
+      "Earthy",
+      "Gas",
+      "Spice"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-10T05:44:19.800Z"
+  },
+  {
+    "name": "LMNO-Z · 710 Labs",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "64%",
+    "rating": 9.200000000000001,
+    "flavors": [
+      "Chemical",
+      "Citrus",
+      "Diesel",
+      "Earthy",
+      "Lemon",
+      "Pungent",
+      "Skunk"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Humulene"
+    ],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-10T05:44:18.343Z"
   },
   {
     "name": "Creamosa",
@@ -614,66 +726,6 @@
     "sharedAt": "2026-12-07T20:21:10.703Z"
   },
   {
-    "name": "Whitethorn Rose · The Bryantist",
-    "brand": "The Bryantist",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Sativa",
-    "potency": "68%",
-    "rating": 9.4,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Fruit Punch",
-      "Sweet",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Myrcene",
-      "Caryophyllene"
-    ],
-    "effects": [
-      "Creative",
-      "Focused",
-      "Happy",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-06T22:35:55.103Z"
-  },
-  {
-    "name": "Blumosa",
-    "brand": "Rosin Tech Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "69%",
-    "rating": 7.300000000000001,
-    "flavors": [
-      "Berry",
-      "Blueberry",
-      "Citrus",
-      "Earthy",
-      "Grapefruit",
-      "Orange",
-      "Sweet",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Linalool"
-    ],
-    "effects": [
-      "Creative",
-      "Focused",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-06T22:35:54.900Z"
-  },
-  {
     "name": "Wakanda",
     "brand": "Ay Papi",
     "form": "Concentrate",
@@ -696,28 +748,6 @@
       "Uplifted"
     ],
     "sharedAt": "2026-12-06T20:09:35.534Z"
-  },
-  {
-    "name": "Mashup",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "63%",
-    "rating": 8,
-    "flavors": [
-      "Bread",
-      "Earthy",
-      "Gas",
-      "Spice"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Happy",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-12-06T20:09:09.424Z"
   },
   {
     "name": "Liferaft #44",
@@ -1003,36 +1033,6 @@
       "Giggly"
     ],
     "sharedAt": "2026-11-26T07:30:13.545Z"
-  },
-  {
-    "name": "LMNO-Z · 710 Labs",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Sativa",
-    "potency": "64%",
-    "rating": 9.200000000000001,
-    "flavors": [
-      "Chemical",
-      "Citrus",
-      "Diesel",
-      "Earthy",
-      "Lemon",
-      "Pungent",
-      "Skunk"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Humulene"
-    ],
-    "effects": [
-      "Calm",
-      "Focused",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-11-26T05:17:17.378Z"
   },
   {
     "name": "Honey Banana Jam",
