@@ -106,6 +106,70 @@
         "https://recalls.cannabis.ca.gov/recalls/search-results?keyword=pesticide&recallType=All"
       ],
       "body": "Two jars can sit next to each other at a dispensary with very different prices. The cheaper one might be on promotion. The pricier one might come in nicer packaging. Neither price tells you who made the product, what the lab checked, or whether that particular batch was recalled. If you're comparing products, start with the retailer, the producer, and the batch. Then compare prices.\n\nWhat testing on a licensed shelf tells you\n\nIn California, products sold through licensed cannabis retailers are subject to testing requirements. A licensed lab tests a representative sample from a batch. That gives you information about the batch under the state's testing rules, including whether the sample met applicable limits. Labs test a sample, so a passing report can't tell you the condition of every individual package. Regulations and testing requirements also differ by jurisdiction.\n\nCalifornia's Department of Cannabis Control publishes recalls for products from the licensed market. That matters even if a product was bought from a shop you've trusted for years. If an official notice identifies a problem, the notice for the specific batch is the information to act on. Keep the original packaging so you have the identifiers handy.\n\nWhat a pesticide panel can miss\n\nCalifornia's required pesticide screen covers a defined list of chemicals. A passing result tells you how the sample did against the applicable rules for that list. If a pesticide is outside the required panel, the standard report may never say whether the lab looked for it. A missing result and a result marked “not detected” mean different things. The testing list and the rules about which pesticides growers can legally use are also separate.\n\nPymetrozine is a real example. In 2024, the Los Angeles Times and WeedWeek used expanded lab testing and reported finding pymetrozine in 16 products bought from licensed retailers. It was outside California's required panel at the time. The state's updated rules list pymetrozine on the expanded panel scheduled to take effect April 1, 2028. Those 2024 findings describe the products the reporters sampled and can't tell you how common the residue is across the whole market.\n\nWhat California recalls have identified\n\n• In 2024, California ordered recalls of specific vape and concentrate products over chlorfenapyr contamination.\n• In 2025, the state posted recalls of specific vape cartridges over daminozide and an infused pre-roll over paclobutrazol.\n• In 2026, the state posted a recall covering specific vape cartridges and integrated vaporizers over pyrethrins.\n\nThose recall examples involve substances already covered by California's testing rules. Together with the independent findings, they show two ways a shelf product can turn out to have a problem. A required test can miss an issue that is found later, and a routine panel can leave a chemical unmeasured from the start. Check any recall by the product and batch identifiers in the notice.\n\nShop by the brand's track record\n\nStart by verifying that the dispensary is licensed. Then look at how easy the brand makes it to find out what's in the package and where it came from. Check whether it identifies the producer or manufacturer, provides a batch number or other tracking identifier, and gives you a clear way to ask for the matching certificate of analysis, or COA. If the brand links to a report, match the identifier on the report to the one on the package. A report for the same strain from another run only tells you about that other batch.\n\nHow a brand handles a problem matters, too. Look for clear notices that say which batches are affected and what customers should do. A past recall is worth reading in context. The notice can tell you what was found, which products it applies to, and what action was taken. A brand's reputation can help you decide where to look first. The package in your hand still has its own batch number.\n\nA quick check before buying\n\n• Verify the retailer's license through your local cannabis regulator. In California, use the Department of Cannabis Control's license search.\n• Look for a clear product label, a readable batch or tracking number, and intact packaging.\n• Ask the shop or brand for the matching lab report. If the brand says it does expanded pesticide testing, ask which compounds were tested and whether the results match your batch. Save the batch number for your records.\n• Check the regulator's recall notices. Compare the exact identifiers when a notice lists a product that looks like yours.\n• If your product matches a recall, stop using it and follow the notice's instructions for return or disposal.\n\nA tight budget is a good reason to compare prices. A discounted product with a traceable batch and clear documentation can be easier to evaluate than a premium product with few answers. Give yourself a way to check who made it, which batch it came from, and what to do if a problem turns up. Then decide whether it fits your budget."
+    },
+    {
+      "id": "fresh-press-vs-cold-cure-sources-2026-12",
+      "replaces": "3718E658-710B-45DA-B9CE-F52D203F2DC1",
+      "sources": [
+        "Live Rosin Badder, 710 Labs — https://710labs.com/live-rosin-badder"
+      ]
+    },
+    {
+      "id": "why-cannabis-smells-skunky-sources-2026-12",
+      "replaces": "548B38D4-A64A-4827-BDDA-85206ACBF8AA",
+      "sources": [
+        "Oswald et al., Identification of a New Family of Prenylated Volatile Sulfur Compounds in Cannabis Revealed by Comprehensive Two-Dimensional Gas Chromatography, ACS Omega (2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC8638000/"
+      ]
+    },
+    {
+      "id": "dab-rig-vs-e-rig-sources-2026-12",
+      "replaces": "BCB4672F-71AF-45DA-8EAC-435719563C4A",
+      "sources": [
+        "Puffco App iOS Instructions for iPhones & iPads, Puffco — https://www.puffco.com/pages/path-browser-ios-instructions",
+        "Peak Pro Support, Settings & Help, Puffco — https://www.puffco.com/pages/the-peak-pro-support-page"
+      ]
+    },
+    {
+      "id": "proper-way-to-hit-a-cart-sources-2026-12",
+      "replaces": "47053A85-D6A0-4ED3-8789-7D6E9DE6D747",
+      "sources": [
+        "Meehan-Atrash et al., The influence of terpenes on the release of volatile organic compounds and active ingredients to cannabis vaping aerosols, RSC Advances (2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC8695911/",
+        "Oar et al., Thermography of cannabis extract vaporization cartridge heating coils in temperature- and voltage-controlled systems during a simulated human puff, PLOS ONE (2022) — https://doi.org/10.1371/journal.pone.0262265"
+      ]
+    },
+    {
+      "id": "entourage-effect-sources-2026-12",
+      "replaces": "98616023-4AC4-44E4-97EC-F038608CF657",
+      "sources": [
+        "André et al., The Entourage Effect in Cannabis Medicinal Products: A Comprehensive Review, Pharmaceuticals (2024) — https://www.mdpi.com/1424-8247/17/11/1543",
+        "Watts et al., Cannabis labelling is associated with genetic variation in terpene synthase genes, Nature Plants (2021) — https://www.nature.com/articles/s41477-021-01003-y",
+        "Russo, Taming THC: potential cannabis synergy and phytocannabinoid-terpenoid entourage effects, British Journal of Pharmacology (2011) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3165946/"
+      ]
+    },
+    {
+      "id": "distillate-bdt-vs-cdt-sources-2026-12",
+      "replaces": "2159EBA8-67D1-4AEC-90B7-42C81C0ABB4E",
+      "sources": [
+        "Guo et al., Major Constituents of Cannabis Vape Oil Liquid, Vapor and Aerosol in California Vape Oil Cartridge Samples, Frontiers in Chemistry (2021) — https://doi.org/10.3389/fchem.2021.694905",
+        "Meehan-Atrash et al., The influence of terpenes on the release of volatile organic compounds and active ingredients to cannabis vaping aerosols, RSC Advances (2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC8695911/"
+      ],
+      "note": "No study was found that directly compares botanical and cannabis-derived terpenes. These sources support the general points. They do not substantiate the “cheaper” or “fruitier” lines."
+    },
+    {
+      "id": "live-rosin-vs-live-resin-sources-2026-12",
+      "replaces": "CD23B152-3D93-4C43-864B-808379ECAB4E",
+      "sources": [
+        "Cal. Code Regs. tit. 4, § 15718, Residual Solvents and Processing Chemicals Testing, Cornell Law School LII — https://www.law.cornell.edu/regulations/california/4-CCR-15718"
+      ],
+      "note": "This supports the residual-solvent line. No peer-reviewed source was found for how rosin is pressed."
+    },
+    {
+      "id": "thca-vs-delta-9-thc-sources-2026-12",
+      "replaces": "98DA7DD6-C1B7-416F-A5ED-2583469A43C2",
+      "sources": [
+        "Wang et al., Decarboxylation Study of Acidic Cannabinoids: A Novel Approach Using Ultra-High-Performance Supercritical Fluid Chromatography/Photodiode Array-Mass Spectrometry, Cannabis and Cannabinoid Research (2016) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5549281/",
+        "7 CFR § 990.1 Definitions (hemp and total THC), eCFR — https://www.ecfr.gov/current/title-7/subtitle-B/chapter-IX/part-990/subpart-A/section-990.1"
+      ]
     }
   ]
 }
