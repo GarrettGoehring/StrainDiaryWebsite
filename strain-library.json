@@ -21092,6 +21092,18 @@
     "effects": []
   },
   {
+    "name": "Got",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Creamy",
+      "Gassy",
+      "Melon"
+    ],
+    "effects": []
+  },
+  {
     "name": "Gotti Beltz x Papaya Bomb",
     "type": "",
     "crosses": "",
@@ -39033,6 +39045,30 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Papaya Gnut",
+    "type": "",
+    "crosses": "Papaya Punch x G-Nut",
+    "terpenes": [
+      "Bisabolol",
+      "Guaiol",
+      "Fenchol"
+    ],
+    "flavors": [
+      "Tropical Fruit",
+      "Ripe Papaya",
+      "Cantaloupe Sweetness",
+      "Tangy Kiwi"
+    ],
+    "effects": [
+      "Uplifting",
+      "Cerebral",
+      "Happy",
+      "Creative",
+      "Energetic",
+      "Euphoric"
+    ]
   },
   {
     "name": "Papaya God",
