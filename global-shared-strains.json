@@ -1,5 +1,22 @@
 [
   {
+    "name": "Spring Training",
+    "brand": "Mountain Man Melts",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "77%",
+    "rating": 9.5,
+    "flavors": [
+      "Baseball",
+      "Chemical",
+      "Sweet"
+    ],
+    "terpenes": [],
+    "effects": [],
+    "sharedAt": "2026-12-12T07:02:41.628Z"
+  },
+  {
     "name": "Blumosa",
     "brand": "Rosin Tech Labs",
     "form": "Concentrate",
@@ -1644,23 +1661,6 @@
       "Giggly"
     ],
     "sharedAt": "2026-11-19T21:02:07.810Z"
-  },
-  {
-    "name": "Spring Training",
-    "brand": "Mountain Man Melts",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "77%",
-    "rating": 9.5,
-    "flavors": [
-      "Baseball",
-      "Chemical",
-      "Sweet"
-    ],
-    "terpenes": [],
-    "effects": [],
-    "sharedAt": "2026-11-19T21:02:04.975Z"
   },
   {
     "name": "Zimosa #2 + LunarZ",

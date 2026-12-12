@@ -1,5 +1,13 @@
 [
   {
+    "name": "0.7g 1pk Sativa Euphoria V2",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "10 Bandz",
     "type": "",
     "crosses": "",
@@ -13655,10 +13663,31 @@
   {
     "name": "Dolato #10",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "crosses": "Do-Si-Dos x Gelato #41",
+    "terpenes": [
+      "Caryophyllene",
+      "Myrcene",
+      "Limonene"
+    ],
+    "flavors": [
+      "Ammonia",
+      "Chocolate",
+      "Cookie",
+      "Creamy",
+      "Earthy",
+      "Funky",
+      "Gas",
+      "Mint",
+      "Pine",
+      "Sweet"
+    ],
+    "effects": [
+      "Calming",
+      "Deeply Relaxing",
+      "Euphoric",
+      "Sedating",
+      "Sleepy"
+    ]
   },
   {
     "name": "Dolato #10 x Biesel #1",
