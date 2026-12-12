@@ -7,6 +7,7 @@
   const pageSize=48;
   let strains=[];
   let detailedStrains=[];
+  let searchableStrains=[];
   let filtered=[];
   let shown=pageSize;
   let spotlightIndex=0;
@@ -53,7 +54,7 @@
   };
   const search=()=>{
     const query=clean(input?.value).toLowerCase();
-    filtered=query?strains.filter(item=>[item.name,item.type,item.crosses,...item.flavors,...item.terpenes,...item.effects].join(' ').toLowerCase().includes(query)):detailedStrains;
+    filtered=query?searchableStrains.filter(item=>[item.name,item.type,item.crosses,...item.flavors,...item.terpenes,...item.effects].join(' ').toLowerCase().includes(query)):detailedStrains;
     shown=pageSize;
     renderResults();
   };
@@ -70,6 +71,8 @@
       .then(data=>{
         strains=Array.isArray(data)?data:[];
         detailedStrains=strains.filter(hasProfileData);
+        const detailedSet=new Set(detailedStrains);
+        searchableStrains=[...detailedStrains,...strains.filter(item=>!detailedSet.has(item))];
         updateCountLabels(strains.length);
         if(!strains.length)throw new Error('empty catalog');
         loaded=true;
