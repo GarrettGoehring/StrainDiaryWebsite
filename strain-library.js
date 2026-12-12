@@ -6,6 +6,7 @@
   const more=document.getElementById('strain-load-more');
   const pageSize=48;
   let strains=[];
+  let detailedStrains=[];
   let filtered=[];
   let shown=pageSize;
   let spotlightIndex=0;
@@ -16,15 +17,26 @@
   const prefersReducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cap=value=>value ? value.replace(/\b\w/g,letter=>letter.toUpperCase()) : '';
   const clean=value=>String(value||'').trim();
+  const hasDetail=value=>typeof value==='string'&&Boolean(value.trim())&&!/^(unknown|n\/?a|none|not available|not listed|unspecified|other|[-—–]+)$/i.test(value.trim());
+  const detailValues=values=>Array.isArray(values)?values.filter(hasDetail):[];
+  const hasProfileData=item=>hasDetail(item.crosses)||[item.flavors,item.terpenes,item.effects].some(values=>detailValues(values).length);
+  const hasSharedData=item=>hasProfileData(item)||Number(item.rating)>0||[item.brand,item.form,item.extractType,item.type,item.potency].some(hasDetail);
   const escapeHTML=value=>String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const updateCountLabels=total=>document.querySelectorAll('[data-strain-count]').forEach(label=>{label.textContent=Number(total).toLocaleString();});
   const loadMetadata=()=>fetch('strain-library-meta.json',{cache:'no-cache'}).then(response=>response.ok?response.json():null).then(meta=>{if(meta?.total)updateCountLabels(meta.total);}).catch(()=>{});
   const renderSpotlight=()=>{
-    if(!card||!strains.length)return;
-    const item=strains[spotlightIndex%strains.length];
+    if(!card)return;
+    const item=detailedStrains[spotlightIndex%detailedStrains.length];
+    if(!item){
+      card.querySelector('.strain-feature-label').textContent='STRAIN LIBRARY';
+      card.querySelector('.strain-feature-name').textContent='Browse strain profiles';
+      return;
+    }
+    const details=[['Lineage',hasDetail(item.crosses)?item.crosses:''],['Flavors',detailValues(item.flavors).slice(0,3).join(', ')],['Terpenes',detailValues(item.terpenes).slice(0,3).join(', ')],['Common effects',detailValues(item.effects).slice(0,3).join(', ')]];
+    const [detailLabel,detail]=details.find(([,value])=>value);
     card.querySelector('.strain-feature-name').textContent=item.name;
     card.querySelector('.strain-feature-type').textContent=item.type ? cap(item.type)+' profile' : 'Strain profile';
-    card.querySelector('.strain-feature-crosses').textContent=item.crosses ? 'Lineage: '+item.crosses : 'Explore this strain profile';
+    card.querySelector('.strain-feature-crosses').textContent=detailLabel+': '+detail;
     card.setAttribute('aria-label','Explore '+item.name+' and search the strain library');
   };
   const tags=(label,items)=>{
@@ -36,19 +48,19 @@
     if(!list)return;
     const results=filtered.slice(0,shown);
     list.innerHTML=results.length?results.map(item=>'<article class="strain-result"><div class="strain-result-top"><h3>'+escapeHTML(item.name)+'</h3>'+(item.type?'<span class="strain-result-type">'+escapeHTML(cap(item.type))+'</span>':'')+'</div>'+(item.crosses?'<p class="strain-result-crosses">Lineage: '+escapeHTML(item.crosses)+'</p>':'')+tags('FLAVORS',item.flavors)+tags('TERPENES',item.terpenes)+tags('COMMON EFFECTS',item.effects)+'</article>').join(''):'<div class="strain-empty">No strains found. Try another name, flavor or terpene.</div>';
-    if(count)count.textContent=filtered.length===strains.length?strains.length.toLocaleString()+' profiles currently searchable here':filtered.length.toLocaleString()+' matching profiles here';
+    if(count)count.textContent=clean(input?.value)?filtered.length.toLocaleString()+' matching profiles here':'Browsing '+detailedStrains.length.toLocaleString()+' profiles with details · Search all '+strains.length.toLocaleString()+' profiles';
     if(more){more.hidden=shown>=filtered.length;more.textContent='Show more strains ('+Math.min(pageSize,filtered.length-shown)+' more)';}
   };
   const search=()=>{
     const query=clean(input?.value).toLowerCase();
-    filtered=query?strains.filter(item=>[item.name,item.type,item.crosses,...item.flavors,...item.terpenes,...item.effects].join(' ').toLowerCase().includes(query)):strains;
+    filtered=query?strains.filter(item=>[item.name,item.type,item.crosses,...item.flavors,...item.terpenes,...item.effects].join(' ').toLowerCase().includes(query)):detailedStrains;
     shown=pageSize;
     renderResults();
   };
   const stopTimer=()=>{if(timer){clearInterval(timer);timer=null;}};
   const startTimer=()=>{
-    if(!card||prefersReducedMotion||!spotlightVisible||document.hidden||timer||strains.length<2)return;
-    timer=window.setInterval(()=>{spotlightIndex=(spotlightIndex+1)%strains.length;renderSpotlight();},6500);
+    if(!card||prefersReducedMotion||!spotlightVisible||document.hidden||timer||detailedStrains.length<2)return;
+    timer=window.setInterval(()=>{spotlightIndex=(spotlightIndex+1)%detailedStrains.length;renderSpotlight();},6500);
   };
   const loadCatalog=()=>{
     if(loading||loaded)return;
@@ -57,12 +69,12 @@
       .then(response=>{if(!response.ok)throw new Error('catalog');return response.json();})
       .then(data=>{
         strains=Array.isArray(data)?data:[];
-        filtered=strains;
+        detailedStrains=strains.filter(hasProfileData);
         updateCountLabels(strains.length);
         if(!strains.length)throw new Error('empty catalog');
         loaded=true;
         if(count&&!list)count.textContent=strains.length.toLocaleString()+' strain profiles';
-        if(list)renderResults();
+        if(list)search();
         renderSpotlight();
         startTimer();
       })
@@ -120,7 +132,7 @@
     if(!globalList)return;
     fetch('global-shared-strains.json',{cache:'no-cache'})
       .then(response=>{if(!response.ok)throw new Error('global feed');return response.json();})
-      .then(data=>{globalItems=Array.isArray(data)?data:[];renderGlobal();})
+      .then(data=>{globalItems=Array.isArray(data)?data.filter(hasSharedData):[];renderGlobal();})
       .catch(()=>{
         if(globalCount)globalCount.textContent='Global feed temporarily unavailable';
         globalList.innerHTML='<div class="strain-empty">The Global feed could not load right now. Please try again later.</div>';
