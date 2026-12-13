@@ -49819,11 +49819,20 @@
   },
   {
     "name": "Strawberry Goddess",
-    "type": "",
+    "type": "Hybrid",
     "crosses": "Strawberry Goddess + Yoga Goddess #69",
     "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "flavors": [
+      "Floral",
+      "Strawberry",
+      "Sweet"
+    ],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Pain Relief",
+      "Relaxed"
+    ]
   },
   {
     "name": "strawberry guava",

@@ -1,124 +1,199 @@
 [
   {
-    "name": "Lemon Burger",
-    "brand": "Pistil Whip",
-    "form": "Flower",
-    "extractType": "",
-    "type": "Sativa",
-    "potency": "68%",
-    "rating": 9,
-    "flavors": [
-      "Bread",
-      "Dough",
-      "Lemon",
-      "Savory Funk"
-    ],
-    "terpenes": [
-      "Limonene",
-      "β-Caryophyllene",
-      "α-Humulene",
-      "Guaiol",
-      "β-Pinene",
-      "α-Bisabolol",
-      "α-Pinene",
-      "Fenchol",
-      "Linalool",
-      "α-Terpineol",
-      "Camphene",
-      "Borneol",
-      "Fenchone",
-      "β-Citronellol",
-      "β-Myrcene",
-      "Terpinolene"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-13T02:15:54.650Z"
-  },
-  {
-    "name": "Sour Ztraws",
-    "brand": "Baba Ku",
+    "name": "Bacio Gelato",
+    "brand": "Tesoro",
     "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Indica",
-    "potency": "82%",
-    "rating": 8.4,
+    "extractType": "Live Resin",
+    "type": "Hybrid",
+    "potency": "50%",
+    "rating": 8.5,
     "flavors": [
-      "Herbal",
+      "Berry",
+      "Earthy",
       "Sweet"
     ],
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Myrcene",
       "Linalool"
     ],
     "effects": [
-      "Calm",
-      "Pain Relief",
-      "Relaxed",
-      "Stoney"
-    ],
-    "sharedAt": "2026-12-12T22:07:46.953Z"
-  },
-  {
-    "name": "Whitethorn Rose · The Bryantist",
-    "brand": "The Bryantist",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "68%",
-    "rating": 9.4,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Fruit Punch",
-      "Sweet",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Myrcene",
-      "Caryophyllene"
-    ],
-    "effects": [
-      "Creative",
-      "Focused",
       "Happy",
       "Relaxed",
-      "Uplifted"
+      "Sleepy",
+      "Aroused",
+      "Euphoric"
     ],
-    "sharedAt": "2026-12-12T21:46:44.644Z"
+    "sharedAt": "2026-12-13T20:36:17.552Z"
   },
   {
-    "name": "Blumosa",
-    "brand": "Rosin Tech Labs",
+    "name": "Guava Bomb",
+    "brand": "Hash Rosin Company",
     "form": "Concentrate",
     "extractType": "Live Rosin",
     "type": "Hybrid",
-    "potency": "69%",
-    "rating": 7.800000000000001,
+    "potency": "85%",
+    "rating": 9,
     "flavors": [
-      "Berry",
-      "Blueberry",
       "Citrus",
-      "Earthy",
-      "Grapefruit",
-      "Orange",
-      "Sweet",
+      "Gassy",
+      "Guava",
+      "Pepper",
       "Tropical"
     ],
     "terpenes": [
       "Caryophyllene",
+      "Myrcene",
+      "Limonene"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric",
+      "Happy",
+      "Uplifted",
+      "Energetic",
+      "Focused",
+      "Giggly",
+      "Calm",
+      "Body High"
+    ],
+    "sharedAt": "2026-12-13T20:36:12.766Z"
+  },
+  {
+    "name": "Nyc Diesel",
+    "brand": "WNC-CBD",
+    "form": "Concentrate",
+    "extractType": "Live Resin",
+    "type": "Hybrid",
+    "potency": "50%",
+    "rating": 9,
+    "flavors": [
+      "Citrus",
+      "Diesel",
+      "Lime"
+    ],
+    "terpenes": [
+      "Myrcene",
       "Limonene",
-      "Linalool"
+      "Caryophyllene"
+    ],
+    "effects": [
+      "Happy",
+      "Uplifted",
+      "Creative"
+    ],
+    "sharedAt": "2026-12-13T20:36:09.369Z"
+  },
+  {
+    "name": "New Money",
+    "brand": "Tesoro",
+    "form": "Concentrate",
+    "extractType": "Cured Live Resin",
+    "type": "Hybrid",
+    "potency": "90%",
+    "rating": 9,
+    "flavors": [
+      "Apple",
+      "Blue Cheese",
+      "Blueberry",
+      "Chemical",
+      "Diesel"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene"
     ],
     "effects": [
       "Creative",
+      "Energetic",
       "Focused",
       "Relaxed",
-      "Uplifted"
+      "Talkative",
+      "Euphoric"
     ],
-    "sharedAt": "2026-12-12T21:40:49.630Z"
+    "sharedAt": "2026-12-13T20:36:05.974Z"
+  },
+  {
+    "name": "Slapz",
+    "brand": "Tesoro",
+    "form": "Concentrate",
+    "extractType": "Cured Live Resin",
+    "type": "Indica",
+    "potency": "85%",
+    "rating": 9.5,
+    "flavors": [
+      "Ammonia",
+      "Apricot",
+      "Chemical",
+      "Diesel",
+      "Earthy",
+      "Pungent",
+      "Skunk",
+      "Sweet",
+      "Tree fruit"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene"
+    ],
+    "effects": [
+      "Hungry",
+      "Relaxed",
+      "Sleepy",
+      "Talkative",
+      "Aroused",
+      "Euphoric",
+      "Giggly"
+    ],
+    "sharedAt": "2026-12-13T20:36:01.744Z"
+  },
+  {
+    "name": "Strawberry Goddess",
+    "brand": "Only Grow Organic",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "72%",
+    "rating": 8.200000000000001,
+    "flavors": [
+      "Floral",
+      "Strawberry",
+      "Sweet"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Pain Relief",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-13T20:04:51.964Z"
+  },
+  {
+    "name": "Trop-Cherry x Honey Banana #33",
+    "brand": "Only Grow Organic",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "73%",
+    "rating": 8,
+    "flavors": [
+      "Banana",
+      "Candy",
+      "Fruit Punch",
+      "Funk",
+      "Rotten",
+      "Tropical"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-13T20:00:00.949Z"
   },
   {
     "name": "Super Sour",
@@ -160,31 +235,155 @@
       "Happy",
       "Uplifted"
     ],
-    "sharedAt": "2026-12-12T21:40:41.022Z"
+    "sharedAt": "2026-12-13T20:00:00.736Z"
   },
   {
-    "name": "Trop-Cherry x Honey Banana #33",
-    "brand": "Only Grow Organic",
+    "name": "Lulu Lemonade",
+    "brand": "Baba Ku",
     "form": "Concentrate",
     "extractType": "Live Rosin",
     "type": "Hybrid",
-    "potency": "73%",
-    "rating": 8,
+    "potency": "80%",
+    "rating": 8.3,
     "flavors": [
-      "Banana",
-      "Candy",
-      "Fruit Punch",
-      "Funk",
-      "Rotten",
-      "Tropical"
+      "Citrus",
+      "Lemon",
+      "Sweet"
     ],
-    "terpenes": [],
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Myrcene",
+      "Humulene",
+      "Linalool"
+    ],
+    "effects": [
+      "Creative",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-13T20:00:00.507Z"
+  },
+  {
+    "name": "Sour Ztraws",
+    "brand": "Baba Ku",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "82%",
+    "rating": 8.4,
+    "flavors": [
+      "Herbal",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene",
+      "Linalool"
+    ],
     "effects": [
       "Calm",
-      "Focused",
-      "Relaxed"
+      "Pain Relief",
+      "Relaxed",
+      "Stoney"
     ],
-    "sharedAt": "2026-12-12T21:40:11.228Z"
+    "sharedAt": "2026-12-13T20:00:00.333Z"
+  },
+  {
+    "name": "Blumosa",
+    "brand": "Rosin Tech Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "69%",
+    "rating": 7.800000000000001,
+    "flavors": [
+      "Berry",
+      "Blueberry",
+      "Citrus",
+      "Earthy",
+      "Grapefruit",
+      "Orange",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Linalool"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-13T20:00:00.159Z"
+  },
+  {
+    "name": "Lemon Burger",
+    "brand": "Pistil Whip",
+    "form": "Flower",
+    "extractType": "",
+    "type": "Sativa",
+    "potency": "68%",
+    "rating": 9,
+    "flavors": [
+      "Bread",
+      "Dough",
+      "Lemon",
+      "Savory Funk"
+    ],
+    "terpenes": [
+      "Limonene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Guaiol",
+      "β-Pinene",
+      "α-Bisabolol",
+      "α-Pinene",
+      "Fenchol",
+      "Linalool",
+      "α-Terpineol",
+      "Camphene",
+      "Borneol",
+      "Fenchone",
+      "β-Citronellol",
+      "β-Myrcene",
+      "Terpinolene"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-13T02:15:54.650Z"
+  },
+  {
+    "name": "Whitethorn Rose · The Bryantist",
+    "brand": "The Bryantist",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "68%",
+    "rating": 9.4,
+    "flavors": [
+      "Cherry",
+      "Citrus",
+      "Fruit Punch",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Myrcene",
+      "Caryophyllene"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-12T21:46:44.644Z"
   },
   {
     "name": "Vaso de Fruta",
@@ -368,183 +567,6 @@
       "Happy"
     ],
     "sharedAt": "2026-12-12T20:42:26.999Z"
-  },
-  {
-    "name": "Bacio Gelato",
-    "brand": "Tesoro",
-    "form": "Concentrate",
-    "extractType": "Live Resin",
-    "type": "Hybrid",
-    "potency": "50%",
-    "rating": 8.5,
-    "flavors": [
-      "Berry",
-      "Earthy",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Linalool"
-    ],
-    "effects": [
-      "Happy",
-      "Relaxed",
-      "Sleepy",
-      "Aroused",
-      "Euphoric"
-    ],
-    "sharedAt": "2026-12-12T20:42:26.736Z"
-  },
-  {
-    "name": "Guava Bomb",
-    "brand": "Hash Rosin Company",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "85%",
-    "rating": 9,
-    "flavors": [
-      "Citrus",
-      "Gassy",
-      "Guava",
-      "Pepper",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Myrcene",
-      "Limonene"
-    ],
-    "effects": [
-      "Relaxed",
-      "Euphoric",
-      "Happy",
-      "Uplifted",
-      "Energetic",
-      "Focused",
-      "Giggly",
-      "Calm",
-      "Body High"
-    ],
-    "sharedAt": "2026-12-12T20:42:18.612Z"
-  },
-  {
-    "name": "Nyc Diesel",
-    "brand": "WNC-CBD",
-    "form": "Concentrate",
-    "extractType": "Live Resin",
-    "type": "Hybrid",
-    "potency": "50%",
-    "rating": 9,
-    "flavors": [
-      "Citrus",
-      "Diesel",
-      "Lime"
-    ],
-    "terpenes": [
-      "Myrcene",
-      "Limonene",
-      "Caryophyllene"
-    ],
-    "effects": [
-      "Happy",
-      "Uplifted",
-      "Creative"
-    ],
-    "sharedAt": "2026-12-12T20:42:16.353Z"
-  },
-  {
-    "name": "New Money",
-    "brand": "Tesoro",
-    "form": "Concentrate",
-    "extractType": "Cured Live Resin",
-    "type": "Hybrid",
-    "potency": "90%",
-    "rating": 9,
-    "flavors": [
-      "Apple",
-      "Blue Cheese",
-      "Blueberry",
-      "Chemical",
-      "Diesel"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Myrcene"
-    ],
-    "effects": [
-      "Creative",
-      "Energetic",
-      "Focused",
-      "Relaxed",
-      "Talkative",
-      "Euphoric"
-    ],
-    "sharedAt": "2026-12-12T20:42:13.775Z"
-  },
-  {
-    "name": "Slapz",
-    "brand": "Tesoro",
-    "form": "Concentrate",
-    "extractType": "Cured Live Resin",
-    "type": "Indica",
-    "potency": "85%",
-    "rating": 9.5,
-    "flavors": [
-      "Ammonia",
-      "Apricot",
-      "Chemical",
-      "Diesel",
-      "Earthy",
-      "Pungent",
-      "Skunk",
-      "Sweet",
-      "Tree fruit"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Myrcene"
-    ],
-    "effects": [
-      "Hungry",
-      "Relaxed",
-      "Sleepy",
-      "Talkative",
-      "Aroused",
-      "Euphoric",
-      "Giggly"
-    ],
-    "sharedAt": "2026-12-12T20:42:09.297Z"
-  },
-  {
-    "name": "Lulu Lemonade",
-    "brand": "Baba Ku",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "80%",
-    "rating": 8.3,
-    "flavors": [
-      "Citrus",
-      "Lemon",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Caryophyllene",
-      "Myrcene",
-      "Humulene",
-      "Linalool"
-    ],
-    "effects": [
-      "Creative",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-12T20:06:54.158Z"
   },
   {
     "name": "Peach Jolly + The Sweeties #7",
