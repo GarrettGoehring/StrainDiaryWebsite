@@ -19799,12 +19799,16 @@
     "flavors": [
       "Diesel",
       "Sweet",
-      "Citrus"
+      "Citrus",
+      "Strawberry",
+      "Spicy"
     ],
     "effects": [
       "Relaxed",
       "Sleepy",
-      "Calm"
+      "Calm",
+      "Couch-Lock",
+      "And Drowsiness"
     ]
   },
   {
@@ -24289,6 +24293,14 @@
     "effects": []
   },
   {
+    "name": "Haul",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Haus - WTTC - Live Rosin - 1g",
     "type": "",
     "crosses": "Papaya x Runtz #5",
@@ -25584,7 +25596,7 @@
   },
   {
     "name": "Honey Banana Jam",
-    "type": "Hybrid",
+    "type": "Indica",
     "crosses": "Honey Boo Boo x Banana OG",
     "terpenes": [
       "β-Myrcene",
@@ -30350,6 +30362,36 @@
     "effects": []
   },
   {
+    "name": "Lemon Burger",
+    "type": "Sativa",
+    "crosses": "Strawlemons x Double Burger",
+    "terpenes": [
+      "Limonene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "β-Myrcene",
+      "Guaiol",
+      "β-Pinene",
+      "α-Bisabolol",
+      "α-Pinene",
+      "Fenchol",
+      "Linalool",
+      "α-Terpineol",
+      "Camphene",
+      "Terpinolene",
+      "Borneol",
+      "Fenchone",
+      "β-Citronellol"
+    ],
+    "flavors": [
+      "Dough",
+      "Lemon",
+      "Savory Funk",
+      "Bread"
+    ],
+    "effects": []
+  },
+  {
     "name": "Lemon Buzz",
     "type": "",
     "crosses": "",
@@ -32171,11 +32213,25 @@
   },
   {
     "name": "Lulu Lemonade",
-    "type": "",
+    "type": "Hybrid",
     "crosses": "(Lemon Tree x Cream Smoothie) x (Sweet Retreat x Zkittlez)",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Myrcene",
+      "Humulene",
+      "Linalool"
+    ],
+    "flavors": [
+      "Citrus",
+      "Lemon",
+      "Sweet"
+    ],
+    "effects": [
+      "Creative",
+      "Happy",
+      "Uplifted"
+    ]
   },
   {
     "name": "Luma First Class Funk",
@@ -39082,7 +39138,21 @@
     "terpenes": [
       "Bisabolol",
       "Guaiol",
-      "Fenchol"
+      "Fenchol",
+      "β-Caryophyllene",
+      "Limonene",
+      "α-Humulene",
+      "α-Pinene",
+      "β-Myrcene",
+      "Linalool",
+      "α-Bisabolol",
+      "β-Pinene",
+      "α-Terpineol",
+      "Camphene",
+      "Borneol",
+      "Terpinolene",
+      "Fenchone",
+      "α-Terpinene"
     ],
     "flavors": [
       "Tropical Fruit",
@@ -48638,11 +48708,24 @@
   },
   {
     "name": "Sour Ztraws",
-    "type": "",
+    "type": "Indica",
     "crosses": "Sundae Driver x Runtz",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene",
+      "Linalool"
+    ],
+    "flavors": [
+      "Herbal",
+      "Sweet"
+    ],
+    "effects": [
+      "Calm",
+      "Pain Relief",
+      "Relaxed",
+      "Stoney"
+    ]
   },
   {
     "name": "Sourdough Loaf",
@@ -51053,7 +51136,7 @@
   },
   {
     "name": "Super Sour",
-    "type": "",
+    "type": "Hybrid",
     "crosses": "",
     "terpenes": [
       "β-Caryophyllene",
@@ -51076,8 +51159,17 @@
       "β-Ocimene",
       "Citronellol"
     ],
-    "flavors": [],
-    "effects": []
+    "flavors": [
+      "Earthy",
+      "Funk",
+      "Sour"
+    ],
+    "effects": [
+      "Calm",
+      "Creative",
+      "Happy",
+      "Uplifted"
+    ]
   },
   {
     "name": "Super Sour Diesel",
@@ -54186,7 +54278,7 @@
   },
   {
     "name": "Vaso de Fruta",
-    "type": "Hybrid",
+    "type": "Indica",
     "crosses": "",
     "terpenes": [
       "Myrcene",
@@ -55303,7 +55395,7 @@
   },
   {
     "name": "Whitethorn Rose · The Bryantist",
-    "type": "Sativa",
+    "type": "Hybrid",
     "crosses": "Paradise Punch x Lemon Og",
     "terpenes": [
       "Limonene",
