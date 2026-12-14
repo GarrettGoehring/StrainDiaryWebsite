@@ -31374,7 +31374,8 @@
     "flavors": [
       "Lemon",
       "Citrus",
-      "Diesel"
+      "Diesel",
+      "Bread"
     ],
     "effects": [
       "Happy",
@@ -32307,14 +32308,12 @@
   },
   {
     "name": "Lunarz",
-    "type": "Hybrid",
+    "type": "",
     "crosses": "Moonbow #112 x Planet Purple F2 #144",
     "terpenes": [],
     "flavors": [
       "Gas",
-      "Candy",
-      "Fruit",
-      "Melon"
+      "Candy"
     ],
     "effects": []
   },
@@ -56844,8 +56843,7 @@
     "flavors": [
       "Citrus",
       "Fruit",
-      "Sweet",
-      "Berry"
+      "Sweet"
     ],
     "effects": []
   },
