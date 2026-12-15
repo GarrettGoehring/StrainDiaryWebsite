@@ -124,7 +124,7 @@
   {
     "name": "36 Cakez #11",
     "type": "",
-    "crosses": "",
+    "crosses": "Runtz x Ice Cream Cake Infused",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -2360,7 +2360,10 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Linalool"
+      "Linalool",
+      "Myrcene",
+      "Humulene",
+      "Pinene"
     ],
     "flavors": [
       "Sweet",
@@ -2375,7 +2378,10 @@
       "Relaxed",
       "Sleepy",
       "Focused",
-      "Uplifted"
+      "Uplifted",
+      "Calming",
+      "Soothing",
+      "Uplifting"
     ]
   },
   {
@@ -11431,14 +11437,6 @@
     ]
   },
   {
-    "name": "Citrus Cooler",
-    "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
-  },
-  {
     "name": "Citrus Daze",
     "type": "",
     "crosses": "",
@@ -14693,12 +14691,30 @@
     "effects": []
   },
   {
-    "name": "Durban Margy x Nectarine Jelly",
+    "name": "Durban Margy X Nectarine Jelly",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "crosses": "DURBAN POISON: AFRICAN LANDRACE AND NECTARINE JELLY: PEACH PANTHER × GOVERNMINT OASIS",
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Terpinolene",
+      "Pinene",
+      "Myrcene",
+      "Humulene",
+      "Bisabolol",
+      "Linalool",
+      "Ocimene",
+      "Guaiol"
+    ],
+    "flavors": [
+      "Herbal",
+      "Earthy",
+      "Balanced"
+    ],
+    "effects": [
+      "Relaxed",
+      "Uplifted"
+    ]
   },
   {
     "name": "Durban Margy x Papaya Cake",
@@ -16066,6 +16082,28 @@
     "effects": []
   },
   {
+    "name": "Florida Grapes",
+    "type": "",
+    "crosses": "Island Punch x Super Buff",
+    "terpenes": [
+      "Myrcene",
+      "Caryophyllene",
+      "Limonene",
+      "Linalool"
+    ],
+    "flavors": [
+      "Citrus",
+      "Earthy",
+      "Grape",
+      "Sweet",
+      "Woody"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric"
+    ]
+  },
+  {
     "name": "florida kush",
     "type": "Hybrid",
     "crosses": "",
@@ -16648,6 +16686,14 @@
     "effects": [
       "Relaxed"
     ]
+  },
+  {
+    "name": "Frosted Melon",
+    "type": "",
+    "crosses": "Durban Margy x Nectarine Jell",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
   },
   {
     "name": "Frosted Onion",
@@ -18256,9 +18302,9 @@
     "effects": []
   },
   {
-    "name": "GARLIC STRAWGUAVA",
+    "name": "Garlic Strawguava",
     "type": "",
-    "crosses": "",
+    "crosses": "Cherry Lime x GMO",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -21125,18 +21171,6 @@
     "effects": []
   },
   {
-    "name": "Got",
-    "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [
-      "Creamy",
-      "Gassy",
-      "Melon"
-    ],
-    "effects": []
-  },
-  {
     "name": "Gotti Beltz x Papaya Bomb",
     "type": "",
     "crosses": "",
@@ -21527,6 +21561,14 @@
     "name": "GPZ",
     "type": "",
     "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "GPZ x Mimosa",
+    "type": "",
+    "crosses": "GPZ x Mimosa",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -31799,6 +31841,14 @@
     "effects": []
   },
   {
+    "name": "Lilikoi Cream",
+    "type": "",
+    "crosses": "GPZ x Mimosa",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "LilikoiZ #3",
     "type": "",
     "crosses": "",
@@ -32374,14 +32424,6 @@
     "effects": []
   },
   {
-    "name": "Maad Fruit",
-    "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
-  },
-  {
     "name": "mac",
     "type": "Hybrid",
     "crosses": "Alien Cookies x Colombian x Starfighter",
@@ -32503,14 +32545,6 @@
   },
   {
     "name": "Machiavelli Kush x Z",
-    "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
-  },
-  {
-    "name": "Mad Fruit",
     "type": "",
     "crosses": "",
     "terpenes": [],
@@ -42511,7 +42545,11 @@
     "name": "Pomelo Crunch",
     "type": "",
     "crosses": "Crunch Berries x Pomelo Punch",
-    "terpenes": [],
+    "terpenes": [
+      "Pinene",
+      "Caryophyllene",
+      "Humulene"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -44968,7 +45006,7 @@
   {
     "name": "Ridgeline Rose",
     "type": "",
-    "crosses": "",
+    "crosses": "Heavy Hitters x Huckleberry Farms Cannabinoid Profile",
     "terpenes": [
       "β-Caryophyllene",
       "Limonene",
@@ -44989,8 +45027,18 @@
       "α-Terpinene",
       "δ-Carene"
     ],
-    "flavors": [],
-    "effects": []
+    "flavors": [
+      "Rose",
+      "Red Fruit",
+      "Earth"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric",
+      "Uplifted",
+      "Creative",
+      "Focused"
+    ]
   },
   {
     "name": "Ridgeline Runtz",
@@ -51329,10 +51377,25 @@
   {
     "name": "Sweet Berry Wine",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "crosses": "Monkey Berries x Rick Jamez",
+    "terpenes": [
+      "Limonene",
+      "Myrcene",
+      "Caryophyllene",
+      "Pinene"
+    ],
+    "flavors": [
+      "Ripe Berries",
+      "Sweet Grape",
+      "Wine-Like Depth",
+      "Light Fruit Candy"
+    ],
+    "effects": [
+      "Uplifting",
+      "Euphoric Mental Lift",
+      "Calm",
+      "Relaxation"
+    ]
   },
   {
     "name": "Sweet Cakes BHO",
@@ -55969,9 +56032,25 @@
     "name": "Yoshi",
     "type": "",
     "crosses": "Moonbow x Oishii",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "terpenes": [
+      "Myrcene",
+      "Limonene",
+      "Caryophyllene",
+      "Linalool",
+      "Humulene"
+    ],
+    "flavors": [
+      "Citrus-And-Gas",
+      "Cracked Pepper",
+      "Savory Fuel/Diesel",
+      "Sweet",
+      "Sweet Candy/Sugary Dough",
+      "Tart Key Lime"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric"
+    ]
   },
   {
     "name": "Yuzu",
@@ -56623,6 +56702,14 @@
     "name": "Zegrass",
     "type": "",
     "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Zelato 33",
+    "type": "",
+    "crosses": "Bacio x G33z",
     "terpenes": [],
     "flavors": [],
     "effects": []

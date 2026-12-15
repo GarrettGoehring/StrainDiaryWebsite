@@ -1,5 +1,39 @@
 [
   {
+    "name": "Bacio Pancakes",
+    "brand": "Master Makers",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "87%",
+    "rating": 9.4,
+    "flavors": [
+      "Creamy",
+      "Gas",
+      "Maple",
+      "Pine",
+      "Piney",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene",
+      "Humulene",
+      "Linalool",
+      "Pinene"
+    ],
+    "effects": [
+      "Focused",
+      "Relaxed",
+      "Sleepy",
+      "Calming",
+      "Soothing",
+      "Uplifting"
+    ],
+    "sharedAt": "2026-12-15T07:28:27.972Z"
+  },
+  {
     "name": "Haul",
     "brand": "",
     "form": "__social_post_v1__",
@@ -1626,30 +1660,6 @@
       "Heady"
     ],
     "sharedAt": "2026-12-14T06:21:26.970Z"
-  },
-  {
-    "name": "Bacio Pancakes",
-    "brand": "Master Makers",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "87%",
-    "rating": 9.4,
-    "flavors": [
-      "Creamy",
-      "Gas",
-      "Maple",
-      "Piney"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Focused",
-      "Relaxed",
-      "Sleepy",
-      "Uplifted",
-      "Aroused"
-    ],
-    "sharedAt": "2026-12-14T06:21:26.238Z"
   },
   {
     "name": "Orange Drip",
