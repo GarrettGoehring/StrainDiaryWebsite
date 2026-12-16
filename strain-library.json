@@ -14327,6 +14327,31 @@
     "effects": []
   },
   {
+    "name": "Dulce De Banana Indica Or Sativa",
+    "type": "",
+    "crosses": "Gelato #25 x Modified Bananas",
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Myrcene",
+      "Linalool",
+      "Humulene"
+    ],
+    "flavors": [
+      "Sweet & Fruity: Ripe Banana, Tropical Fruit, Or Berry Sweetness",
+      "Creamy & Doughy: Dessert-Like Gelato/Cookie Creaminess Or Hints Of Vanilla",
+      "Earthy & Gassy: Skunky, Spicy, Or Fuel-Like Undertones On The Exhale"
+    ],
+    "effects": [
+      "Calming",
+      "Stress-Relieving",
+      "Full-Body Relaxation",
+      "Sedating",
+      "Tranquility",
+      "Uplifting"
+    ]
+  },
+  {
     "name": "Dulce De Creme",
     "type": "",
     "crosses": "",
@@ -17375,6 +17400,28 @@
     "effects": []
   },
   {
+    "name": "G-tank indica or sativa",
+    "type": "",
+    "crosses": "First Class Funk x Gush Mints",
+    "terpenes": [
+      "Limonene",
+      "Myrcene",
+      "Caryophyllene"
+    ],
+    "flavors": [
+      "Mint",
+      "Diesel",
+      "Gas",
+      "Funky",
+      "Sour"
+    ],
+    "effects": [
+      "Relaxed",
+      "Hungry",
+      "Munchies"
+    ]
+  },
+  {
     "name": "G.O.A.T Cheese",
     "type": "",
     "crosses": "",
@@ -17796,6 +17843,36 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Garlic Bread Indica Or Sativa",
+    "type": "",
+    "crosses": "GMO x Mendo Breath F2 * Classification: Indica-dominant hybrid * TH",
+    "terpenes": [
+      "Linalool",
+      "Myrcene",
+      "Caryophyllene",
+      "Limonene",
+      "Pinene"
+    ],
+    "flavors": [
+      "Savory Garlic",
+      "Earthy/Woody",
+      "Hints Of Diesel",
+      "Pepper/Spice",
+      "Butter",
+      "Sweet/Citrus"
+    ],
+    "effects": [
+      "Calm",
+      "Relaxed Body Feel",
+      "Mild Euphoria",
+      "Laid-Back Vibe",
+      "Heavier",
+      "Sedating",
+      "Sensation Behind The Eye",
+      "Relaxed State"
+    ]
   },
   {
     "name": "garlic breath",
@@ -30214,10 +30291,16 @@
   {
     "name": "Lazer Fuel",
     "type": "",
-    "crosses": "",
+    "crosses": "GARY PAYTON × FALCON 9",
     "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "flavors": [
+      "Gas",
+      "Mint",
+      "Mellow"
+    ],
+    "effects": [
+      "Relaxed"
+    ]
   },
   {
     "name": "LCG",
@@ -36284,12 +36367,12 @@
       "Diesel"
     ],
     "effects": [
-      "Creative",
-      "Energetic",
-      "Focused",
       "Relaxed",
-      "Talkative",
-      "Euphoric"
+      "Euphoric",
+      "Energetic",
+      "Creative",
+      "Focused",
+      "Talkative"
     ]
   },
   {
@@ -47180,13 +47263,13 @@
       "Tree fruit"
     ],
     "effects": [
-      "Hungry",
       "Relaxed",
-      "Sleepy",
-      "Talkative",
-      "Aroused",
       "Euphoric",
-      "Giggly"
+      "Sleepy",
+      "Hungry",
+      "Talkative",
+      "Giggly",
+      "Aroused"
     ]
   },
   {

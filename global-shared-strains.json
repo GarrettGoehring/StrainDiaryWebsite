@@ -1,5 +1,320 @@
 [
   {
+    "name": "Wakanda",
+    "brand": "Ay Papi",
+    "form": "Concentrate",
+    "extractType": "Hash",
+    "type": "Sativa",
+    "potency": "64%",
+    "rating": 9.3,
+    "flavors": [
+      "Floral",
+      "Fruit",
+      "Funk",
+      "Herbal",
+      "Sour"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Creative",
+      "Energetic",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-16T05:28:17.737Z"
+  },
+  {
+    "name": "Whitethorn Rose · The Bryantist",
+    "brand": "The Bryantist",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "68%",
+    "rating": 9.4,
+    "flavors": [
+      "Cherry",
+      "Citrus",
+      "Fruit Punch",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Myrcene",
+      "Caryophyllene"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-16T05:27:15.751Z"
+  },
+  {
+    "name": "Strawberry Goddess",
+    "brand": "Only Grow Organic",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "72%",
+    "rating": 8.200000000000001,
+    "flavors": [
+      "Floral",
+      "Strawberry",
+      "Sweet"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Pain Relief",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-16T05:18:15.433Z"
+  },
+  {
+    "name": "Lulu Lemonade",
+    "brand": "Baba Ku",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "80%",
+    "rating": 8.3,
+    "flavors": [
+      "Citrus",
+      "Lemon",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Myrcene",
+      "Humulene",
+      "Linalool"
+    ],
+    "effects": [
+      "Creative",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-16T05:18:15.079Z"
+  },
+  {
+    "name": "Sour Ztraws",
+    "brand": "Baba Ku",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "82%",
+    "rating": 8.4,
+    "flavors": [
+      "Herbal",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene",
+      "Linalool"
+    ],
+    "effects": [
+      "Calm",
+      "Pain Relief",
+      "Relaxed",
+      "Stoney"
+    ],
+    "sharedAt": "2026-12-16T05:18:14.850Z"
+  },
+  {
+    "name": "Liferaft #44",
+    "brand": "Private stock",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "74%",
+    "rating": 8.200000000000001,
+    "flavors": [
+      "Earthy",
+      "Fruit Cocktail",
+      "Gassy"
+    ],
+    "terpenes": [
+      "Camphene",
+      "D-limonene",
+      "β myrcene",
+      "E-caryophyllene",
+      "Ocimenes",
+      "Alpha-pinene",
+      "Linalool",
+      "Beta pinene",
+      "Terpineol",
+      "Endo-Fenchyl Alcohol"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-16T03:32:34.734Z"
+  },
+  {
+    "name": "Super boof",
+    "brand": "Ideal",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "75%",
+    "rating": 8.5,
+    "flavors": [
+      "Cherry",
+      "Citrus",
+      "Sweet"
+    ],
+    "terpenes": [
+      "β-Caryophyllene",
+      "d-Limonene"
+    ],
+    "effects": [
+      "Energetic",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-16T03:32:03.693Z"
+  },
+  {
+    "name": "Grapefruit",
+    "brand": "Matrix: Live Rosin Badder",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "74%",
+    "rating": 9.5,
+    "flavors": [
+      "Citrus",
+      "Grapefruit",
+      "Sweet"
+    ],
+    "terpenes": [
+      "β-Myrcene"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-16T03:31:53.564Z"
+  },
+  {
+    "name": "Super Boof",
+    "brand": "Matrix: Fresh Press Rosin",
+    "form": "Concentrate",
+    "extractType": "Fresh Press",
+    "type": "Hybrid",
+    "potency": "74%",
+    "rating": 9.5,
+    "flavors": [
+      "Cherry",
+      "Citrus",
+      "Sweet"
+    ],
+    "terpenes": [
+      "d-Limonene"
+    ],
+    "effects": [
+      "Energetic",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-16T03:31:52.389Z"
+  },
+  {
+    "name": "Moroccan Peaches",
+    "brand": "",
+    "form": "Concentrate",
+    "extractType": "Fresh Press",
+    "type": "Sativa",
+    "potency": "70%",
+    "rating": 7,
+    "flavors": [],
+    "terpenes": [
+      "β-Caryophyllene",
+      "α-Humulene",
+      "α-Terpineol"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-16T03:31:48.708Z"
+  },
+  {
+    "name": "New Money",
+    "brand": "Tesoro",
+    "form": "Concentrate",
+    "extractType": "Cured Live Resin",
+    "type": "Hybrid",
+    "potency": "90%",
+    "rating": 9,
+    "flavors": [
+      "Apple",
+      "Blue Cheese",
+      "Blueberry",
+      "Chemical",
+      "Diesel"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric",
+      "Energetic",
+      "Creative",
+      "Focused",
+      "Talkative"
+    ],
+    "sharedAt": "2026-12-15T20:40:50.498Z"
+  },
+  {
+    "name": "Slapz",
+    "brand": "Tesoro",
+    "form": "Concentrate",
+    "extractType": "Cured Live Resin",
+    "type": "Indica",
+    "potency": "85%",
+    "rating": 9.5,
+    "flavors": [
+      "Ammonia",
+      "Apricot",
+      "Chemical",
+      "Diesel",
+      "Earthy",
+      "Pungent",
+      "Skunk",
+      "Sweet",
+      "Tree fruit"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric",
+      "Sleepy",
+      "Hungry",
+      "Talkative",
+      "Giggly",
+      "Aroused"
+    ],
+    "sharedAt": "2026-12-15T20:40:48.080Z"
+  },
+  {
     "name": "Bacio Pancakes",
     "brand": "Master Makers",
     "form": "Concentrate",
@@ -1788,93 +2103,6 @@
     "sharedAt": "2026-12-13T20:36:09.369Z"
   },
   {
-    "name": "New Money",
-    "brand": "Tesoro",
-    "form": "Concentrate",
-    "extractType": "Cured Live Resin",
-    "type": "Hybrid",
-    "potency": "90%",
-    "rating": 9,
-    "flavors": [
-      "Apple",
-      "Blue Cheese",
-      "Blueberry",
-      "Chemical",
-      "Diesel"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Myrcene"
-    ],
-    "effects": [
-      "Creative",
-      "Energetic",
-      "Focused",
-      "Relaxed",
-      "Talkative",
-      "Euphoric"
-    ],
-    "sharedAt": "2026-12-13T20:36:05.974Z"
-  },
-  {
-    "name": "Slapz",
-    "brand": "Tesoro",
-    "form": "Concentrate",
-    "extractType": "Cured Live Resin",
-    "type": "Indica",
-    "potency": "85%",
-    "rating": 9.5,
-    "flavors": [
-      "Ammonia",
-      "Apricot",
-      "Chemical",
-      "Diesel",
-      "Earthy",
-      "Pungent",
-      "Skunk",
-      "Sweet",
-      "Tree fruit"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Myrcene"
-    ],
-    "effects": [
-      "Hungry",
-      "Relaxed",
-      "Sleepy",
-      "Talkative",
-      "Aroused",
-      "Euphoric",
-      "Giggly"
-    ],
-    "sharedAt": "2026-12-13T20:36:01.744Z"
-  },
-  {
-    "name": "Strawberry Goddess",
-    "brand": "Only Grow Organic",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "72%",
-    "rating": 8.200000000000001,
-    "flavors": [
-      "Floral",
-      "Strawberry",
-      "Sweet"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Happy",
-      "Pain Relief",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-12-13T20:04:51.964Z"
-  },
-  {
     "name": "Trop-Cherry x Honey Banana #33",
     "brand": "Only Grow Organic",
     "form": "Concentrate",
@@ -1941,59 +2169,6 @@
     "sharedAt": "2026-12-13T20:00:00.736Z"
   },
   {
-    "name": "Lulu Lemonade",
-    "brand": "Baba Ku",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "80%",
-    "rating": 8.3,
-    "flavors": [
-      "Citrus",
-      "Lemon",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Caryophyllene",
-      "Myrcene",
-      "Humulene",
-      "Linalool"
-    ],
-    "effects": [
-      "Creative",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-13T20:00:00.507Z"
-  },
-  {
-    "name": "Sour Ztraws",
-    "brand": "Baba Ku",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Indica",
-    "potency": "82%",
-    "rating": 8.4,
-    "flavors": [
-      "Herbal",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Myrcene",
-      "Linalool"
-    ],
-    "effects": [
-      "Calm",
-      "Pain Relief",
-      "Relaxed",
-      "Stoney"
-    ],
-    "sharedAt": "2026-12-13T20:00:00.333Z"
-  },
-  {
     "name": "Blumosa",
     "brand": "Rosin Tech Labs",
     "form": "Concentrate",
@@ -2023,35 +2198,6 @@
       "Uplifted"
     ],
     "sharedAt": "2026-12-13T20:00:00.159Z"
-  },
-  {
-    "name": "Whitethorn Rose · The Bryantist",
-    "brand": "The Bryantist",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "68%",
-    "rating": 9.4,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Fruit Punch",
-      "Sweet",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Myrcene",
-      "Caryophyllene"
-    ],
-    "effects": [
-      "Creative",
-      "Focused",
-      "Happy",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-12T21:46:44.644Z"
   },
   {
     "name": "Vaso de Fruta",
@@ -2260,63 +2406,6 @@
     "sharedAt": "2026-12-08T16:12:19.483Z"
   },
   {
-    "name": "Wakanda",
-    "brand": "Ay Papi",
-    "form": "Concentrate",
-    "extractType": "Hash",
-    "type": "Sativa",
-    "potency": "64%",
-    "rating": 9,
-    "flavors": [
-      "Floral",
-      "Fruit",
-      "Funk",
-      "Herbal",
-      "Sour"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Creative",
-      "Energetic",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-06T20:09:35.534Z"
-  },
-  {
-    "name": "Liferaft #44",
-    "brand": "Private stock",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Sativa",
-    "potency": "74%",
-    "rating": 8.200000000000001,
-    "flavors": [
-      "Earthy",
-      "Fruit Cocktail",
-      "Gassy"
-    ],
-    "terpenes": [
-      "Camphene",
-      "D-limonene",
-      "β myrcene",
-      "E-caryophyllene",
-      "Ocimenes",
-      "Alpha-pinene",
-      "Linalool",
-      "Beta pinene",
-      "Terpineol",
-      "Endo-Fenchyl Alcohol"
-    ],
-    "effects": [
-      "Energetic",
-      "Focused",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-06T19:46:39.662Z"
-  },
-  {
     "name": "Garlic juice #24",
     "brand": "Private stock",
     "form": "Concentrate",
@@ -2343,48 +2432,6 @@
       "Relaxed"
     ],
     "sharedAt": "2026-12-06T06:03:54.643Z"
-  },
-  {
-    "name": "Super boof",
-    "brand": "Ideal",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "75%",
-    "rating": 8.5,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Sweet"
-    ],
-    "terpenes": [
-      "β-Caryophyllene",
-      "d-Limonene"
-    ],
-    "effects": [
-      "Energetic",
-      "Happy",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-05T21:43:09.323Z"
-  },
-  {
-    "name": "Moroccan Peaches",
-    "brand": "",
-    "form": "Concentrate",
-    "extractType": "Fresh Press",
-    "type": "Sativa",
-    "potency": "70%",
-    "rating": 7,
-    "flavors": [],
-    "terpenes": [
-      "β-Caryophyllene",
-      "α-Humulene",
-      "α-Terpineol"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-05T21:43:09.051Z"
   },
   {
     "name": "Neon Panther",
@@ -2442,53 +2489,6 @@
     "terpenes": [],
     "effects": [],
     "sharedAt": "2026-11-18T21:06:45.008Z"
-  },
-  {
-    "name": "Super Boof",
-    "brand": "Matrix: Fresh Press Rosin",
-    "form": "Concentrate",
-    "extractType": "Fresh Press",
-    "type": "Hybrid",
-    "potency": "74%",
-    "rating": 9.5,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Sweet"
-    ],
-    "terpenes": [
-      "d-Limonene"
-    ],
-    "effects": [
-      "Energetic",
-      "Happy",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-11-13T08:06:59.301Z"
-  },
-  {
-    "name": "Grapefruit",
-    "brand": "Matrix: Live Rosin Badder",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Sativa",
-    "potency": "74%",
-    "rating": 9.5,
-    "flavors": [
-      "Citrus",
-      "Grapefruit",
-      "Sweet"
-    ],
-    "terpenes": [
-      "β-Myrcene"
-    ],
-    "effects": [
-      "Energetic",
-      "Focused",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-11-13T05:55:07.107Z"
   },
   {
     "name": "Tropicana Punch",
