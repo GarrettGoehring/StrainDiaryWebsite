@@ -2319,9 +2319,7 @@
     "effects": [
       "Relaxed",
       "Happy",
-      "Euphoric",
-      "Sleepy",
-      "Aroused"
+      "Euphoric"
     ]
   },
   {
@@ -14694,16 +14692,21 @@
   {
     "name": "Durban Margy",
     "type": "",
-    "crosses": "Durban Poison",
+    "crosses": "DURBAN POISON × FROZEN MARGY",
     "terpenes": [
       "Terpinolene",
       "Ocimene",
       "Limonene"
     ],
-    "flavors": [],
+    "flavors": [
+      "Gas",
+      "Citrus",
+      "Euphoric"
+    ],
     "effects": [
-      "Happy",
+      "Relaxed",
       "Euphoric",
+      "Uplifted",
       "Focused"
     ]
   },
@@ -15222,6 +15225,16 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "El Blunto Gold",
+    "type": "",
+    "crosses": "Durban Poison x Moroccan Peaches",
+    "terpenes": [],
+    "flavors": [],
+    "effects": [
+      "Relaxed"
+    ]
   },
   {
     "name": "el chapo og",
@@ -43199,6 +43212,16 @@
     "effects": []
   },
   {
+    "name": "Purple Carbonite",
+    "type": "",
+    "crosses": "Permanent Marker x Jealousy",
+    "terpenes": [],
+    "flavors": [],
+    "effects": [
+      "Relaxed"
+    ]
+  },
+  {
     "name": "purple champagne",
     "type": "Sativa",
     "crosses": "Granddaddy Purple x Pink Champagne",
@@ -44037,6 +44060,14 @@
     "name": "Purple Z",
     "type": "",
     "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Purplez by Mattole",
+    "type": "",
+    "crosses": "Purple Sangria x Purple Punch",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -50732,6 +50763,14 @@
     "effects": []
   },
   {
+    "name": "Sumatra Chocolate",
+    "type": "",
+    "crosses": "Bubba Kush x Garlic Mints",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Summer Sandia Stinger 5",
     "type": "",
     "crosses": "",
@@ -53462,6 +53501,14 @@
     "name": "Tropayamosa",
     "type": "",
     "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Tropic Peach",
+    "type": "",
+    "crosses": "Dragon Fruit x Trop Cherry",
     "terpenes": [],
     "flavors": [],
     "effects": []
