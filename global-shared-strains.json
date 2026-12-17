@@ -1,38 +1,174 @@
 [
   {
-    "name": "Slapz",
-    "brand": "Tesoro",
+    "name": "Trop Cherries Super Boof",
+    "brand": "ColdFire",
     "form": "Concentrate",
     "extractType": "Cured Live Resin",
-    "type": "Indica",
-    "potency": "85%",
-    "rating": 9.5,
+    "type": "Hybrid",
+    "potency": "72%",
+    "rating": 8.700000000000001,
     "flavors": [
-      "Ammonia",
-      "Apricot",
-      "Chemical",
-      "Diesel",
-      "Earthy",
-      "Pungent",
-      "Skunk",
-      "Sweet",
-      "Tree fruit"
+      "Cherry",
+      "Citrus",
+      "Lemon",
+      "Orange"
     ],
     "terpenes": [
-      "Caryophyllene",
       "Limonene",
-      "Myrcene"
+      "β-Caryophyllene",
+      "β-Myrcene",
+      "Linalool",
+      "α-Humulene",
+      "α-Bisabolol",
+      "β-Pinene",
+      "Trans-β-Farnesene",
+      "α-Pinene",
+      "Nerolidol",
+      "Fenchol",
+      "Terpineol",
+      "Camphene",
+      "Borneol",
+      "Terpinolene",
+      "β-Ocimene",
+      "Fenchone",
+      "Guaiol",
+      "Citronellol"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-17T05:20:35.976Z"
+  },
+  {
+    "name": "Crumpets",
+    "brand": "Jetty",
+    "form": "Pen",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "84%",
+    "rating": 9.200000000000001,
+    "flavors": [
+      "Biscotti",
+      "Cake",
+      "Lemon"
+    ],
+    "terpenes": [
+      "Limonene",
+      "β-Caryophyllene",
+      "β-Myrcene",
+      "α-Humulene",
+      "Linalool",
+      "β-Pinene",
+      "α-Pinene",
+      "Terpineol",
+      "Fenchol",
+      "Trans-β-Farnesene",
+      "α-Bisabolol",
+      "Camphene",
+      "Borneol",
+      "Geraniol",
+      "Fenchone",
+      "Terpinolene",
+      "γ-Terpinene",
+      "β-Ocimene",
+      "α-Terpinene"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-17T05:20:34.857Z"
+  },
+  {
+    "name": "OG Spritzer",
+    "brand": "Have Hash",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "62%",
+    "rating": 8.8,
+    "flavors": [
+      "Citrus",
+      "Creamy",
+      "Earthy",
+      "Gas",
+      "Pepper",
+      "Pine"
+    ],
+    "terpenes": [
+      "β-Caryophyllene",
+      "β-Limonene",
+      "α-Humulene",
+      "Linalool",
+      "Myrcene",
+      "β-Pinene",
+      "Trans-β-Farnesene",
+      "α-Bisabolol",
+      "α-Pinene",
+      "Terpineol",
+      "Fenchol",
+      "Guaiol",
+      "Nerolidol",
+      "β-Ocimene",
+      "Camphene",
+      "Geraniol",
+      "Borneol",
+      "Terpinolene",
+      "Fenchone",
+      "Citronellol",
+      "Eucalyptol"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-17T05:20:23.713Z"
+  },
+  {
+    "name": "Mashup",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "63%",
+    "rating": 8,
+    "flavors": [
+      "Bread",
+      "Earthy",
+      "Gas",
+      "Spice"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-17T03:09:57.326Z"
+  },
+  {
+    "name": "WhiteThorn Rose",
+    "brand": "Heavy Hitters",
+    "form": "Pen",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "76%",
+    "rating": 9.5,
+    "flavors": [
+      "Cherry",
+      "Citrus",
+      "Tropical"
+    ],
+    "terpenes": [
+      "β-Myrcene",
+      "α-Bisabolol",
+      "Caryophyllene Oxide",
+      "δ-Limonene",
+      "β-Pinene",
+      "Linalool",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "α-Pinene",
+      "Camphene"
     ],
     "effects": [
-      "Relaxed",
-      "Euphoric",
-      "Sleepy",
-      "Hungry",
-      "Talkative",
-      "Giggly",
-      "Aroused"
+      "Calm",
+      "Happy",
+      "Heady"
     ],
-    "sharedAt": "2026-12-16T20:51:06.128Z"
+    "sharedAt": "2026-12-17T00:18:29.839Z"
   },
   {
     "name": "Mango Banana #9 + Mega Peaches",
@@ -55,64 +191,74 @@
       "Caryophyllene"
     ],
     "effects": [],
-    "sharedAt": "2026-12-16T17:43:47.898Z"
+    "sharedAt": "2026-12-17T00:18:16.200Z"
   },
   {
-    "name": "Cranberry Spritzer",
-    "brand": "Have Hash",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "67%",
-    "rating": 8.6,
+    "name": "Lemon Burger",
+    "brand": "Pistil Whip",
+    "form": "Flower",
+    "extractType": "",
+    "type": "Sativa",
+    "potency": "68%",
+    "rating": 9,
     "flavors": [
-      "Berry",
-      "Creamy",
-      "Gas",
-      "Sour"
+      "Bread",
+      "Dough",
+      "Lemon",
+      "Savory Funk"
     ],
     "terpenes": [
       "Limonene",
-      "Caryophyllene",
-      "Humulene",
-      "Beta-Pinene",
-      "Bisabolol",
-      "Alpha-Pinene",
-      "Trans-Beta-Farnesene",
+      "β-Caryophyllene",
+      "α-Humulene",
       "Guaiol",
-      "Nerolidol",
+      "β-Pinene",
+      "α-Bisabolol",
+      "α-Pinene",
       "Fenchol",
-      "Terpineol",
-      "Ocimene",
-      "Camphene",
-      "Geraniol",
-      "Borneol",
-      "Myrcene",
-      "Terpinolene",
       "Linalool",
-      "Sabinene",
-      "Pinene"
+      "α-Terpineol",
+      "Camphene",
+      "Borneol",
+      "Fenchone",
+      "β-Citronellol",
+      "β-Myrcene",
+      "Terpinolene"
     ],
     "effects": [],
-    "sharedAt": "2026-12-16T17:43:45.773Z"
+    "sharedAt": "2026-12-16T23:47:36.833Z"
   },
   {
-    "name": "Nimbus Snacks",
-    "brand": "Holy Water",
-    "form": "Pen",
-    "extractType": "Live Resin",
-    "type": "Sativa",
-    "potency": "80%",
+    "name": "Orange Papaya",
+    "brand": "Pistil Whip",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "71%",
     "rating": 8.700000000000001,
     "flavors": [
       "Citrus",
-      "Earthy",
-      "Floral",
-      "Kushy"
+      "Orange",
+      "Papaya"
     ],
-    "terpenes": [],
+    "terpenes": [
+      "β-Caryophyllene",
+      "Limonene",
+      "α-Humulene",
+      "Linalool",
+      "β-Pinene",
+      "Guaiol",
+      "Fenchol",
+      "α-Pinene",
+      "α-Terpineol",
+      "Camphene",
+      "Borneol",
+      "Fenchone",
+      "β-Myrcene",
+      "Terpinolene"
+    ],
     "effects": [],
-    "sharedAt": "2026-12-16T17:43:45.577Z"
+    "sharedAt": "2026-12-16T23:47:21.498Z"
   },
   {
     "name": "Madison Zquared Garden #2 + Rainbow Beltz",
@@ -130,7 +276,28 @@
     ],
     "terpenes": [],
     "effects": [],
-    "sharedAt": "2026-12-16T17:43:42.518Z"
+    "sharedAt": "2026-12-16T23:47:02.847Z"
+  },
+  {
+    "name": "Rainbow Beltz",
+    "brand": "710 Labs",
+    "form": "Pen",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "84%",
+    "rating": 9.3,
+    "flavors": [
+      "Citrus",
+      "Fruity",
+      "Melon"
+    ],
+    "terpenes": [
+      "Linalool",
+      "Caryophyllene",
+      "Limonene"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-16T23:47:02.578Z"
   },
   {
     "name": "Paytons Pie #1",
@@ -152,7 +319,7 @@
       "Sleepy",
       "Uplifted"
     ],
-    "sharedAt": "2026-12-16T17:43:40.966Z"
+    "sharedAt": "2026-12-16T23:46:58.327Z"
   },
   {
     "name": "Red Diamond",
@@ -186,7 +353,59 @@
       "Terpinolene"
     ],
     "effects": [],
-    "sharedAt": "2026-12-16T17:43:40.782Z"
+    "sharedAt": "2026-12-16T23:46:57.311Z"
+  },
+  {
+    "name": "Peach Jolly + The Sweeties #7",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "60%",
+    "rating": 9.200000000000001,
+    "flavors": [
+      "Creamy",
+      "Gas",
+      "Tropical"
+    ],
+    "terpenes": [],
+    "effects": [],
+    "sharedAt": "2026-12-16T23:46:53.308Z"
+  },
+  {
+    "name": "Pink Pitaya",
+    "brand": "Pistil Whip",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "67%",
+    "rating": 8.8,
+    "flavors": [
+      "Dragon Fruit",
+      "Floral",
+      "Sweet"
+    ],
+    "terpenes": [
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Limonene",
+      "Linalool",
+      "α-Bisabolol",
+      "Guaiol",
+      "β-Pinene",
+      "Fenchol",
+      "α-Pinene",
+      "α-Terpineol",
+      "Camphene",
+      "β-Citronellol",
+      "Geraniol",
+      "Borneol",
+      "Fenchone",
+      "β-Myrcene",
+      "Terpinolene"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-16T23:46:52.030Z"
   },
   {
     "name": "Mashup",
@@ -206,61 +425,7 @@
     ],
     "terpenes": [],
     "effects": [],
-    "sharedAt": "2026-12-16T17:43:35.430Z"
-  },
-  {
-    "name": "WhiteThorn Rose",
-    "brand": "Quale",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "82%",
-    "rating": 9.600000000000001,
-    "flavors": [
-      "Citrus",
-      "Fruit Punch",
-      "Tropical",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Linalool",
-      "α-Pinene",
-      "β-Caryophyllene",
-      "Caryophyllene Oxide",
-      "δ-Limonene",
-      "α-Bisabolol",
-      "β-Pinene",
-      "Camphene",
-      "α-Humulene",
-      "β-Myrcene"
-    ],
-    "effects": [
-      "Creative",
-      "Hungry",
-      "Relaxed",
-      "Sleepy",
-      "Uplifted",
-      "Euphoric"
-    ],
-    "sharedAt": "2026-12-16T17:43:34.591Z"
-  },
-  {
-    "name": "Grease Bucket #9 + Gorilla Dosha #3",
-    "brand": "",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "50%",
-    "rating": 8.6,
-    "flavors": [
-      "Chemical",
-      "Gas",
-      "Glue",
-      "Pine"
-    ],
-    "terpenes": [],
-    "effects": [],
-    "sharedAt": "2026-12-16T17:43:33.598Z"
+    "sharedAt": "2026-12-16T23:46:49.401Z"
   },
   {
     "name": "Orange Drip",
@@ -300,7 +465,197 @@
       "γ-Terpinene"
     ],
     "effects": [],
-    "sharedAt": "2026-12-16T17:43:32.039Z"
+    "sharedAt": "2026-12-16T23:46:45.151Z"
+  },
+  {
+    "name": "Nimbus Snacks",
+    "brand": "Holy Water",
+    "form": "Pen",
+    "extractType": "Live Resin",
+    "type": "Sativa",
+    "potency": "80%",
+    "rating": 8.700000000000001,
+    "flavors": [
+      "Citrus",
+      "Earthy",
+      "Floral",
+      "Kushy"
+    ],
+    "terpenes": [],
+    "effects": [],
+    "sharedAt": "2026-12-16T22:41:39.964Z"
+  },
+  {
+    "name": "Cranberry Spritzer",
+    "brand": "Have Hash",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "67%",
+    "rating": 8.6,
+    "flavors": [
+      "Berry",
+      "Creamy",
+      "Gas",
+      "Sour"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Humulene",
+      "Beta-Pinene",
+      "Bisabolol",
+      "Alpha-Pinene",
+      "Trans-Beta-Farnesene",
+      "Guaiol",
+      "Nerolidol",
+      "Fenchol",
+      "Terpineol",
+      "Ocimene",
+      "Camphene",
+      "Geraniol",
+      "Borneol",
+      "Myrcene",
+      "Terpinolene",
+      "Linalool",
+      "Sabinene",
+      "Pinene"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-16T22:41:39.217Z"
+  },
+  {
+    "name": "WhiteThorn Rose",
+    "brand": "Quale",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "82%",
+    "rating": 9.600000000000001,
+    "flavors": [
+      "Citrus",
+      "Fruit Punch",
+      "Tropical",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Linalool",
+      "α-Pinene",
+      "β-Caryophyllene",
+      "Caryophyllene Oxide",
+      "δ-Limonene",
+      "α-Bisabolol",
+      "β-Pinene",
+      "Camphene",
+      "α-Humulene",
+      "β-Myrcene"
+    ],
+    "effects": [
+      "Creative",
+      "Hungry",
+      "Relaxed",
+      "Sleepy",
+      "Uplifted",
+      "Euphoric"
+    ],
+    "sharedAt": "2026-12-16T22:41:30.557Z"
+  },
+  {
+    "name": "Grease Bucket #9 + Gorilla Dosha #3",
+    "brand": "",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "50%",
+    "rating": 8.6,
+    "flavors": [
+      "Chemical",
+      "Gas",
+      "Glue",
+      "Pine"
+    ],
+    "terpenes": [],
+    "effects": [],
+    "sharedAt": "2026-12-16T22:41:29.043Z"
+  },
+  {
+    "name": "Neon Panther",
+    "brand": "Moon Valley Cannabis",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "68%",
+    "rating": 9,
+    "flavors": [
+      "Floral",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Linalool",
+      "β-Caryophyllene",
+      "Myrcene",
+      "β-Pinene",
+      "Trans-β-Farnesene",
+      "α-Humulene",
+      "Fenchol",
+      "Terpineol",
+      "α-Pinene",
+      "Nerolidol",
+      "Valencene",
+      "α-Bisabolol",
+      "Camphene",
+      "Borneol",
+      "Fenchone",
+      "Terpinolene",
+      "Citronellol",
+      "Geraniol",
+      "Sabinene",
+      "β-Ocimene"
+    ],
+    "effects": [
+      "Calm",
+      "Creative",
+      "Focused",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-16T21:31:30.653Z"
+  },
+  {
+    "name": "Slapz",
+    "brand": "Tesoro",
+    "form": "Concentrate",
+    "extractType": "Cured Live Resin",
+    "type": "Indica",
+    "potency": "85%",
+    "rating": 9.5,
+    "flavors": [
+      "Ammonia",
+      "Apricot",
+      "Chemical",
+      "Diesel",
+      "Earthy",
+      "Pungent",
+      "Skunk",
+      "Sweet",
+      "Tree fruit"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric",
+      "Sleepy",
+      "Hungry",
+      "Talkative",
+      "Giggly",
+      "Aroused"
+    ],
+    "sharedAt": "2026-12-16T20:51:06.128Z"
   },
   {
     "name": "Wakanda",
@@ -630,79 +985,6 @@
     "sharedAt": "2026-12-14T06:26:06.123Z"
   },
   {
-    "name": "Lemon Burger",
-    "brand": "Pistil Whip",
-    "form": "Flower",
-    "extractType": "",
-    "type": "Sativa",
-    "potency": "68%",
-    "rating": 9,
-    "flavors": [
-      "Bread",
-      "Dough",
-      "Lemon",
-      "Savory Funk"
-    ],
-    "terpenes": [
-      "Limonene",
-      "β-Caryophyllene",
-      "α-Humulene",
-      "Guaiol",
-      "β-Pinene",
-      "α-Bisabolol",
-      "α-Pinene",
-      "Fenchol",
-      "Linalool",
-      "α-Terpineol",
-      "Camphene",
-      "Borneol",
-      "Fenchone",
-      "β-Citronellol",
-      "β-Myrcene",
-      "Terpinolene"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-14T06:24:08.676Z"
-  },
-  {
-    "name": "Trop Cherries Super Boof",
-    "brand": "ColdFire",
-    "form": "Concentrate",
-    "extractType": "Cured Live Resin",
-    "type": "Hybrid",
-    "potency": "72%",
-    "rating": 8.700000000000001,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Lemon",
-      "Orange"
-    ],
-    "terpenes": [
-      "Limonene",
-      "β-Caryophyllene",
-      "β-Myrcene",
-      "Linalool",
-      "α-Humulene",
-      "α-Bisabolol",
-      "β-Pinene",
-      "Trans-β-Farnesene",
-      "α-Pinene",
-      "Nerolidol",
-      "Fenchol",
-      "Terpineol",
-      "Camphene",
-      "Borneol",
-      "Terpinolene",
-      "β-Ocimene",
-      "Fenchone",
-      "Guaiol",
-      "Citronellol"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-14T06:24:07.285Z"
-  },
-  {
     "name": "Sour Gorilla Dog",
     "brand": "",
     "form": "Concentrate",
@@ -1021,85 +1303,6 @@
       "Giggly"
     ],
     "sharedAt": "2026-12-14T06:23:55.407Z"
-  },
-  {
-    "name": "Crumpets",
-    "brand": "Jetty",
-    "form": "Pen",
-    "extractType": "Live Rosin",
-    "type": "Indica",
-    "potency": "84%",
-    "rating": 9.200000000000001,
-    "flavors": [
-      "Biscotti",
-      "Cake",
-      "Lemon"
-    ],
-    "terpenes": [
-      "Limonene",
-      "β-Caryophyllene",
-      "β-Myrcene",
-      "α-Humulene",
-      "Linalool",
-      "β-Pinene",
-      "α-Pinene",
-      "Terpineol",
-      "Fenchol",
-      "Trans-β-Farnesene",
-      "α-Bisabolol",
-      "Camphene",
-      "Borneol",
-      "Geraniol",
-      "Fenchone",
-      "Terpinolene",
-      "γ-Terpinene",
-      "β-Ocimene",
-      "α-Terpinene"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-14T06:23:54.700Z"
-  },
-  {
-    "name": "OG Spritzer",
-    "brand": "Have Hash",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "62%",
-    "rating": 8.8,
-    "flavors": [
-      "Citrus",
-      "Creamy",
-      "Earthy",
-      "Gas",
-      "Pepper",
-      "Pine"
-    ],
-    "terpenes": [
-      "β-Caryophyllene",
-      "β-Limonene",
-      "α-Humulene",
-      "Linalool",
-      "Myrcene",
-      "β-Pinene",
-      "Trans-β-Farnesene",
-      "α-Bisabolol",
-      "α-Pinene",
-      "Terpineol",
-      "Fenchol",
-      "Guaiol",
-      "Nerolidol",
-      "β-Ocimene",
-      "Camphene",
-      "Geraniol",
-      "Borneol",
-      "Terpinolene",
-      "Fenchone",
-      "Citronellol",
-      "Eucalyptol"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-14T06:23:53.901Z"
   },
   {
     "name": "Frozen Bananas",
@@ -1463,38 +1666,6 @@
     "sharedAt": "2026-12-14T06:22:37.992Z"
   },
   {
-    "name": "WhiteThorn Rose",
-    "brand": "Heavy Hitters",
-    "form": "Pen",
-    "extractType": "Live Rosin",
-    "type": "Indica",
-    "potency": "76%",
-    "rating": 9.5,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Tropical"
-    ],
-    "terpenes": [
-      "β-Myrcene",
-      "α-Bisabolol",
-      "Caryophyllene Oxide",
-      "δ-Limonene",
-      "β-Pinene",
-      "Linalool",
-      "β-Caryophyllene",
-      "α-Humulene",
-      "α-Pinene",
-      "Camphene"
-    ],
-    "effects": [
-      "Calm",
-      "Happy",
-      "Heady"
-    ],
-    "sharedAt": "2026-12-14T06:22:36.592Z"
-  },
-  {
     "name": "Sea Shock",
     "brand": "Have Hash",
     "form": "Concentrate",
@@ -1566,38 +1737,6 @@
     ],
     "effects": [],
     "sharedAt": "2026-12-14T06:22:34.125Z"
-  },
-  {
-    "name": "Orange Papaya",
-    "brand": "Pistil Whip",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "71%",
-    "rating": 8.700000000000001,
-    "flavors": [
-      "Citrus",
-      "Orange",
-      "Papaya"
-    ],
-    "terpenes": [
-      "β-Caryophyllene",
-      "Limonene",
-      "α-Humulene",
-      "Linalool",
-      "β-Pinene",
-      "Guaiol",
-      "Fenchol",
-      "α-Pinene",
-      "α-Terpineol",
-      "Camphene",
-      "Borneol",
-      "Fenchone",
-      "β-Myrcene",
-      "Terpinolene"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-14T06:22:31.841Z"
   },
   {
     "name": "GMO",
@@ -1774,27 +1913,6 @@
     "sharedAt": "2026-12-14T06:22:21.241Z"
   },
   {
-    "name": "Rainbow Beltz",
-    "brand": "710 Labs",
-    "form": "Pen",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "84%",
-    "rating": 9.3,
-    "flavors": [
-      "Citrus",
-      "Fruity",
-      "Melon"
-    ],
-    "terpenes": [
-      "Linalool",
-      "Caryophyllene",
-      "Limonene"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-14T06:22:20.511Z"
-  },
-  {
     "name": "Melon Soda",
     "brand": "710 Labs",
     "form": "Pen",
@@ -1897,41 +2015,6 @@
     "sharedAt": "2026-12-14T06:22:15.612Z"
   },
   {
-    "name": "Pink Pitaya",
-    "brand": "Pistil Whip",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Indica",
-    "potency": "67%",
-    "rating": 8.8,
-    "flavors": [
-      "Dragon Fruit",
-      "Floral",
-      "Sweet"
-    ],
-    "terpenes": [
-      "β-Caryophyllene",
-      "α-Humulene",
-      "Limonene",
-      "Linalool",
-      "α-Bisabolol",
-      "Guaiol",
-      "β-Pinene",
-      "Fenchol",
-      "α-Pinene",
-      "α-Terpineol",
-      "Camphene",
-      "β-Citronellol",
-      "Geraniol",
-      "Borneol",
-      "Fenchone",
-      "β-Myrcene",
-      "Terpinolene"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-14T06:21:38.267Z"
-  },
-  {
     "name": "Wedding Pie",
     "brand": "Have Hash",
     "form": "Concentrate",
@@ -1958,23 +2041,6 @@
       "Giggly"
     ],
     "sharedAt": "2026-12-14T06:21:37.494Z"
-  },
-  {
-    "name": "Peach Jolly + The Sweeties #7",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "60%",
-    "rating": 9.200000000000001,
-    "flavors": [
-      "Creamy",
-      "Gas",
-      "Tropical"
-    ],
-    "terpenes": [],
-    "effects": [],
-    "sharedAt": "2026-12-14T06:21:32.043Z"
   },
   {
     "name": "Spring Training",
@@ -2285,28 +2351,6 @@
     "sharedAt": "2026-12-12T20:42:26.999Z"
   },
   {
-    "name": "Mashup",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "63%",
-    "rating": 8,
-    "flavors": [
-      "Bread",
-      "Earthy",
-      "Gas",
-      "Spice"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Happy",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-12-10T05:44:19.800Z"
-  },
-  {
     "name": "LMNO-Z · 710 Labs",
     "brand": "710 Labs",
     "form": "Concentrate",
@@ -2404,50 +2448,6 @@
       "Relaxed"
     ],
     "sharedAt": "2026-12-06T06:03:54.643Z"
-  },
-  {
-    "name": "Neon Panther",
-    "brand": "Moon Valley Cannabis",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "68%",
-    "rating": 9,
-    "flavors": [
-      "Floral",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Linalool",
-      "β-Caryophyllene",
-      "Myrcene",
-      "β-Pinene",
-      "Trans-β-Farnesene",
-      "α-Humulene",
-      "Fenchol",
-      "Terpineol",
-      "α-Pinene",
-      "Nerolidol",
-      "Valencene",
-      "α-Bisabolol",
-      "Camphene",
-      "Borneol",
-      "Fenchone",
-      "Terpinolene",
-      "Citronellol",
-      "Geraniol",
-      "Sabinene",
-      "β-Ocimene"
-    ],
-    "effects": [
-      "Calm",
-      "Creative",
-      "Focused",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-03T00:46:12.571Z"
   },
   {
     "name": "Other",

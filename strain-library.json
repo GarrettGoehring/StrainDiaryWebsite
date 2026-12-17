@@ -9760,7 +9760,10 @@
       "Sabinene",
       "Geraniol",
       "Terpinolene",
-      "Fenchone"
+      "Fenchone",
+      "α-Pinene",
+      "β-Pinene",
+      "Fenchol"
     ],
     "flavors": [],
     "effects": []
@@ -22564,7 +22567,7 @@
   {
     "name": "grapefruit",
     "type": "Sativa",
-    "crosses": "Cinderella 99",
+    "crosses": "Lemonberry x Tropicana cookies",
     "terpenes": [
       "Myrcene",
       "Caryophyllene",
@@ -55564,34 +55567,34 @@
     "type": "Hybrid",
     "crosses": "Paradise Punch x Lemon Og",
     "terpenes": [
-      "Linalool",
-      "α-Pinene",
-      "β-Caryophyllene",
+      "β-Myrcene",
+      "α-Bisabolol",
       "Caryophyllene Oxide",
       "δ-Limonene",
-      "α-Bisabolol",
       "β-Pinene",
-      "Camphene",
+      "Linalool",
+      "β-Caryophyllene",
       "α-Humulene",
-      "β-Myrcene"
+      "α-Pinene",
+      "Camphene"
     ],
     "flavors": [
+      "Cherry",
       "Citrus",
-      "Fruit Punch",
       "Tropical",
-      "Sweet",
-      "Cherry"
+      "Fruit Punch",
+      "Sweet"
     ],
     "effects": [
+      "Calm",
+      "Happy",
+      "Heady",
       "Creative",
       "Hungry",
       "Relaxed",
       "Sleepy",
       "Uplifted",
-      "Euphoric",
-      "Calm",
-      "Happy",
-      "Heady"
+      "Euphoric"
     ]
   },
   {
@@ -56872,6 +56875,14 @@
     "name": "Zeven Up #8",
     "type": "",
     "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Zhem Pai",
+    "type": "",
+    "crosses": "Z x Keylime Chem",
     "terpenes": [],
     "flavors": [],
     "effects": []
