@@ -17593,7 +17593,7 @@
   },
   {
     "name": "Gak Smoovie",
-    "type": "Hybrid",
+    "type": "Indica",
     "crosses": "Gak x 4 Locoz",
     "terpenes": [
       "Myrcene",
@@ -45035,6 +45035,22 @@
       "Calm",
       "Content"
     ]
+  },
+  {
+    "name": "Review Zhem Pai By Notorious Terpz",
+    "type": "",
+    "crosses": "Z × Keylime Pie × Chemdog",
+    "terpenes": [
+      "Pinene",
+      "Caryophyllene",
+      "Limonene",
+      "Linalool"
+    ],
+    "flavors": [
+      "Ammonia-Like Bite",
+      "Funk"
+    ],
+    "effects": []
   },
   {
     "name": "RG5 X TMZ",

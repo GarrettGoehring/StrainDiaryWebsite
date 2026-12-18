@@ -20,7 +20,7 @@
       "Caryophyllene"
     ],
     "effects": [],
-    "sharedAt": "2026-12-17T21:22:20.072Z"
+    "sharedAt": "2026-12-18T02:45:42.329Z"
   },
   {
     "name": "Nimbus Snacks",
@@ -38,7 +38,7 @@
     ],
     "terpenes": [],
     "effects": [],
-    "sharedAt": "2026-12-17T21:22:19.018Z"
+    "sharedAt": "2026-12-18T02:45:41.533Z"
   },
   {
     "name": "Cranberry Spritzer",
@@ -77,7 +77,7 @@
       "Pinene"
     ],
     "effects": [],
-    "sharedAt": "2026-12-17T21:22:17.900Z"
+    "sharedAt": "2026-12-18T02:45:40.563Z"
   },
   {
     "name": "Madison Zquared Garden #2 + Rainbow Beltz",
@@ -95,7 +95,29 @@
     ],
     "terpenes": [],
     "effects": [],
-    "sharedAt": "2026-12-17T21:22:16.024Z"
+    "sharedAt": "2026-12-18T02:45:39.114Z"
+  },
+  {
+    "name": "Paytons Pie #1",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "69%",
+    "rating": 9,
+    "flavors": [
+      "Dough",
+      "Earthy",
+      "Peaches",
+      "Pepper"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Relaxed",
+      "Sleepy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-18T02:45:37.968Z"
   },
   {
     "name": "Red Diamond",
@@ -129,29 +151,7 @@
       "Terpinolene"
     ],
     "effects": [],
-    "sharedAt": "2026-12-17T21:22:15.135Z"
-  },
-  {
-    "name": "Paytons Pie #1",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "69%",
-    "rating": 9,
-    "flavors": [
-      "Dough",
-      "Earthy",
-      "Peaches",
-      "Pepper"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Relaxed",
-      "Sleepy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-17T21:22:14.421Z"
+    "sharedAt": "2026-12-18T02:45:37.784Z"
   },
   {
     "name": "Mashup",
@@ -171,7 +171,7 @@
     ],
     "terpenes": [],
     "effects": [],
-    "sharedAt": "2026-12-17T21:22:12.795Z"
+    "sharedAt": "2026-12-18T02:45:36.192Z"
   },
   {
     "name": "WhiteThorn Rose",
@@ -207,7 +207,7 @@
       "Uplifted",
       "Euphoric"
     ],
-    "sharedAt": "2026-12-17T21:22:11.660Z"
+    "sharedAt": "2026-12-18T02:45:33.347Z"
   },
   {
     "name": "Grease Bucket #9 + Gorilla Dosha #3",
@@ -225,7 +225,28 @@
     ],
     "terpenes": [],
     "effects": [],
-    "sharedAt": "2026-12-17T21:22:10.564Z"
+    "sharedAt": "2026-12-18T02:45:30.265Z"
+  },
+  {
+    "name": "Gak Smoovie",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "83%",
+    "rating": 8.8,
+    "flavors": [
+      "Creamy",
+      "Melon",
+      "Smoothie"
+    ],
+    "terpenes": [
+      "Myrcene",
+      "Caryophyllene",
+      "Limonene"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-18T01:37:34.035Z"
   },
   {
     "name": "Guava Bomb",
@@ -1293,27 +1314,6 @@
     "terpenes": [],
     "effects": [],
     "sharedAt": "2026-12-14T06:24:00.319Z"
-  },
-  {
-    "name": "Gak Smoovie",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "83%",
-    "rating": 9.4,
-    "flavors": [
-      "Creamy",
-      "Melon",
-      "Smoothie"
-    ],
-    "terpenes": [
-      "Myrcene",
-      "Caryophyllene",
-      "Limonene"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-14T06:23:59.602Z"
   },
   {
     "name": "Cherry Ludens",
