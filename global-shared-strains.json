@@ -1,5 +1,40 @@
 [
   {
+    "name": "Lemon Burger",
+    "brand": "Pistil Whip",
+    "form": "Flower",
+    "extractType": "",
+    "type": "Sativa",
+    "potency": "68%",
+    "rating": 9,
+    "flavors": [
+      "Bread",
+      "Dough",
+      "Lemon",
+      "Savory Funk"
+    ],
+    "terpenes": [
+      "Limonene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Guaiol",
+      "β-Pinene",
+      "α-Bisabolol",
+      "α-Pinene",
+      "Fenchol",
+      "Linalool",
+      "α-Terpineol",
+      "Camphene",
+      "Borneol",
+      "Fenchone",
+      "β-Citronellol",
+      "β-Myrcene",
+      "Terpinolene"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-19T03:38:26.199Z"
+  },
+  {
     "name": "Guava Bomb",
     "brand": "Hash Rosin Company",
     "form": "Concentrate",
@@ -624,41 +659,6 @@
       "Heady"
     ],
     "sharedAt": "2026-12-17T00:18:29.839Z"
-  },
-  {
-    "name": "Lemon Burger",
-    "brand": "Pistil Whip",
-    "form": "Flower",
-    "extractType": "",
-    "type": "Sativa",
-    "potency": "68%",
-    "rating": 9,
-    "flavors": [
-      "Bread",
-      "Dough",
-      "Lemon",
-      "Savory Funk"
-    ],
-    "terpenes": [
-      "Limonene",
-      "β-Caryophyllene",
-      "α-Humulene",
-      "Guaiol",
-      "β-Pinene",
-      "α-Bisabolol",
-      "α-Pinene",
-      "Fenchol",
-      "Linalool",
-      "α-Terpineol",
-      "Camphene",
-      "Borneol",
-      "Fenchone",
-      "β-Citronellol",
-      "β-Myrcene",
-      "Terpinolene"
-    ],
-    "effects": [],
-    "sharedAt": "2026-12-16T23:47:36.833Z"
   },
   {
     "name": "Orange Papaya",
