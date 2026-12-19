@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:00:25.102Z",
+  "generatedAt": "2026-12-19T21:14:47.669Z",
   "total": 9,
   "posts": [
     {
@@ -116,11 +116,13 @@
           "value": "Over time, those notes can show what you actually like about a particular batch, even when the next jar carries the same strain name."
         }
       ],
-      "sources": [],
+      "sources": [
+        "Live Rosin Badder, 710 Labs — https://710labs.com/live-rosin-badder"
+      ],
       "author": "garrett goehring",
       "category": "Basics",
       "publishedAt": "2026-12-08T19:43:35.189Z",
-      "updatedAt": "2026-12-08T19:43:35.189Z",
+      "updatedAt": "2026-12-19T20:49:12.991Z",
       "slug": "fresh-press-vs-cold-cure-why-live-rosin-looks-different-73a23f90"
     },
     {
@@ -173,11 +175,13 @@
           "value": "Over time, you may notice that you reach for the same aroma words across batches with different terpene lists. Those notes capture what stood out to you, even when the report measures only part of the mixture."
         }
       ],
-      "sources": [],
+      "sources": [
+        "Oswald et al., Identification of a New Family of Prenylated Volatile Sulfur Compounds in Cannabis Revealed by Comprehensive Two-Dimensional Gas Chromatography, ACS Omega (2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC8638000/"
+      ],
       "author": "garrett goehring",
       "category": "Terpenes & Flavor",
       "publishedAt": "2026-12-08T19:41:06.835Z",
-      "updatedAt": "2026-12-08T19:41:06.835Z",
+      "updatedAt": "2026-12-19T20:49:22.696Z",
       "slug": "why-does-cannabis-smell-skunky-a-look-beyond-terpenes-dc762697"
     },
     {
@@ -234,11 +238,14 @@
           "value": "When you revisit an entry, the setup gives you context. Two notes about the same rosin can describe different equipment, even when the concentrate itself came from the same jar."
         }
       ],
-      "sources": [],
+      "sources": [
+        "Puffco App iOS Instructions for iPhones & iPads, Puffco — https://www.puffco.com/pages/path-browser-ios-instructions",
+        "Peak Pro Support, Settings & Help, Puffco — https://www.puffco.com/pages/the-peak-pro-support-page"
+      ],
       "author": "garrett goehring",
       "category": "Basics",
       "publishedAt": "2026-12-08T19:33:25.276Z",
-      "updatedAt": "2026-12-08T19:33:25.276Z",
+      "updatedAt": "2026-12-19T20:49:24.097Z",
       "slug": "dab-rig-vs-e-rig-what-s-the-difference-7bc3c6e4"
     },
     {
@@ -299,11 +306,14 @@
           "value": "Treat the manufacturer’s instructions as the starting point. Oil type matters, but the oil and hardware work together."
         }
       ],
-      "sources": [],
+      "sources": [
+        "Meehan-Atrash et al., The influence of terpenes on the release of volatile organic compounds and active ingredients to cannabis vaping aerosols, RSC Advances (2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC8695911/",
+        "Oar et al., Thermography of cannabis extract vaporization cartridge heating coils in temperature- and voltage-controlled systems during a simulated human puff, PLOS ONE (2022) — https://doi.org/10.1371/journal.pone.0262265"
+      ],
       "author": "user",
       "category": "Basics",
       "publishedAt": "2026-11-17T08:10:19.275Z",
-      "updatedAt": "2026-11-17T08:10:19.275Z",
+      "updatedAt": "2026-12-19T20:49:25.529Z",
       "slug": "the-proper-way-to-hit-a-cart-d827044b"
     },
     {
@@ -380,11 +390,15 @@
           "value": "For educational purposes only. Not Medical Advice. Cannabis laws vary by location."
         }
       ],
-      "sources": [],
+      "sources": [
+        "André et al., The Entourage Effect in Cannabis Medicinal Products: A Comprehensive Review, Pharmaceuticals (2024) — https://www.mdpi.com/1424-8247/17/11/1543",
+        "Watts et al., Cannabis labelling is associated with genetic variation in terpene synthase genes, Nature Plants (2021) — https://www.nature.com/articles/s41477-021-01003-y",
+        "Russo, Taming THC: potential cannabis synergy and phytocannabinoid-terpenoid entourage effects, British Journal of Pharmacology (2011) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3165946/"
+      ],
       "author": "garrett goehring",
       "category": "Myths & Facts",
       "publishedAt": "2026-09-05T16:44:44.585Z",
-      "updatedAt": "2026-09-26T17:43:25.129Z",
+      "updatedAt": "2026-12-19T20:49:26.924Z",
       "slug": "the-entourage-effect-why-thc-sativa-indica-isn-t-important-c38811d0"
     },
     {
@@ -417,11 +431,14 @@
           "value": "For educational purposes only."
         }
       ],
-      "sources": [],
+      "sources": [
+        "Guo et al., Major Constituents of Cannabis Vape Oil Liquid, Vapor and Aerosol in California Vape Oil Cartridge Samples, Frontiers in Chemistry (2021) — https://doi.org/10.3389/fchem.2021.694905",
+        "Meehan-Atrash et al., The influence of terpenes on the release of volatile organic compounds and active ingredients to cannabis vaping aerosols, RSC Advances (2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC8695911/"
+      ],
       "author": "Garrett Goehring",
       "category": "Extracts",
       "publishedAt": "2026-08-21T00:39:28.294Z",
-      "updatedAt": "2026-08-21T00:39:28.294Z",
+      "updatedAt": "2026-12-19T20:49:28.537Z",
       "slug": "distillate-bdt-vs-cdt-6234c3a9"
     },
     {
@@ -454,11 +471,13 @@
           "value": "For educational purposes only. Effects can vary from person to person."
         }
       ],
-      "sources": [],
+      "sources": [
+        "Cal. Code Regs. tit. 4, § 15718, Residual Solvents and Processing Chemicals Testing, Cornell Law School LII — https://www.law.cornell.edu/regulations/california/4-CCR-15718"
+      ],
       "author": "Garrett Goehring",
       "category": "Extracts",
       "publishedAt": "2026-08-21T00:29:10.190Z",
-      "updatedAt": "2026-09-26T17:43:51.700Z",
+      "updatedAt": "2026-12-19T20:49:29.950Z",
       "slug": "live-rosin-vs-live-resin-97b072fd"
     },
     {
@@ -491,11 +510,14 @@
           "value": "For educational purposes only. Not Medical Advice. Cannabis laws vary by location."
         }
       ],
-      "sources": [],
+      "sources": [
+        "Wang et al., Decarboxylation Study of Acidic Cannabinoids: A Novel Approach Using Ultra-High-Performance Supercritical Fluid Chromatography/Photodiode Array-Mass Spectrometry, Cannabis and Cannabinoid Research (2016) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5549281/",
+        "7 CFR § 990.1 Definitions (hemp and total THC), eCFR — https://www.ecfr.gov/current/title-7/subtitle-B/chapter-IX/part-990/subpart-A/section-990.1"
+      ],
       "author": "GarrettGoehring",
       "category": "Myths & Facts",
       "publishedAt": "2026-08-20T07:39:01.985Z",
-      "updatedAt": "2026-09-26T17:44:06.508Z",
+      "updatedAt": "2026-12-19T20:49:31.362Z",
       "slug": "thca-vs-delta-9-thc-whats-the-differance-1e4a721e"
     }
   ]
