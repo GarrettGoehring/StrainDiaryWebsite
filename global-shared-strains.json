@@ -1,5 +1,32 @@
 [
   {
+    "name": "Pomelo Crunch",
+    "brand": "Baba Ku",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "74%",
+    "rating": 9.200000000000001,
+    "flavors": [
+      "Floral",
+      "Fruit Cocktail",
+      "Funk",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Pinene",
+      "Caryophyllene",
+      "Humulene"
+    ],
+    "effects": [
+      "Calm",
+      "Pain Relief",
+      "Relaxed",
+      "Sleepy"
+    ],
+    "sharedAt": "2026-12-20T05:56:01.588Z"
+  },
+  {
     "name": "Nyc Diesel",
     "brand": "WNC-CBD",
     "form": "Concentrate",

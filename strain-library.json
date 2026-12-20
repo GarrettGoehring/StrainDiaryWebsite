@@ -42642,15 +42642,25 @@
   },
   {
     "name": "Pomelo Crunch",
-    "type": "",
+    "type": "Sativa",
     "crosses": "Crunch Berries x Pomelo Punch",
     "terpenes": [
       "Pinene",
       "Caryophyllene",
       "Humulene"
     ],
-    "flavors": [],
-    "effects": []
+    "flavors": [
+      "Floral",
+      "Fruit Cocktail",
+      "Funk",
+      "Sweet"
+    ],
+    "effects": [
+      "Calm",
+      "Pain Relief",
+      "Relaxed",
+      "Sleepy"
+    ]
   },
   {
     "name": "Pomelo Sunrise",
