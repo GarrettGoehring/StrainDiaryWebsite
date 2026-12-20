@@ -1,55 +1,64 @@
 [
   {
-    "name": "Pomelo Crunch",
-    "brand": "Baba Ku",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
+    "name": "Lemon Burger",
+    "brand": "Pistil Whip",
+    "form": "Flower",
+    "extractType": "",
     "type": "Sativa",
-    "potency": "74%",
+    "potency": "68%",
     "rating": 9.200000000000001,
     "flavors": [
-      "Floral",
-      "Fruit Cocktail",
+      "Bread",
+      "Dough",
+      "Lemon",
+      "Savory Funk"
+    ],
+    "terpenes": [
+      "Limonene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Guaiol",
+      "β-Pinene",
+      "α-Bisabolol",
+      "α-Pinene",
+      "Fenchol",
+      "Linalool",
+      "α-Terpineol",
+      "Camphene",
+      "Borneol",
+      "Fenchone",
+      "β-Citronellol",
+      "β-Myrcene",
+      "Terpinolene"
+    ],
+    "effects": [],
+    "sharedAt": "2026-12-20T21:23:29.833Z"
+  },
+  {
+    "name": "Gassy Taffy",
+    "brand": "Tesoro",
+    "form": "Concentrate",
+    "extractType": "Cured Live Resin",
+    "type": "Sativa",
+    "potency": "88%",
+    "rating": 9.1,
+    "flavors": [
       "Funk",
-      "Sweet"
+      "Gas",
+      "Skunk"
     ],
     "terpenes": [
       "Pinene",
       "Caryophyllene",
-      "Humulene"
-    ],
-    "effects": [
-      "Calm",
-      "Pain Relief",
-      "Relaxed",
-      "Sleepy"
-    ],
-    "sharedAt": "2026-12-20T05:56:01.588Z"
-  },
-  {
-    "name": "Nyc Diesel",
-    "brand": "WNC-CBD",
-    "form": "Concentrate",
-    "extractType": "Live Resin",
-    "type": "Hybrid",
-    "potency": "50%",
-    "rating": 9,
-    "flavors": [
-      "Citrus",
-      "Diesel",
-      "Lime"
-    ],
-    "terpenes": [
       "Myrcene",
-      "Limonene",
-      "Caryophyllene"
+      "Limonene"
     ],
     "effects": [
-      "Happy",
-      "Uplifted",
-      "Creative"
+      "Energetic",
+      "Focused",
+      "Happy"
     ],
-    "sharedAt": "2026-12-19T21:08:00.193Z"
+    "sharedAt": "2026-12-20T21:22:47.243Z"
   },
   {
     "name": "Guava Bomb",
@@ -82,42 +91,151 @@
       "Calm",
       "Body High"
     ],
-    "sharedAt": "2026-12-19T21:07:42.741Z"
+    "sharedAt": "2026-12-20T21:22:45.883Z"
   },
   {
-    "name": "Lemon Burger",
-    "brand": "Pistil Whip",
-    "form": "Flower",
-    "extractType": "",
-    "type": "Sativa",
-    "potency": "68%",
+    "name": "Nyc Diesel",
+    "brand": "WNC-CBD",
+    "form": "Concentrate",
+    "extractType": "Live Resin",
+    "type": "Hybrid",
+    "potency": "50%",
     "rating": 9,
     "flavors": [
-      "Bread",
-      "Dough",
-      "Lemon",
-      "Savory Funk"
+      "Citrus",
+      "Diesel",
+      "Lime"
     ],
     "terpenes": [
+      "Myrcene",
       "Limonene",
-      "β-Caryophyllene",
-      "α-Humulene",
-      "Guaiol",
-      "β-Pinene",
-      "α-Bisabolol",
-      "α-Pinene",
-      "Fenchol",
-      "Linalool",
-      "α-Terpineol",
-      "Camphene",
-      "Borneol",
-      "Fenchone",
-      "β-Citronellol",
-      "β-Myrcene",
-      "Terpinolene"
+      "Caryophyllene"
     ],
-    "effects": [],
-    "sharedAt": "2026-12-19T03:38:26.199Z"
+    "effects": [
+      "Happy",
+      "Uplifted",
+      "Creative"
+    ],
+    "sharedAt": "2026-12-20T21:22:43.661Z"
+  },
+  {
+    "name": "Bacio Gelato",
+    "brand": "Tesoro",
+    "form": "Concentrate",
+    "extractType": "Live Resin",
+    "type": "Hybrid",
+    "potency": "50%",
+    "rating": 8.5,
+    "flavors": [
+      "Berry",
+      "Earthy",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Linalool"
+    ],
+    "effects": [
+      "Happy",
+      "Relaxed",
+      "Sleepy",
+      "Aroused",
+      "Euphoric"
+    ],
+    "sharedAt": "2026-12-20T21:07:59.982Z"
+  },
+  {
+    "name": "New Money",
+    "brand": "Tesoro",
+    "form": "Concentrate",
+    "extractType": "Cured Live Resin",
+    "type": "Hybrid",
+    "potency": "90%",
+    "rating": 9,
+    "flavors": [
+      "Apple",
+      "Blue Cheese",
+      "Blueberry",
+      "Chemical",
+      "Diesel"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene"
+    ],
+    "effects": [
+      "Creative",
+      "Energetic",
+      "Focused",
+      "Relaxed",
+      "Talkative",
+      "Euphoric"
+    ],
+    "sharedAt": "2026-12-20T21:07:50.146Z"
+  },
+  {
+    "name": "Slapz",
+    "brand": "Tesoro",
+    "form": "Concentrate",
+    "extractType": "Cured Live Resin",
+    "type": "Indica",
+    "potency": "85%",
+    "rating": 9.5,
+    "flavors": [
+      "Ammonia",
+      "Apricot",
+      "Chemical",
+      "Diesel",
+      "Earthy",
+      "Pungent",
+      "Skunk",
+      "Sweet",
+      "Tree fruit"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene"
+    ],
+    "effects": [
+      "Hungry",
+      "Relaxed",
+      "Sleepy",
+      "Talkative",
+      "Aroused",
+      "Euphoric",
+      "Giggly"
+    ],
+    "sharedAt": "2026-12-20T21:07:45.508Z"
+  },
+  {
+    "name": "Pomelo Crunch",
+    "brand": "Baba Ku",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "74%",
+    "rating": 9.200000000000001,
+    "flavors": [
+      "Floral",
+      "Fruit Cocktail",
+      "Funk",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Pinene",
+      "Caryophyllene",
+      "Humulene"
+    ],
+    "effects": [
+      "Calm",
+      "Pain Relief",
+      "Relaxed",
+      "Sleepy"
+    ],
+    "sharedAt": "2026-12-20T05:56:01.588Z"
   },
   {
     "name": "Mango Banana #9 + Mega Peaches",
@@ -367,71 +485,6 @@
     ],
     "effects": [],
     "sharedAt": "2026-12-18T01:37:34.035Z"
-  },
-  {
-    "name": "New Money",
-    "brand": "Tesoro",
-    "form": "Concentrate",
-    "extractType": "Cured Live Resin",
-    "type": "Hybrid",
-    "potency": "90%",
-    "rating": 9,
-    "flavors": [
-      "Apple",
-      "Blue Cheese",
-      "Blueberry",
-      "Chemical",
-      "Diesel"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Myrcene"
-    ],
-    "effects": [
-      "Relaxed",
-      "Euphoric",
-      "Energetic",
-      "Creative",
-      "Focused",
-      "Talkative"
-    ],
-    "sharedAt": "2026-12-17T20:41:47.868Z"
-  },
-  {
-    "name": "Slapz",
-    "brand": "Tesoro",
-    "form": "Concentrate",
-    "extractType": "Cured Live Resin",
-    "type": "Indica",
-    "potency": "85%",
-    "rating": 9.5,
-    "flavors": [
-      "Ammonia",
-      "Apricot",
-      "Chemical",
-      "Diesel",
-      "Earthy",
-      "Pungent",
-      "Skunk",
-      "Sweet",
-      "Tree fruit"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Myrcene"
-    ],
-    "effects": [
-      "Relaxed",
-      "Euphoric",
-      "Sleepy",
-      "Hungry",
-      "Talkative",
-      "Giggly",
-      "Aroused"
-    ],
-    "sharedAt": "2026-12-17T20:41:44.620Z"
   },
   {
     "name": "Creamosa",
@@ -2391,32 +2444,6 @@
       "Heady"
     ],
     "sharedAt": "2026-12-12T21:38:57.293Z"
-  },
-  {
-    "name": "Gassy Taffy",
-    "brand": "Tesoro",
-    "form": "Concentrate",
-    "extractType": "Cured Live Resin",
-    "type": "Sativa",
-    "potency": "88%",
-    "rating": 9.1,
-    "flavors": [
-      "Funk",
-      "Gas",
-      "Skunk"
-    ],
-    "terpenes": [
-      "Pinene",
-      "Caryophyllene",
-      "Myrcene",
-      "Limonene"
-    ],
-    "effects": [
-      "Energetic",
-      "Focused",
-      "Happy"
-    ],
-    "sharedAt": "2026-12-12T20:42:26.999Z"
   },
   {
     "name": "LMNO-Z · 710 Labs",
