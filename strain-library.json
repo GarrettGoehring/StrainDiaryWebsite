@@ -2319,9 +2319,7 @@
     "effects": [
       "Relaxed",
       "Happy",
-      "Euphoric",
-      "Sleepy",
-      "Aroused"
+      "Euphoric"
     ]
   },
   {
@@ -3722,7 +3720,7 @@
   {
     "name": "Berry Biscotti",
     "type": "",
-    "crosses": "",
+    "crosses": "Sour Strawberry x Biscotti",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -7039,7 +7037,7 @@
   {
     "name": "Bolinas",
     "type": "",
-    "crosses": "",
+    "crosses": "Orange 76 x Chimera Junky",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -7359,7 +7357,7 @@
   {
     "name": "Brain Dead",
     "type": "",
-    "crosses": "",
+    "crosses": "Permanent Marker x Pure Kush",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -11714,7 +11712,7 @@
   {
     "name": "Coconut Milk",
     "type": "",
-    "crosses": "",
+    "crosses": "Oreoz x Lemon Icee",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -14605,7 +14603,7 @@
   {
     "name": "Durban Haze",
     "type": "",
-    "crosses": "",
+    "crosses": "Super Lemon Haze x Durban Biscotti",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -16227,21 +16225,6 @@
     "effects": []
   },
   {
-    "name": "For Near Me",
-    "type": "",
-    "crosses": "",
-    "terpenes": [
-      "Myrcene"
-    ],
-    "flavors": [
-      "Earthy",
-      "Herbal"
-    ],
-    "effects": [
-      "Relaxed"
-    ]
-  },
-  {
     "name": "Forbidden Apples",
     "type": "",
     "crosses": "",
@@ -17425,12 +17408,26 @@
     "effects": []
   },
   {
-    "name": "G-Tank",
+    "name": "G-tank",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "crosses": "First Class Funk x Gush Mints",
+    "terpenes": [
+      "Limonene",
+      "Myrcene",
+      "Caryophyllene"
+    ],
+    "flavors": [
+      "Diesel",
+      "Funky",
+      "Gas",
+      "Mint",
+      "Sour"
+    ],
+    "effects": [
+      "Hungry",
+      "Relaxed",
+      "Munchies"
+    ]
   },
   {
     "name": "G-tank indica or sativa",
@@ -18708,7 +18705,7 @@
   {
     "name": "Gasanova",
     "type": "",
-    "crosses": "",
+    "crosses": "Biscotti x Sherb Cake.",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -20328,7 +20325,7 @@
   {
     "name": "Glue Stick",
     "type": "",
-    "crosses": "",
+    "crosses": "Gorilla Glue #4 x Undisclosed",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -22233,6 +22230,14 @@
     "name": "Grape Gushers",
     "type": "",
     "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Grape Horchata",
+    "type": "",
+    "crosses": "Horchata x Grape Gas",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -38064,7 +38069,7 @@
   {
     "name": "Orange Julius",
     "type": "",
-    "crosses": "",
+    "crosses": "Orange 76 x Chimera Junky",
     "terpenes": [],
     "flavors": [],
     "effects": []
@@ -42871,6 +42876,81 @@
     "effects": []
   },
   {
+    "name": "PR Bubba's Mints",
+    "type": "",
+    "crosses": "Bubba Kush x Animal Mints",
+    "terpenes": [
+      "Myrcene",
+      "Caryophyllene",
+      "Limonene"
+    ],
+    "flavors": [
+      "Cool, Zesty Mint",
+      "Sweet Cookie Dough",
+      "Earthy Kush"
+    ],
+    "effects": [
+      "Calm",
+      "Happy Mood",
+      "Deeply Relaxing Body Effects",
+      "Warm",
+      "Full-Body Melt"
+    ]
+  },
+  {
+    "name": "PR Orange Julius",
+    "type": "",
+    "crosses": "Agent Orange x Keebler Cookies",
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Pinene"
+    ],
+    "flavors": [
+      "Sweet And Tart Orange",
+      "Smooth, Creamy Vanilla Finish",
+      "Pungent Fresh-Squeezed Citrus Zest",
+      "Earthy, Slightly Spicy Cookie Dough Undertones"
+    ],
+    "effects": [
+      "Fast-Acting",
+      "Cerebral",
+      "And Energizing",
+      "Users Commonly Report Feeling Happy",
+      "Talkative",
+      "Focused",
+      "And Creative",
+      "Mild",
+      "Calming Body Buzz"
+    ]
+  },
+  {
+    "name": "PR Zeppelin OG #3",
+    "type": "",
+    "crosses": "Jet Fuel OG x Skywalker OG",
+    "terpenes": [
+      "Myrcene",
+      "Limonene",
+      "Caryophyllene"
+    ],
+    "flavors": [
+      "Diesel Fuel",
+      "Pine",
+      "Sour Lemon",
+      "Peppery Wood",
+      "Sweet"
+    ],
+    "effects": [
+      "Hazy Cerebral Rush",
+      "Pressure Behind The Eyes",
+      "Deep",
+      "Lead-Heavy Body High",
+      "Melts Physical Tension",
+      "Couch-Lock",
+      "Ideal For Evening Or Nighttime Use"
+    ]
+  },
+  {
     "name": "Pre-98 Bubba",
     "type": "",
     "crosses": "",
@@ -45062,22 +45142,6 @@
       "Calm",
       "Content"
     ]
-  },
-  {
-    "name": "Review Zhem Pai By Notorious Terpz",
-    "type": "",
-    "crosses": "Z × Keylime Pie × Chemdog",
-    "terpenes": [
-      "Pinene",
-      "Caryophyllene",
-      "Limonene",
-      "Linalool"
-    ],
-    "flavors": [
-      "Ammonia-Like Bite",
-      "Funk"
-    ],
-    "effects": []
   },
   {
     "name": "RG5 X TMZ",
@@ -47518,22 +47582,6 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
-  },
-  {
-    "name": "Smoken Promises",
-    "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [
-      "Sweet",
-      "Earthy",
-      "Skunk"
-    ],
-    "effects": [
-      "Relaxed",
-      "Sleepy",
-      "Creative"
-    ]
   },
   {
     "name": "Smorgi #53",
@@ -56905,6 +56953,32 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Zeppelin OG #3",
+    "type": "",
+    "crosses": "Jet Fuel OG x Skywalker OG",
+    "terpenes": [
+      "Myrcene",
+      "Limonene",
+      "Caryophyllene"
+    ],
+    "flavors": [
+      "Diesel Fuel",
+      "Peppery Wood",
+      "Pine",
+      "Sour Lemon",
+      "Sweet"
+    ],
+    "effects": [
+      "Couch-Lock",
+      "Deep",
+      "Hazy Cerebral Rush",
+      "Ideal For Evening Or Nighttime Use",
+      "Lead-Heavy Body High",
+      "Melts Physical Tension",
+      "Pressure Behind The Eyes"
+    ]
   },
   {
     "name": "Zerealz",
