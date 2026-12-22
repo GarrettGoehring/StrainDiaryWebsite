@@ -16227,6 +16227,21 @@
     "effects": []
   },
   {
+    "name": "For Near Me",
+    "type": "",
+    "crosses": "",
+    "terpenes": [
+      "Myrcene"
+    ],
+    "flavors": [
+      "Earthy",
+      "Herbal"
+    ],
+    "effects": [
+      "Relaxed"
+    ]
+  },
+  {
     "name": "Forbidden Apples",
     "type": "",
     "crosses": "",
@@ -36385,12 +36400,12 @@
       "Diesel"
     ],
     "effects": [
-      "Creative",
-      "Energetic",
-      "Focused",
       "Relaxed",
-      "Talkative",
-      "Euphoric"
+      "Euphoric",
+      "Energetic",
+      "Creative",
+      "Focused",
+      "Talkative"
     ]
   },
   {
@@ -47325,13 +47340,13 @@
       "Tree fruit"
     ],
     "effects": [
-      "Hungry",
       "Relaxed",
-      "Sleepy",
-      "Talkative",
-      "Aroused",
       "Euphoric",
-      "Giggly"
+      "Sleepy",
+      "Hungry",
+      "Talkative",
+      "Giggly",
+      "Aroused"
     ]
   },
   {
@@ -47503,6 +47518,22 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Smoken Promises",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Sweet",
+      "Earthy",
+      "Skunk"
+    ],
+    "effects": [
+      "Relaxed",
+      "Sleepy",
+      "Creative"
+    ]
   },
   {
     "name": "Smorgi #53",
