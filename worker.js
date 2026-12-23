@@ -151,12 +151,12 @@ export default {
             // Likes and comments on the post (Global posts only carry
             // comments; the app decides that). Checked field by field so
             // only plain names, text and times get through.
-            if (Number.isInteger(live.l) && live.l > 0 && live.l < 1000000) body.l = live.l;
+            if (Number.isInteger(live.l) && live.l > 0 && live.l < 1000000) body = { ...body, l: live.l };
             if (Array.isArray(live.cm)) {
               const cm = live.cm.slice(-30)
                 .filter(c => c && typeof c.a === "string" && typeof c.x === "string" && typeof c.t === "number")
                 .map(c => ({ a: c.a.slice(0, 60), x: c.x.slice(0, 500), t: c.t }));
-              if (cm.length) body.cm = cm;
+              if (cm.length) body = { ...body, cm };
             }
           }
           else body = { missing: true };
