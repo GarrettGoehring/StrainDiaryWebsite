@@ -29,6 +29,7 @@ h1{margin:6px 0 12px;font-size:34px;line-height:1.05;font-weight:900;letter-spac
 .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:800;background:rgba(255,255,255,.1);border:1px solid var(--line)}
 .pill.type{background:var(--accent);color:#0c1711;border:0;text-transform:uppercase;letter-spacing:.06em}
 .pill.rating{color:#ffd66b}
+.review-photo{width:100%;max-height: min(52vh,400px);object-fit:contain;border-radius:18px;background:rgba(0,0,0,.14)}
 .body{padding:6px 22px 22px;display:flex;flex-direction:column;gap:16px}
 .quote{margin:0;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:16px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere}
 .by{margin-top:8px;font-size:13px;color:var(--muted);font-weight:700}
@@ -191,6 +192,14 @@ footer{margin-top:auto;padding-top:28px;font-size:12px;color:var(--muted);text-a
   card.appendChild(hero);
 
   var body = el("div","body");
+  if (liveID) {
+    var photo = new Image();
+    photo.className = "review-photo";
+    photo.alt = data.n + " photo";
+    photo.decoding = "async";
+    photo.onload = function(){ body.prepend(photo); };
+    photo.src = API_URL + "?photo=" + encodeURIComponent(liveID);
+  }
   if (data.q) {
     var wrap = el("div");
     wrap.appendChild(el("p","quote",data.q));
