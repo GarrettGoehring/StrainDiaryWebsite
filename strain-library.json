@@ -2319,9 +2319,7 @@
     "effects": [
       "Relaxed",
       "Happy",
-      "Euphoric",
-      "Sleepy",
-      "Aroused"
+      "Euphoric"
     ]
   },
   {
@@ -36407,12 +36405,12 @@
       "Diesel"
     ],
     "effects": [
-      "Creative",
-      "Energetic",
-      "Focused",
       "Relaxed",
-      "Talkative",
-      "Euphoric"
+      "Euphoric",
+      "Energetic",
+      "Creative",
+      "Focused",
+      "Talkative"
     ]
   },
   {
@@ -47406,13 +47404,13 @@
       "Tree fruit"
     ],
     "effects": [
-      "Hungry",
       "Relaxed",
-      "Sleepy",
-      "Talkative",
-      "Aroused",
       "Euphoric",
-      "Giggly"
+      "Sleepy",
+      "Hungry",
+      "Talkative",
+      "Giggly",
+      "Aroused"
     ]
   },
   {
