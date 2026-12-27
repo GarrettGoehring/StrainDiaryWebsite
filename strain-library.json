@@ -1295,7 +1295,25 @@
     "name": "Ambrozia",
     "type": "",
     "crosses": "Bad Apple x Z",
-    "terpenes": [],
+    "terpenes": [
+      "Limonene",
+      "Linalool",
+      "β-Caryophyllene",
+      "Terpineol",
+      "Fenchol",
+      "β-Pinene",
+      "α-Humulene",
+      "α-Bisabolol",
+      "β-Ocimene",
+      "Myrcene",
+      "α-Pinene",
+      "Terpinolene",
+      "Borneol",
+      "Geraniol",
+      "Caryophyllene Oxide",
+      "Camphene",
+      "Citronellol"
+    ],
     "flavors": [
       "Diesel",
       "Apple",
@@ -1917,7 +1935,22 @@
     "terpenes": [
       "Limonene",
       "Caryophyllene",
-      "Myrcene"
+      "Myrcene",
+      "β-Caryophyllene",
+      "α-Pinene",
+      "β-Ocimene",
+      "Linalool",
+      "α-Humulene",
+      "β-Pinene",
+      "α-Bisabolol",
+      "Citronellol",
+      "trans-β-Farnesene",
+      "Nerolidol",
+      "Terpineol",
+      "Caryophyllene Oxide",
+      "Fenchol",
+      "Camphene",
+      "Borneol"
     ],
     "flavors": [
       "Apple",
@@ -1973,7 +2006,16 @@
     "terpenes": [
       "Limonene",
       "Caryophyllene",
-      "Linalool"
+      "Linalool",
+      "β-Caryophyllene",
+      "δ-Limonene",
+      "Isopulegol",
+      "α-Humulene",
+      "β-Pinene",
+      "α-Pinene",
+      "β-Myrcene",
+      "α-Bisabolol",
+      "Terpinolene"
     ],
     "flavors": [
       "Apricot",
@@ -2621,8 +2663,27 @@
   {
     "name": "Banana Bread",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
+    "crosses": "Banana OG x Lamb's Bread",
+    "terpenes": [
+      "Limonene",
+      "Myrcene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "β-Pinene",
+      "β-Ocimene",
+      "Fenchol",
+      "Terpineol",
+      "Linalool",
+      "α-Pinene",
+      "α-Bisabolol",
+      "Borneol",
+      "Fenchone",
+      "Camphene",
+      "Caryophyllene Oxide",
+      "Nerolidol",
+      "Terpinolene",
+      "trans-β-Farnesene"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -4576,8 +4637,25 @@
   {
     "name": "BK Satellite",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
+    "crosses": "Legend of Nigeria x Milky Way",
+    "terpenes": [
+      "β-Caryophyllene",
+      "Limonene",
+      "α-Humulene",
+      "Linalool",
+      "Terpineol",
+      "Fenchol",
+      "Myrcene",
+      "β-Pinene",
+      "Terpinolene",
+      "α-Pinene",
+      "Borneol",
+      "β-Ocimene",
+      "Caryophyllene Oxide",
+      "Camphene",
+      "trans-β-Farnesene",
+      "Nerolidol"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -4904,6 +4982,31 @@
     ]
   },
   {
+    "name": "Black Ice",
+    "type": "",
+    "crosses": "hybrids Black Domina x White Widow",
+    "terpenes": [
+      "β-Caryophyllene",
+      "Limonene",
+      "trans-β-Farnesene",
+      "α-Humulene",
+      "Linalool",
+      "Nerolidol",
+      "Myrcene",
+      "α-Cedrene",
+      "β-Pinene",
+      "Terpineol",
+      "α-Pinene",
+      "Caryophyllene Oxide",
+      "Fenchol",
+      "Camphene",
+      "Borneol",
+      "α-Bisabolol"
+    ],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "black jack",
     "type": "Hybrid",
     "crosses": "Black Domina x Jack Herer",
@@ -5050,7 +5153,26 @@
     "terpenes": [
       "Pinene",
       "Limonene",
-      "Linalool"
+      "Linalool",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "α-Bisabolol",
+      "β-Pinene",
+      "Terpineol",
+      "Myrcene",
+      "α-Pinene",
+      "Fenchol",
+      "Caryophyllene Oxide",
+      "Nerolidol",
+      "β-Ocimene",
+      "Fenchone",
+      "Borneol",
+      "Sabinene",
+      "Camphene",
+      "trans-β-Farnesene",
+      "Geraniol",
+      "Terpinolene",
+      "Pulegone"
     ],
     "flavors": [
       "Diesel",
@@ -5576,8 +5698,25 @@
   {
     "name": "Blue Andeze",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
+    "crosses": "Thin Mint Cookies x DJ Short's Blueberry",
+    "terpenes": [
+      "Limonene",
+      "Linalool",
+      "β-Caryophyllene",
+      "Myrcene",
+      "β-Pinene",
+      "trans-β-Farnesene",
+      "Terpineol",
+      "Fenchol",
+      "α-Humulene",
+      "α-Pinene",
+      "Nerolidol",
+      "Borneol",
+      "Camphene",
+      "Geraniol",
+      "Caryophyllene Oxide",
+      "Terpinolene"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -5883,6 +6022,14 @@
   },
   {
     "name": "Blue Dream x Tropicana Cookies",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Blue Face",
     "type": "",
     "crosses": "",
     "terpenes": [],
@@ -7397,7 +7544,17 @@
     "terpenes": [
       "Myrcene",
       "Limonene",
-      "Caryophyllene"
+      "Caryophyllene",
+      "δ-Limonene",
+      "β-Caryophyllene",
+      "β-Myrcene",
+      "Linalool",
+      "α-Humulene",
+      "β-Pinene",
+      "Terpinolene",
+      "α-Bisabolol",
+      "α-Pinene",
+      "trans-Nerolidol"
     ],
     "flavors": [
       "Citrus",
@@ -8590,6 +8747,14 @@
       "Uplifted",
       "Happy"
     ]
+  },
+  {
+    "name": "Cakewalk",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
   },
   {
     "name": "Cakez",
@@ -9978,8 +10143,25 @@
   {
     "name": "Chem Dawg",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
+    "crosses": "Thai x Nepalese",
+    "terpenes": [
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Linalool",
+      "Limonene",
+      "α-Bisabolol",
+      "Myrcene",
+      "Fenchol",
+      "Terpineol",
+      "Nerolidol",
+      "β-Pinene",
+      "Caryophyllene Oxide",
+      "Borneol",
+      "α-Pinene",
+      "trans-β-Farnesene",
+      "Camphene",
+      "Sabinene"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -10933,7 +11115,22 @@
     "terpenes": [
       "Myrcene",
       "Caryophyllene",
-      "Pinene"
+      "Pinene",
+      "β-Caryophyllene",
+      "Limonene",
+      "α-Humulene",
+      "α-Bisabolol",
+      "Linalool",
+      "Valencene",
+      "β-Pinene",
+      "Terpineol",
+      "Fenchol",
+      "α-Pinene",
+      "trans-β-Farnesene",
+      "Caryophyllene Oxide",
+      "Citronellol",
+      "Borneol",
+      "Camphene"
     ],
     "flavors": [
       "Cherry",
@@ -11338,7 +11535,31 @@
     "name": "Chrome",
     "type": "",
     "crosses": "Biscotti x Fruit Gushers",
-    "terpenes": [],
+    "terpenes": [
+      "Limonene",
+      "β-Caryophyllene",
+      "Linalool",
+      "Myrcene",
+      "Guaiol",
+      "α-Humulene",
+      "α-Bisabolol",
+      "Terpineol",
+      "β-Ocimene",
+      "Fenchol",
+      "β-Pinene",
+      "Valencene",
+      "α-Pinene",
+      "Nerolidol",
+      "Fenchone",
+      "Terpinolene",
+      "Borneol",
+      "Nerol",
+      "Caryophyllene Oxide",
+      "Camphene",
+      "Geraniol",
+      "trans-β-Farnesene",
+      "Citronellol"
+    ],
     "flavors": [],
     "effects": [
       "Relaxed",
@@ -13509,6 +13730,14 @@
     "effects": []
   },
   {
+    "name": "Divorce Cake",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Do-lato x L.T.P. #1",
     "type": "",
     "crosses": "",
@@ -13980,6 +14209,14 @@
     "effects": []
   },
   {
+    "name": "Dosidos",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Dosilato",
     "type": "",
     "crosses": "",
@@ -14116,6 +14353,25 @@
     "type": "",
     "crosses": "",
     "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Double Stack",
+    "type": "",
+    "crosses": "Apple Fritter x Jet Fuel Gelato",
+    "terpenes": [
+      "β-Myrcene",
+      "β-Caryophyllene",
+      "δ-Limonene",
+      "α-Humulene",
+      "Linalool",
+      "β-Pinene",
+      "α-Bisabolol",
+      "α-Pinene",
+      "trans-Nerolidol",
+      "Camphene"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -14957,6 +15213,14 @@
   },
   {
     "name": "Dutch Treat BHO",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "E-85",
     "type": "",
     "crosses": "",
     "terpenes": [],
@@ -18487,7 +18751,24 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Linalool"
+      "Linalool",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "trans-β-Farnesene",
+      "Fenchol",
+      "α-Bisabolol",
+      "Terpineol",
+      "Nerolidol",
+      "β-Pinene",
+      "α-Pinene",
+      "Caryophyllene Oxide",
+      "Borneol",
+      "β-Ocimene",
+      "Myrcene",
+      "α-Cedrene",
+      "Fenchone",
+      "Camphene",
+      "Eucalyptol"
     ],
     "flavors": [
       "Diesel",
@@ -21121,7 +21402,16 @@
     "terpenes": [
       "Caryophyllene",
       "Myrcene",
-      "Limonene"
+      "Limonene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "δ-Limonene",
+      "Isopulegol",
+      "β-Pinene",
+      "β-Myrcene",
+      "Linalool",
+      "α-Bisabolol",
+      "α-Pinene"
     ],
     "flavors": [
       "Pungent",
@@ -22085,7 +22375,20 @@
     "terpenes": [
       "Caryophyllene",
       "Myrcene",
-      "Limonene"
+      "Limonene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Linalool",
+      "α-Bisabolol",
+      "trans-β-Farnesene",
+      "Nerolidol",
+      "Terpineol",
+      "β-Pinene",
+      "Fenchol",
+      "Caryophyllene Oxide",
+      "α-Pinene",
+      "Borneol",
+      "Camphene"
     ],
     "flavors": [
       "Grape",
@@ -22756,6 +23059,14 @@
     "effects": []
   },
   {
+    "name": "Grapez",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Gravedigger OG x Skunkbearer OG",
     "type": "",
     "crosses": "",
@@ -22895,7 +23206,25 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Myrcene"
+      "Myrcene",
+      "β-Caryophyllene",
+      "Linalool",
+      "δ-Limonene",
+      "β-Pinene",
+      "β-Farnesene",
+      "Thymol",
+      "α-Humulene",
+      "Endo-Fenchyl Alcohol",
+      "β-Myrcene",
+      "cis-Nerolidol",
+      "α-Cedrene",
+      "Carvacrol",
+      "Geranyl Acetate",
+      "β-Cedrene",
+      "D-Isomenthone",
+      "α-Terpineol",
+      "Fenchone",
+      "Thujone"
     ],
     "flavors": [
       "Skunk",
@@ -23957,7 +24286,24 @@
     "terpenes": [
       "Caryophyllene",
       "Myrcene",
-      "Limonene"
+      "Limonene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "α-Pinene",
+      "α-Bisabolol",
+      "Linalool",
+      "Nerolidol",
+      "Caryophyllene Oxide",
+      "Fenchol",
+      "β-Pinene",
+      "Terpineol",
+      "trans-β-Farnesene",
+      "Borneol",
+      "Camphene",
+      "β-Ocimene",
+      "Fenchone",
+      "α-Cedrene",
+      "Sabinene"
     ],
     "flavors": [
       "Sweet",
@@ -24403,7 +24749,17 @@
     "name": "Hashburger",
     "type": "",
     "crosses": "Han Solo Hash Plant x Double Burger",
-    "terpenes": [],
+    "terpenes": [
+      "β-Caryophyllene",
+      "δ-Limonene",
+      "α-Humulene",
+      "β-Myrcene",
+      "β-Pinene",
+      "α-Bisabolol",
+      "α-Pinene",
+      "trans-Nerolidol",
+      "Camphene"
+    ],
     "flavors": [
       "Pine",
       "Woody",
@@ -25389,7 +25745,7 @@
   {
     "name": "High Society",
     "type": "",
-    "crosses": "",
+    "crosses": "Jet Fuel Gelato x Biscotti",
     "terpenes": [
       "β-Linalool"
     ],
@@ -28715,6 +29071,33 @@
     ]
   },
   {
+    "name": "Krypto Chronic",
+    "type": "",
+    "crosses": "Fruity Pebbles OG x Alien Cookies x Jet Fuel Gelato",
+    "terpenes": [
+      "Limonene",
+      "β-Caryophyllene",
+      "Linalool",
+      "α-Humulene",
+      "β-Pinene",
+      "Fenchol",
+      "Nerolidol",
+      "Terpineol",
+      "Myrcene",
+      "α-Pinene",
+      "trans-β-Farnesene",
+      "α-Bisabolol",
+      "Caryophyllene Oxide",
+      "Camphene",
+      "Borneol",
+      "Terpinolene",
+      "Geraniol",
+      "β-Ocimene"
+    ],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "kryptochronic",
     "type": "Hybrid",
     "crosses": "Fruity Pebbles OG x Alien Cookies x Jet Fuel Gelato",
@@ -28869,7 +29252,23 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Linalool"
+      "Linalool",
+      "β-Caryophyllene",
+      "Myrcene",
+      "α-Humulene",
+      "trans-β-Farnesene",
+      "Valencene",
+      "β-Pinene",
+      "α-Bisabolol",
+      "Fenchol",
+      "Terpineol",
+      "α-Pinene",
+      "Nerolidol",
+      "Camphene",
+      "Borneol",
+      "Terpinolene",
+      "Caryophyllene Oxide",
+      "Geraniol"
     ],
     "flavors": [
       "Mint",
@@ -29012,6 +29411,14 @@
   },
   {
     "name": "L'Orange BHO",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "La Bomba",
     "type": "",
     "crosses": "",
     "terpenes": [],
@@ -30685,7 +31092,21 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Myrcene"
+      "Myrcene",
+      "Linalool",
+      "β-Caryophyllene",
+      "β-Pinene",
+      "α-Humulene",
+      "trans-β-Farnesene",
+      "Terpineol",
+      "Fenchol",
+      "α-Pinene",
+      "Nerolidol",
+      "Camphene",
+      "Borneol",
+      "Geraniol",
+      "Terpinolene",
+      "Caryophyllene Oxide"
     ],
     "flavors": [
       "Lemon",
@@ -32571,7 +32992,25 @@
     "terpenes": [
       "Limonene",
       "Caryophyllene",
-      "Pinene"
+      "Pinene",
+      "β-Caryophyllene",
+      "Linalool",
+      "α-Bisabolol",
+      "α-Humulene",
+      "Terpineol",
+      "Fenchol",
+      "Valencene",
+      "Myrcene",
+      "Nerolidol",
+      "β-Pinene",
+      "Caryophyllene Oxide",
+      "α-Pinene",
+      "Borneol",
+      "trans-β-Farnesene",
+      "β-Ocimene",
+      "Terpinolene",
+      "Fenchone",
+      "Camphene"
     ],
     "flavors": [
       "Citrus",
@@ -36607,7 +37046,17 @@
     "terpenes": [
       "Myrcene",
       "Caryophyllene",
-      "Pinene"
+      "Pinene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "δ-Limonene",
+      "β-Myrcene",
+      "Linalool",
+      "Guaiol",
+      "α-Bisabolol",
+      "Caryophyllene Oxide",
+      "β-Pinene",
+      "α-Pinene"
     ],
     "flavors": [
       "Earthy",
@@ -37209,7 +37658,21 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Myrcene"
+      "Myrcene",
+      "β-Caryophyllene",
+      "Linalool",
+      "trans-β-Farnesene",
+      "α-Humulene",
+      "Nerolidol",
+      "Terpineol",
+      "β-Pinene",
+      "Fenchol",
+      "α-Pinene",
+      "Borneol",
+      "Caryophyllene Oxide",
+      "α-Bisabolol",
+      "Terpinolene",
+      "Camphene"
     ],
     "flavors": [
       "Grape",
@@ -38636,6 +39099,30 @@
     "effects": []
   },
   {
+    "name": "Original Glue",
+    "type": "",
+    "crosses": "Chem's Sister x Sour Dubb x Chocolate Diesel",
+    "terpenes": [
+      "β-Caryophyllene",
+      "Linalool",
+      "Limonene",
+      "Myrcene",
+      "α-Humulene",
+      "trans-β-Farnesene",
+      "Nerolidol",
+      "Terpineol",
+      "Fenchol",
+      "β-Pinene",
+      "Caryophyllene Oxide",
+      "Borneol",
+      "β-Ocimene",
+      "α-Pinene",
+      "Camphene"
+    ],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Original SFV Og",
     "type": "",
     "crosses": "",
@@ -39056,7 +39543,21 @@
     "terpenes": [
       "Limonene",
       "Myrcene",
-      "Caryophyllene"
+      "Caryophyllene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Guaiol",
+      "trans-β-Farnesene",
+      "α-Bisabolol",
+      "β-Pinene",
+      "Linalool",
+      "Fenchol",
+      "Terpineol",
+      "α-Pinene",
+      "Nerolidol",
+      "Camphene",
+      "Borneol",
+      "Caryophyllene Oxide"
     ],
     "flavors": [
       "Grapefruit",
@@ -39601,7 +40102,16 @@
     "terpenes": [
       "Limonene",
       "Linalool",
-      "Caryophyllene"
+      "Caryophyllene",
+      "β-Caryophyllene",
+      "δ-Limonene",
+      "α-Humulene",
+      "β-Myrcene",
+      "α-Bisabolol",
+      "Isopulegol",
+      "β-Pinene",
+      "α-Pinene",
+      "trans-Nerolidol"
     ],
     "flavors": [
       "Tropical",
@@ -40557,7 +41067,14 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Humulene"
+      "Humulene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Linalool",
+      "δ-Limonene",
+      "α-Bisabolol",
+      "Isopulegol",
+      "β-Myrcene"
     ],
     "flavors": [
       "Nutty",
@@ -40801,7 +41318,24 @@
     "terpenes": [
       "Myrcene",
       "Caryophyllene",
-      "Limonene"
+      "Limonene",
+      "β-Caryophyllene",
+      "Linalool",
+      "α-Humulene",
+      "β-Pinene",
+      "Terpineol",
+      "Fenchol",
+      "trans-β-Farnesene",
+      "α-Pinene",
+      "β-Ocimene",
+      "α-Bisabolol",
+      "Valencene",
+      "Fenchone",
+      "Camphene",
+      "Nerolidol",
+      "Borneol",
+      "Terpinolene",
+      "Caryophyllene Oxide"
     ],
     "flavors": [
       "Sweet",
@@ -40989,7 +41523,20 @@
     "terpenes": [
       "Limonene",
       "Caryophyllene",
-      "Linalool"
+      "Linalool",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "trans-β-Farnesene",
+      "β-Pinene",
+      "Nerolidol",
+      "Myrcene",
+      "α-Pinene",
+      "Terpineol",
+      "Fenchol",
+      "Caryophyllene Oxide",
+      "Camphene",
+      "Terpinolene",
+      "Borneol"
     ],
     "flavors": [
       "Nutty",
@@ -41177,7 +41724,14 @@
     "name": "Pineapple Donut",
     "type": "",
     "crosses": "Franken Cakes",
-    "terpenes": [],
+    "terpenes": [
+      "β-Myrcene",
+      "δ-Limonene",
+      "β-Caryophyllene",
+      "Linalool",
+      "β-Pinene",
+      "α-Pinene"
+    ],
     "flavors": [
       "Pineapple",
       "Sweet",
@@ -41632,7 +42186,26 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Myrcene"
+      "Myrcene",
+      "β-Caryophyllene",
+      "β-Ocimene",
+      "α-Humulene",
+      "α-Bisabolol",
+      "Linalool",
+      "α-Pinene",
+      "Valencene",
+      "Δ3-Carene",
+      "β-Pinene",
+      "Terpineol",
+      "Fenchol",
+      "Caryophyllene Oxide",
+      "Nerolidol",
+      "trans-β-Farnesene",
+      "Borneol",
+      "Camphene",
+      "Pulegone",
+      "Eucalyptol",
+      "γ-Terpinene"
     ],
     "flavors": [
       "Pineapple",
@@ -41721,7 +42294,12 @@
       "Caryophyllene",
       "Limonene",
       "Myrcene",
-      "Linalool"
+      "β-Caryophyllene",
+      "β-Myrcene",
+      "δ-Limonene",
+      "α-Humulene",
+      "Linalool",
+      "β-Pinene"
     ],
     "flavors": [
       "Mint",
@@ -41924,7 +42502,15 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Myrcene"
+      "Myrcene",
+      "β-Myrcene",
+      "β-Caryophyllene",
+      "δ-Limonene",
+      "α-Humulene",
+      "Linalool",
+      "β-Pinene",
+      "α-Pinene",
+      "α-Bisabolol"
     ],
     "flavors": [
       "Sweet",
@@ -42350,7 +42936,15 @@
     "name": "Planetary OG",
     "type": "",
     "crosses": "Area 41",
-    "terpenes": [],
+    "terpenes": [
+      "β-Caryophyllene",
+      "Linalool",
+      "δ-Limonene",
+      "β-Myrcene",
+      "β-Pinene",
+      "α-Bisabolol",
+      "α-Pinene"
+    ],
     "flavors": [
       "Citrus",
       "Diesel",
@@ -43919,7 +44513,17 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Pinene"
+      "Pinene",
+      "δ-Limonene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Linalool",
+      "β-Myrcene",
+      "β-Pinene",
+      "α-Pinene",
+      "α-Bisabolol",
+      "β-Ocimene",
+      "Camphene"
     ],
     "flavors": [
       "Grape",
@@ -43972,7 +44576,24 @@
     "name": "Purple Push Pop",
     "type": "",
     "crosses": "Ice Cream Cake x Jealousy",
-    "terpenes": [],
+    "terpenes": [
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Linalool",
+      "α-Bisabolol",
+      "Terpineol",
+      "Limonene",
+      "trans-β-Farnesene",
+      "Fenchol",
+      "Nerolidol",
+      "Caryophyllene Oxide",
+      "Borneol",
+      "Fenchone",
+      "β-Pinene",
+      "Myrcene",
+      "β-Ocimene",
+      "Eucalyptol"
+    ],
     "flavors": [
       "Berry",
       "Blueberry",
@@ -44516,6 +45137,14 @@
       "Giggly",
       "Tingly"
     ]
+  },
+  {
+    "name": "Rainbow Sherbert #11",
+    "type": "",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [],
+    "effects": []
   },
   {
     "name": "rainbow sherbert 11",
@@ -45329,8 +45958,27 @@
   {
     "name": "Rockstar",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
+    "crosses": "Rockbud x Sensi Star",
+    "terpenes": [
+      "Limonene",
+      "β-Caryophyllene",
+      "Linalool",
+      "α-Humulene",
+      "α-Pinene",
+      "β-Pinene",
+      "trans-β-Farnesene",
+      "Fenchol",
+      "Terpineol",
+      "α-Bisabolol",
+      "Myrcene",
+      "Nerolidol",
+      "β-Ocimene",
+      "Camphene",
+      "Caryophyllene Oxide",
+      "Borneol",
+      "Terpinolene",
+      "Fenchone"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -45725,7 +46373,14 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Linalool"
+      "Linalool",
+      "β-Caryophyllene",
+      "δ-Limonene",
+      "β-Myrcene",
+      "α-Humulene",
+      "β-Pinene",
+      "α-Pinene",
+      "trans-Nerolidol"
     ],
     "flavors": [
       "Sweet",
@@ -46281,7 +46936,30 @@
     "terpenes": [
       "Myrcene",
       "Limonene",
-      "Caryophyllene"
+      "Caryophyllene",
+      "Terpinolene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "β-Ocimene",
+      "β-Pinene",
+      "α-Pinene",
+      "trans-β-Farnesene",
+      "Linalool",
+      "Terpineol",
+      "α-Phellandrene",
+      "Δ3-Carene",
+      "α-Terpinene",
+      "γ-Terpinene",
+      "Fenchol",
+      "Caryophyllene Oxide",
+      "Nerolidol",
+      "α-Bisabolol",
+      "Sabinene Hydrate",
+      "Eucalyptol",
+      "Sabinene",
+      "Borneol",
+      "p-Cymene",
+      "Camphene"
     ],
     "flavors": [
       "Earthy",
@@ -46563,7 +47241,14 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Linalool"
+      "Linalool",
+      "β-Caryophyllene",
+      "δ-Limonene",
+      "α-Humulene",
+      "β-Myrcene",
+      "β-Pinene",
+      "α-Pinene",
+      "trans-Nerolidol"
     ],
     "flavors": [
       "Vanilla",
@@ -48389,6 +49074,38 @@
     "effects": []
   },
   {
+    "name": "Sour Haze",
+    "type": "",
+    "crosses": "Sour Diesel x unknown Haze",
+    "terpenes": [
+      "Terpinolene",
+      "Limonene",
+      "β-Caryophyllene",
+      "Terpineol",
+      "Myrcene",
+      "β-Ocimene",
+      "Linalool",
+      "Fenchol",
+      "β-Pinene",
+      "α-Humulene",
+      "Nerolidol",
+      "α-Pinene",
+      "Borneol",
+      "γ-Terpinene",
+      "α-Terpinene",
+      "α-Phellandrene",
+      "Δ3-Carene",
+      "α-Bisabolol",
+      "Sabinene",
+      "trans-β-Farnesene",
+      "Sabinene Hydrate",
+      "Geraniol",
+      "Camphene"
+    ],
+    "flavors": [],
+    "effects": []
+  },
+  {
     "name": "Sour Jack",
     "type": "",
     "crosses": "",
@@ -48626,7 +49343,26 @@
     "name": "Sour Peaches",
     "type": "",
     "crosses": "Moroccan Peaches x AJ's Sour Diesel",
-    "terpenes": [],
+    "terpenes": [
+      "Limonene",
+      "β-Caryophyllene",
+      "Myrcene",
+      "α-Humulene",
+      "β-Pinene",
+      "α-Pinene",
+      "Linalool",
+      "Terpineol",
+      "β-Ocimene",
+      "α-Bisabolol",
+      "Fenchol",
+      "Fenchone",
+      "Camphene",
+      "Nerolidol",
+      "Borneol",
+      "Caryophyllene Oxide",
+      "trans-β-Farnesene",
+      "Terpinolene"
+    ],
     "flavors": [
       "Peach",
       "Apricot",
@@ -49312,7 +50048,23 @@
     "terpenes": [
       "Limonene",
       "Caryophyllene",
-      "Linalool"
+      "Linalool",
+      "β-Caryophyllene",
+      "Myrcene",
+      "α-Humulene",
+      "α-Bisabolol",
+      "trans-β-Farnesene",
+      "Valencene",
+      "Nerolidol",
+      "β-Pinene",
+      "Terpineol",
+      "α-Pinene",
+      "Fenchol",
+      "Camphene",
+      "Borneol",
+      "Terpinolene",
+      "Caryophyllene Oxide",
+      "Fenchone"
     ],
     "flavors": [
       "Grape",
@@ -49977,7 +50729,24 @@
     "terpenes": [
       "Caryophyllene",
       "Myrcene",
-      "Limonene"
+      "Limonene",
+      "β-Caryophyllene",
+      "Linalool",
+      "α-Humulene",
+      "Nerolidol",
+      "trans-β-Farnesene",
+      "β-Pinene",
+      "Terpineol",
+      "Fenchol",
+      "α-Bisabolol",
+      "α-Pinene",
+      "Terpinolene",
+      "β-Ocimene",
+      "Caryophyllene Oxide",
+      "Borneol",
+      "Camphene",
+      "α-Cedrene",
+      "Fenchone"
     ],
     "flavors": [
       "Strawberry",
@@ -50212,6 +50981,22 @@
     "type": "",
     "crosses": "",
     "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Strawberry Kush",
+    "type": "",
+    "crosses": "Strawberry Cough x pungent OG Kush",
+    "terpenes": [
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Linalool",
+      "δ-Limonene",
+      "α-Bisabolol",
+      "Isopulegol",
+      "trans-Nerolidol"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -51359,7 +52144,24 @@
     "terpenes": [
       "Terpinolene",
       "Myrcene",
-      "Caryophyllene"
+      "Caryophyllene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Limonene",
+      "trans-β-Farnesene",
+      "Linalool",
+      "Valencene",
+      "Terpineol",
+      "Fenchol",
+      "β-Pinene",
+      "Caryophyllene Oxide",
+      "Nerolidol",
+      "Borneol",
+      "Fenchone",
+      "α-Pinene",
+      "Geraniol",
+      "α-Bisabolol",
+      "Camphene"
     ],
     "flavors": [
       "Citrus",
@@ -53940,7 +54742,21 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Pinene"
+      "Pinene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "Linalool",
+      "α-Bisabolol",
+      "trans-β-Farnesene",
+      "Nerolidol",
+      "Terpineol",
+      "Fenchol",
+      "β-Pinene",
+      "Caryophyllene Oxide",
+      "Myrcene",
+      "α-Pinene",
+      "Borneol",
+      "α-Cedrene"
     ],
     "flavors": [
       "Tropical",
@@ -56523,7 +57339,18 @@
     "terpenes": [
       "Limonene",
       "Caryophyllene",
-      "Myrcene"
+      "Myrcene",
+      "δ-Limonene",
+      "β-Caryophyllene",
+      "Linalool",
+      "β-Myrcene",
+      "α-Humulene",
+      "β-Pinene",
+      "α-Pinene",
+      "trans-Nerolidol",
+      "Terpinolene",
+      "α-Bisabolol",
+      "Camphene"
     ],
     "flavors": [
       "Grape",
@@ -56830,7 +57657,20 @@
     "terpenes": [
       "Caryophyllene",
       "Limonene",
-      "Myrcene"
+      "Myrcene",
+      "Linalool",
+      "β-Caryophyllene",
+      "β-Pinene",
+      "Fenchol",
+      "trans-β-Farnesene",
+      "Terpineol",
+      "α-Humulene",
+      "Nerolidol",
+      "α-Pinene",
+      "Borneol",
+      "Camphene",
+      "Geraniol",
+      "Caryophyllene Oxide"
     ],
     "flavors": [
       "Grape",
@@ -56873,8 +57713,25 @@
   {
     "name": "Ze Chem",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
+    "crosses": "Z x Chemdawg",
+    "terpenes": [
+      "β-Caryophyllene",
+      "Limonene",
+      "α-Humulene",
+      "α-Bisabolol",
+      "Myrcene",
+      "Fenchol",
+      "β-Pinene",
+      "Caryophyllene Oxide",
+      "Linalool",
+      "α-Pinene",
+      "Terpineol",
+      "Nerolidol",
+      "β-Ocimene",
+      "Borneol",
+      "trans-β-Farnesene",
+      "Camphene"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -56943,6 +57800,29 @@
     "type": "",
     "crosses": "",
     "terpenes": [],
+    "flavors": [],
+    "effects": []
+  },
+  {
+    "name": "Zelato",
+    "type": "",
+    "crosses": "Zkittlez x Gelato",
+    "terpenes": [
+      "β-Caryophyllene",
+      "Linalool",
+      "trans-β-Farnesene",
+      "α-Humulene",
+      "Limonene",
+      "Nerolidol",
+      "Terpineol",
+      "Fenchol",
+      "Caryophyllene Oxide",
+      "α-Cedrene",
+      "α-Bisabolol",
+      "β-Pinene",
+      "Borneol",
+      "Guaiol"
+    ],
     "flavors": [],
     "effects": []
   },
@@ -57215,7 +58095,17 @@
     "terpenes": [
       "Limonene",
       "Caryophyllene",
-      "Linalool"
+      "Linalool",
+      "δ-Limonene",
+      "β-Caryophyllene",
+      "α-Humulene",
+      "α-Pinene",
+      "β-Pinene",
+      "β-Myrcene",
+      "α-Bisabolol",
+      "trans-Nerolidol",
+      "β-Ocimene",
+      "Camphene"
     ],
     "flavors": [
       "Soap",
@@ -57360,7 +58250,24 @@
     "terpenes": [
       "Myrcene",
       "Limonene",
-      "Caryophyllene"
+      "Caryophyllene",
+      "β-Caryophyllene",
+      "Linalool",
+      "α-Humulene",
+      "Fenchol",
+      "trans-β-Farnesene",
+      "Terpineol",
+      "β-Pinene",
+      "α-Bisabolol",
+      "α-Pinene",
+      "Nerolidol",
+      "Caryophyllene Oxide",
+      "Terpinolene",
+      "Borneol",
+      "Camphene",
+      "α-Cedrene",
+      "β-Ocimene",
+      "Isopulegol"
     ],
     "flavors": [
       "Sweet",
