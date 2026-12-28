@@ -11453,11 +11453,29 @@
   },
   {
     "name": "Chocolate Oranges #25",
-    "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "type": "Hybrid",
+    "crosses": "Mint Chocolate Chip x Orange Valley OG",
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Linalool",
+      "α-Pinene",
+      "β-Myrcene",
+      "α-Humulene",
+      "β-Caryophyllene"
+    ],
+    "flavors": [
+      "Lemon",
+      "Mint",
+      "Orange",
+      "Sharp Citrus"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ]
   },
   {
     "name": "Chocolate Oranges #25 x SFV OG x Skunkbe",
@@ -17887,11 +17905,26 @@
   },
   {
     "name": "Gak Smoovie #5",
-    "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "type": "Hybrid",
+    "crosses": "Gak x 4 Locoz",
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene"
+    ],
+    "flavors": [
+      "Fruity",
+      "Herbal",
+      "Melon",
+      "Sweet",
+      "Sweet Melon"
+    ],
+    "effects": [
+      "Calm",
+      "Creative",
+      "Happy",
+      "Uplifted"
+    ]
   },
   {
     "name": "Gak Smoovie #5 x Super Freak",
@@ -53087,6 +53120,47 @@
     "effects": []
   },
   {
+    "name": "That Change The",
+    "type": "",
+    "crosses": "",
+    "terpenes": [
+      "Myrcene",
+      "Limonene",
+      "Caryophyllene",
+      "Pinene",
+      "Linalool",
+      "Terpinolene"
+    ],
+    "flavors": [
+      "Earthy, Musky, Clove, Herbal",
+      "Citrus, Lemon, Orange",
+      "Spicy, Peppery, Woody",
+      "Fresh Pine Needles, Herbal",
+      "Floral, Lavender, Sweet",
+      "Fruity, Floral, Piney, Fresh"
+    ],
+    "effects": [
+      "Deeply Relaxing",
+      "Sedative",
+      "Body-Heavy",
+      "Uplifting",
+      "Mood-Boosting",
+      "Stress-Relieving",
+      "Grounding",
+      "Soothing",
+      "Interacts With Cb2 Receptors",
+      "Alertness",
+      "Mental Clarity",
+      "Focus",
+      "Calming",
+      "Tranquil",
+      "Sleep-Supporting",
+      "Energetic",
+      "Creative",
+      "Head-Forward"
+    ]
+  },
+  {
     "name": "thc bomb",
     "type": "Hybrid",
     "crosses": "",
@@ -53384,11 +53458,34 @@
   },
   {
     "name": "The Rucker #1",
-    "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "type": "Hybrid",
+    "crosses": "Y Life x Snowman",
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Humulene"
+    ],
+    "flavors": [
+      "Berry",
+      "Blueberry",
+      "Diesel",
+      "Earthy",
+      "Flowery",
+      "Lemon",
+      "Pine",
+      "Sweet",
+      "Tropical",
+      "Woody"
+    ],
+    "effects": [
+      "Creative",
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Sleepy",
+      "Uplifted"
+    ]
   },
   {
     "name": "The Rucker #1 x Cake Crasher",
@@ -57894,11 +57991,23 @@
   },
   {
     "name": "Zhem Pai",
-    "type": "",
+    "type": "Hybrid",
     "crosses": "Z x Keylime Chem",
     "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "flavors": [
+      "Candy",
+      "Herbal",
+      "Spice",
+      "Sweet"
+    ],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Stoney",
+      "Talkative"
+    ]
   },
   {
     "name": "Zimosa",

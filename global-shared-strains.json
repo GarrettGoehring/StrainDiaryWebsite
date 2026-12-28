@@ -1,5 +1,607 @@
 [
   {
+    "name": "Zhem Pai",
+    "brand": "Notorious Terpz",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "67%",
+    "rating": 8.9,
+    "flavors": [
+      "Candy",
+      "Herbal",
+      "Spice",
+      "Sweet"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Stoney",
+      "Talkative"
+    ],
+    "sharedAt": "2026-12-28T05:18:39.089Z"
+  },
+  {
+    "name": "Pomelo Crunch",
+    "brand": "Baba Ku",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "74%",
+    "rating": 9.200000000000001,
+    "flavors": [
+      "Floral",
+      "Fruit Cocktail",
+      "Funk",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Pinene",
+      "Caryophyllene",
+      "Humulene"
+    ],
+    "effects": [
+      "Calm",
+      "Pain Relief",
+      "Relaxed",
+      "Sleepy"
+    ],
+    "sharedAt": "2026-12-28T05:18:38.532Z"
+  },
+  {
+    "name": "Sour Ztraws",
+    "brand": "Baba Ku",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "82%",
+    "rating": 8.4,
+    "flavors": [
+      "Herbal",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene",
+      "Linalool"
+    ],
+    "effects": [
+      "Calm",
+      "Pain Relief",
+      "Relaxed",
+      "Stoney"
+    ],
+    "sharedAt": "2026-12-28T05:18:37.942Z"
+  },
+  {
+    "name": "Lulu Lemonade",
+    "brand": "Baba Ku",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "80%",
+    "rating": 8.3,
+    "flavors": [
+      "Citrus",
+      "Lemon",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Caryophyllene",
+      "Myrcene",
+      "Humulene",
+      "Linalool"
+    ],
+    "effects": [
+      "Creative",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:37.327Z"
+  },
+  {
+    "name": "Super Sour",
+    "brand": "Mountain Man Melts",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "70%",
+    "rating": 7.6000000000000005,
+    "flavors": [
+      "Earthy",
+      "Funk",
+      "Sour"
+    ],
+    "terpenes": [
+      "β-Caryophyllene",
+      "β-Limonene",
+      "α-Humulene",
+      "Myrcene",
+      "Linalool",
+      "α-Bisabolol",
+      "Valencene",
+      "β-Pinene",
+      "Trans-β-Farnesene",
+      "Nerolidol",
+      "α-Pinene",
+      "Fenchol",
+      "Terpineol",
+      "Camphene",
+      "Borneol",
+      "Terpinolene",
+      "Fenchone",
+      "β-Ocimene",
+      "Citronellol"
+    ],
+    "effects": [
+      "Calm",
+      "Creative",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:36.739Z"
+  },
+  {
+    "name": "Blumosa",
+    "brand": "Rosin Tech Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "69%",
+    "rating": 7.800000000000001,
+    "flavors": [
+      "Berry",
+      "Blueberry",
+      "Citrus",
+      "Earthy",
+      "Grapefruit",
+      "Orange",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Linalool"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:36.100Z"
+  },
+  {
+    "name": "Trop-Cherry x Honey Banana #33",
+    "brand": "Only Grow Organic",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "73%",
+    "rating": 8,
+    "flavors": [
+      "Banana",
+      "Candy",
+      "Fruit Punch",
+      "Funk",
+      "Rotten",
+      "Tropical"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-28T05:18:35.395Z"
+  },
+  {
+    "name": "Strawberry Goddess",
+    "brand": "Only Grow Organic",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "72%",
+    "rating": 8.200000000000001,
+    "flavors": [
+      "Floral",
+      "Strawberry",
+      "Sweet"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Pain Relief",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-28T05:18:34.676Z"
+  },
+  {
+    "name": "Creamosa",
+    "brand": "Have Hash",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "68%",
+    "rating": 6,
+    "flavors": [
+      "Cake",
+      "Dough"
+    ],
+    "terpenes": [
+      "β-Caryophyllene",
+      "β-Limonene",
+      "α-Humulene",
+      "α-Pinene",
+      "Linalool",
+      "β-Pinene",
+      "β-Ocimene",
+      "Guaiol",
+      "Trans-β-Farnesene",
+      "Terpineol",
+      "Myrcene",
+      "α-Bisabolol",
+      "Fenchol",
+      "Camphene",
+      "Nerolidol",
+      "Fenchone",
+      "Borneol",
+      "Terpinolene",
+      "Citronellol",
+      "Sabinene"
+    ],
+    "effects": [
+      "Calm",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:34.055Z"
+  },
+  {
+    "name": "Whitethorn Rose · The Bryantist",
+    "brand": "The Bryantist",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "68%",
+    "rating": 9.4,
+    "flavors": [
+      "Cherry",
+      "Citrus",
+      "Fruit Punch",
+      "Sweet",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Myrcene",
+      "Caryophyllene"
+    ],
+    "effects": [
+      "Creative",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:33.338Z"
+  },
+  {
+    "name": "Mashup",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "63%",
+    "rating": 8,
+    "flavors": [
+      "Bread",
+      "Creamy",
+      "Earthy",
+      "Fruit",
+      "Gas",
+      "Gassy",
+      "Lemon",
+      "Melon",
+      "Spice",
+      "Sweet"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Relaxed"
+    ],
+    "sharedAt": "2026-12-28T05:18:32.718Z"
+  },
+  {
+    "name": "Vaso de Fruta",
+    "brand": "Heritage Hash Co.",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "68%",
+    "rating": 8.4,
+    "flavors": [
+      "Sharp Citrus",
+      "Spice",
+      "Sweet Melon",
+      "Tropical"
+    ],
+    "terpenes": [
+      "Myrcene",
+      "Limonene",
+      "Caryophyllene"
+    ],
+    "effects": [
+      "Calm",
+      "Creative",
+      "Energetic",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:32.080Z"
+  },
+  {
+    "name": "LMNO-Z · 710 Labs",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "64%",
+    "rating": 9.200000000000001,
+    "flavors": [
+      "Chemical",
+      "Citrus",
+      "Diesel",
+      "Earthy",
+      "Lemon",
+      "Pungent",
+      "Skunk"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Humulene"
+    ],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:31.486Z"
+  },
+  {
+    "name": "The Rucker #1",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "69%",
+    "rating": 8.8,
+    "flavors": [
+      "Berry",
+      "Blueberry",
+      "Diesel",
+      "Earthy",
+      "Flowery",
+      "Lemon",
+      "Pine",
+      "Sweet",
+      "Tropical",
+      "Woody"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Humulene"
+    ],
+    "effects": [
+      "Creative",
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Sleepy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:30.883Z"
+  },
+  {
+    "name": "Chocolate Oranges #25",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "74%",
+    "rating": 8.9,
+    "flavors": [
+      "Lemon",
+      "Mint",
+      "Orange",
+      "Sharp Citrus"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Linalool",
+      "α-Pinene",
+      "β-Myrcene",
+      "α-Humulene",
+      "β-Caryophyllene"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:30.275Z"
+  },
+  {
+    "name": "Gak Smoovie #5",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "68%",
+    "rating": 8.9,
+    "flavors": [
+      "Fruity",
+      "Herbal",
+      "Melon",
+      "Sweet",
+      "Sweet Melon"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene"
+    ],
+    "effects": [
+      "Calm",
+      "Creative",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:29.680Z"
+  },
+  {
+    "name": "Strawberry Pop",
+    "brand": "The Bryantist",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "65%",
+    "rating": 8.200000000000001,
+    "flavors": [
+      "Creamy",
+      "Earthy",
+      "Strawberry",
+      "Sweet"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Calm",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Sleepy",
+      "Aroused",
+      "Euphoric"
+    ],
+    "sharedAt": "2026-12-28T05:18:29.117Z"
+  },
+  {
+    "name": "Honey Banana Jam",
+    "brand": "The Bryantist",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "75%",
+    "rating": 8.3,
+    "flavors": [
+      "Banana",
+      "Earthy",
+      "Honey",
+      "Sweet"
+    ],
+    "terpenes": [
+      "β-Myrcene",
+      "δ-Limonene",
+      "β-Caryophyllene"
+    ],
+    "effects": [
+      "Calm",
+      "Creative",
+      "Happy",
+      "Relaxed",
+      "Sleepy",
+      "Uplifted",
+      "Body High",
+      "Euphoric",
+      "Heady"
+    ],
+    "sharedAt": "2026-12-28T05:18:28.576Z"
+  },
+  {
+    "name": "Neon Panther",
+    "brand": "Moon Valley Cannabis",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "68%",
+    "rating": 9,
+    "flavors": [
+      "Floral",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Limonene",
+      "Linalool",
+      "β-Caryophyllene",
+      "Myrcene",
+      "β-Pinene",
+      "Trans-β-Farnesene",
+      "α-Humulene",
+      "Fenchol",
+      "Terpineol",
+      "α-Pinene",
+      "Nerolidol",
+      "Valencene",
+      "α-Bisabolol",
+      "Camphene",
+      "Borneol",
+      "Fenchone",
+      "Terpinolene",
+      "Citronellol",
+      "Geraniol",
+      "Sabinene",
+      "β-Ocimene"
+    ],
+    "effects": [
+      "Calm",
+      "Creative",
+      "Focused",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:27.511Z"
+  },
+  {
+    "name": "Wakanda",
+    "brand": "Ay Papi",
+    "form": "Concentrate",
+    "extractType": "Hash",
+    "type": "Sativa",
+    "potency": "64%",
+    "rating": 9.3,
+    "flavors": [
+      "Floral",
+      "Fruit",
+      "Funk",
+      "Herbal",
+      "Sour"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Creative",
+      "Energetic",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-28T05:18:26.615Z"
+  },
+  {
     "name": "New Money",
     "brand": "Tesoro",
     "form": "Concentrate",
@@ -147,235 +749,6 @@
       "Creative"
     ],
     "sharedAt": "2026-12-25T05:27:58.060Z"
-  },
-  {
-    "name": "Pomelo Crunch",
-    "brand": "Baba Ku",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Sativa",
-    "potency": "74%",
-    "rating": 9.200000000000001,
-    "flavors": [
-      "Floral",
-      "Fruit Cocktail",
-      "Funk",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Pinene",
-      "Caryophyllene",
-      "Humulene"
-    ],
-    "effects": [
-      "Calm",
-      "Pain Relief",
-      "Relaxed",
-      "Sleepy"
-    ],
-    "sharedAt": "2026-12-24T23:23:39.047Z"
-  },
-  {
-    "name": "Lulu Lemonade",
-    "brand": "Baba Ku",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "80%",
-    "rating": 8.3,
-    "flavors": [
-      "Citrus",
-      "Lemon",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Caryophyllene",
-      "Myrcene",
-      "Humulene",
-      "Linalool"
-    ],
-    "effects": [
-      "Creative",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-24T23:23:37.909Z"
-  },
-  {
-    "name": "Sour Ztraws",
-    "brand": "Baba Ku",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Indica",
-    "potency": "82%",
-    "rating": 8.4,
-    "flavors": [
-      "Herbal",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Myrcene",
-      "Linalool"
-    ],
-    "effects": [
-      "Calm",
-      "Pain Relief",
-      "Relaxed",
-      "Stoney"
-    ],
-    "sharedAt": "2026-12-24T23:23:37.713Z"
-  },
-  {
-    "name": "Creamosa",
-    "brand": "Have Hash",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Sativa",
-    "potency": "68%",
-    "rating": 6,
-    "flavors": [
-      "Cake",
-      "Dough"
-    ],
-    "terpenes": [
-      "β-Caryophyllene",
-      "β-Limonene",
-      "α-Humulene",
-      "α-Pinene",
-      "Linalool",
-      "β-Pinene",
-      "β-Ocimene",
-      "Guaiol",
-      "Trans-β-Farnesene",
-      "Terpineol",
-      "Myrcene",
-      "α-Bisabolol",
-      "Fenchol",
-      "Camphene",
-      "Nerolidol",
-      "Fenchone",
-      "Borneol",
-      "Terpinolene",
-      "Citronellol",
-      "Sabinene"
-    ],
-    "effects": [
-      "Calm",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-24T23:23:36.613Z"
-  },
-  {
-    "name": "Super Sour",
-    "brand": "Mountain Man Melts",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "70%",
-    "rating": 7.6000000000000005,
-    "flavors": [
-      "Earthy",
-      "Funk",
-      "Sour"
-    ],
-    "terpenes": [
-      "β-Caryophyllene",
-      "β-Limonene",
-      "α-Humulene",
-      "Myrcene",
-      "Linalool",
-      "α-Bisabolol",
-      "Valencene",
-      "β-Pinene",
-      "Trans-β-Farnesene",
-      "Nerolidol",
-      "α-Pinene",
-      "Fenchol",
-      "Terpineol",
-      "Camphene",
-      "Borneol",
-      "Terpinolene",
-      "Fenchone",
-      "β-Ocimene",
-      "Citronellol"
-    ],
-    "effects": [
-      "Calm",
-      "Creative",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-24T23:23:36.320Z"
-  },
-  {
-    "name": "Mashup",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "63%",
-    "rating": 8,
-    "flavors": [
-      "Bread",
-      "Earthy",
-      "Gas",
-      "Spice"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Happy",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-12-24T23:23:33.619Z"
-  },
-  {
-    "name": "Neon Panther",
-    "brand": "Moon Valley Cannabis",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "68%",
-    "rating": 9,
-    "flavors": [
-      "Floral",
-      "Sweet"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Linalool",
-      "β-Caryophyllene",
-      "Myrcene",
-      "β-Pinene",
-      "Trans-β-Farnesene",
-      "α-Humulene",
-      "Fenchol",
-      "Terpineol",
-      "α-Pinene",
-      "Nerolidol",
-      "Valencene",
-      "α-Bisabolol",
-      "Camphene",
-      "Borneol",
-      "Fenchone",
-      "Terpinolene",
-      "Citronellol",
-      "Geraniol",
-      "Sabinene",
-      "β-Ocimene"
-    ],
-    "effects": [
-      "Calm",
-      "Creative",
-      "Focused",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-24T23:23:28.120Z"
   },
   {
     "name": "Super boof",
@@ -2156,81 +2529,6 @@
     "sharedAt": "2026-12-24T02:10:50.739Z"
   },
   {
-    "name": "Wakanda",
-    "brand": "Ay Papi",
-    "form": "Concentrate",
-    "extractType": "Hash",
-    "type": "Sativa",
-    "potency": "64%",
-    "rating": 9.3,
-    "flavors": [
-      "Floral",
-      "Fruit",
-      "Funk",
-      "Herbal",
-      "Sour"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Creative",
-      "Energetic",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-16T05:28:17.737Z"
-  },
-  {
-    "name": "Whitethorn Rose · The Bryantist",
-    "brand": "The Bryantist",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "68%",
-    "rating": 9.4,
-    "flavors": [
-      "Cherry",
-      "Citrus",
-      "Fruit Punch",
-      "Sweet",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Limonene",
-      "Myrcene",
-      "Caryophyllene"
-    ],
-    "effects": [
-      "Creative",
-      "Focused",
-      "Happy",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-16T05:27:15.751Z"
-  },
-  {
-    "name": "Strawberry Goddess",
-    "brand": "Only Grow Organic",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "72%",
-    "rating": 8.200000000000001,
-    "flavors": [
-      "Floral",
-      "Strawberry",
-      "Sweet"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Happy",
-      "Pain Relief",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-12-16T05:18:15.433Z"
-  },
-  {
     "name": "Liferaft #44",
     "brand": "Private stock",
     "form": "Concentrate",
@@ -2275,178 +2573,6 @@
     "terpenes": [],
     "effects": [],
     "sharedAt": "2026-12-14T06:26:06.123Z"
-  },
-  {
-    "name": "Trop-Cherry x Honey Banana #33",
-    "brand": "Only Grow Organic",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "73%",
-    "rating": 8,
-    "flavors": [
-      "Banana",
-      "Candy",
-      "Fruit Punch",
-      "Funk",
-      "Rotten",
-      "Tropical"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Focused",
-      "Relaxed"
-    ],
-    "sharedAt": "2026-12-13T20:00:00.949Z"
-  },
-  {
-    "name": "Blumosa",
-    "brand": "Rosin Tech Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "69%",
-    "rating": 7.800000000000001,
-    "flavors": [
-      "Berry",
-      "Blueberry",
-      "Citrus",
-      "Earthy",
-      "Grapefruit",
-      "Orange",
-      "Sweet",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Linalool"
-    ],
-    "effects": [
-      "Creative",
-      "Focused",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-13T20:00:00.159Z"
-  },
-  {
-    "name": "Vaso de Fruta",
-    "brand": "Heritage Hash Co.",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Indica",
-    "potency": "68%",
-    "rating": 8.4,
-    "flavors": [
-      "Sharp Citrus",
-      "Spice",
-      "Sweet Melon",
-      "Tropical"
-    ],
-    "terpenes": [
-      "Myrcene",
-      "Limonene",
-      "Caryophyllene"
-    ],
-    "effects": [
-      "Calm",
-      "Creative",
-      "Energetic",
-      "Happy",
-      "Relaxed",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-12T21:39:43.746Z"
-  },
-  {
-    "name": "Strawberry Pop",
-    "brand": "Bryantist",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "65%",
-    "rating": 8.200000000000001,
-    "flavors": [
-      "Creamy",
-      "Earthy",
-      "Strawberry",
-      "Sweet"
-    ],
-    "terpenes": [],
-    "effects": [
-      "Calm",
-      "Focused",
-      "Happy",
-      "Relaxed",
-      "Sleepy",
-      "Aroused",
-      "Euphoric"
-    ],
-    "sharedAt": "2026-12-12T21:39:08.116Z"
-  },
-  {
-    "name": "Honey Banana Jam",
-    "brand": "Bryantist",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Indica",
-    "potency": "75%",
-    "rating": 8.3,
-    "flavors": [
-      "Banana",
-      "Earthy",
-      "Honey",
-      "Sweet"
-    ],
-    "terpenes": [
-      "β-Myrcene",
-      "δ-Limonene",
-      "β-Caryophyllene"
-    ],
-    "effects": [
-      "Calm",
-      "Creative",
-      "Happy",
-      "Relaxed",
-      "Sleepy",
-      "Uplifted",
-      "Body High",
-      "Euphoric",
-      "Heady"
-    ],
-    "sharedAt": "2026-12-12T21:38:57.293Z"
-  },
-  {
-    "name": "LMNO-Z · 710 Labs",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Sativa",
-    "potency": "64%",
-    "rating": 9.200000000000001,
-    "flavors": [
-      "Chemical",
-      "Citrus",
-      "Diesel",
-      "Earthy",
-      "Lemon",
-      "Pungent",
-      "Skunk"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Humulene"
-    ],
-    "effects": [
-      "Calm",
-      "Focused",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-10T05:44:18.343Z"
   },
   {
     "name": "Garlic juice #24",
