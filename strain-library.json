@@ -5949,6 +5949,26 @@
     "effects": []
   },
   {
+    "name": "Blue Dream If I Hated It Last Time",
+    "type": "",
+    "crosses": "Blueberry x OG Kush",
+    "terpenes": [
+      "Myrcene",
+      "Pinene",
+      "Caryophyllene"
+    ],
+    "flavors": [
+      "Berry",
+      "Sweet",
+      "Pine",
+      "Earthy",
+      "Pepper"
+    ],
+    "effects": [
+      "Energetic"
+    ]
+  },
+  {
     "name": "Blue Dream x Atomic Apple #13",
     "type": "",
     "crosses": "",
@@ -12237,6 +12257,29 @@
     ]
   },
   {
+    "name": "Cookies",
+    "type": "",
+    "crosses": "OG Kush x Durban Poison",
+    "terpenes": [
+      "Caryophyllene",
+      "Myrcene",
+      "Humulene"
+    ],
+    "flavors": [
+      "Sweet Baked Dough",
+      "Vanilla",
+      "Brown Sugar"
+    ],
+    "effects": [
+      "Happy Euphoria",
+      "Uplifted Mood",
+      "Mild Creative Focus",
+      "Heavy Full-Body Relaxation",
+      "Physical Calm",
+      "Strong Appetite Boost"
+    ]
+  },
+  {
     "name": "Cookies & Cream",
     "type": "",
     "crosses": "",
@@ -13508,6 +13551,30 @@
       "Relaxed",
       "Sleepy",
       "Euphoric"
+    ]
+  },
+  {
+    "name": "Diesel",
+    "type": "",
+    "crosses": "Sour Diesel x Chemdog x Super Skunk",
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene",
+      "Terpinolene",
+      "Humulene"
+    ],
+    "flavors": [
+      "Sour Citrus",
+      "Skunk",
+      "Earthy Musk",
+      "Peppery, Herbal"
+    ],
+    "effects": [
+      "Fast-Acting",
+      "Cerebral Buzz",
+      "Energetic",
+      "Creative"
     ]
   },
   {
@@ -16403,6 +16470,26 @@
       "Fuel"
     ],
     "effects": []
+  },
+  {
+    "name": "Florb Snizzle",
+    "type": "",
+    "crosses": "East Coast Sour Diesel × Shishkaberry",
+    "terpenes": [
+      "Myrcene",
+      "Caryophyllene",
+      "Limonene"
+    ],
+    "flavors": [
+      "Pungent Diesel",
+      "Earthiness",
+      "Wood"
+    ],
+    "effects": [
+      "Giggly",
+      "Talkative",
+      "Creative"
+    ]
   },
   {
     "name": "Florida Grapes",
@@ -27030,6 +27117,30 @@
     "effects": []
   },
   {
+    "name": "Infused Hash Hole Of Papaya",
+    "type": "",
+    "crosses": "Citral #13 x Ice #2",
+    "terpenes": [
+      "Myrcene",
+      "Limonene",
+      "Caryophyllene"
+    ],
+    "flavors": [
+      "Ripe Papaya",
+      "Sweet Mango",
+      "Juicy Tree Fruit",
+      "Warm, Spicy, Black-Pepper",
+      "Subtle Earthy And Herbal"
+    ],
+    "effects": [
+      "Calm",
+      "Happy",
+      "Slightly Euphoric",
+      "Heavy",
+      "Soothing Body High"
+    ]
+  },
+  {
     "name": "Insane OG",
     "type": "",
     "crosses": "",
@@ -33578,10 +33689,21 @@
   {
     "name": "Mango Banana #9",
     "type": "",
-    "crosses": "",
-    "terpenes": [],
-    "flavors": [],
-    "effects": []
+    "crosses": "SB 36 x Forbidden Banana F1",
+    "terpenes": [
+      "Caryophyllene"
+    ],
+    "flavors": [
+      "Citrus",
+      "Orange",
+      "Tropical",
+      "Mango",
+      "Banana"
+    ],
+    "effects": [
+      "Relaxed",
+      "Energetic"
+    ]
   },
   {
     "name": "Mango Banana #9 + Mega Peaches",
@@ -41807,6 +41929,28 @@
     "effects": []
   },
   {
+    "name": "Pineapple Express The Movie",
+    "type": "",
+    "crosses": "Big Bud x Hawaiian Skunk",
+    "terpenes": [
+      "Myrcene"
+    ],
+    "flavors": [
+      "Citrus",
+      "Mango",
+      "Pineapple",
+      "Sweet",
+      "Pine"
+    ],
+    "effects": [
+      "Uplifted",
+      "Energetic",
+      "Creative",
+      "Talkative",
+      "Giggly"
+    ]
+  },
+  {
     "name": "Pineapple Express x Blue Dream",
     "type": "",
     "crosses": "",
@@ -42912,6 +43056,29 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Pizza",
+    "type": "",
+    "crosses": "Schwartz Yogurt x SpaceBalls",
+    "terpenes": [
+      "Caryophyllene",
+      "Myrcene",
+      "Limonene"
+    ],
+    "flavors": [
+      "Pineapple",
+      "Sweet",
+      "Creamy",
+      "Pine",
+      "Earthy",
+      "Cheese"
+    ],
+    "effects": [
+      "Relaxed",
+      "Euphoric",
+      "Tingly"
+    ]
   },
   {
     "name": "Planet Dosi",
@@ -46573,6 +46740,21 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Same Thing I Rated Highest But",
+    "type": "",
+    "crosses": "",
+    "terpenes": [
+      "Myrcene",
+      "Linalool"
+    ],
+    "flavors": [],
+    "effects": [
+      "Relaxed",
+      "Energetic",
+      "Focused"
+    ]
   },
   {
     "name": "sand castles",
@@ -51637,6 +51819,30 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Sugar Breath",
+    "type": "Hybrid",
+    "crosses": "Dosidos x OGKB",
+    "terpenes": [
+      "Linalool",
+      "Limonene",
+      "Caryophyllene",
+      "Myrcene"
+    ],
+    "flavors": [
+      "Creamy",
+      "Floral",
+      "Gassy",
+      "OG",
+      "Sweet"
+    ],
+    "effects": [
+      "Calm",
+      "Dry Mouth",
+      "Relaxed",
+      "Sleepy"
+    ]
   },
   {
     "name": "sugar cane",

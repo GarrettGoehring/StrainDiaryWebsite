@@ -1,5 +1,70 @@
 [
   {
+    "name": "Sugar Breath",
+    "brand": "Baba Ku",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "84%",
+    "rating": 8.6,
+    "flavors": [
+      "Creamy",
+      "Floral",
+      "Gassy",
+      "OG",
+      "Sweet"
+    ],
+    "terpenes": [
+      "Linalool",
+      "Limonene",
+      "Caryophyllene",
+      "Myrcene"
+    ],
+    "effects": [
+      "Calm",
+      "Dry Mouth",
+      "Relaxed",
+      "Sleepy"
+    ],
+    "sharedAt": "2026-12-29T05:20:51.591Z"
+  },
+  {
+    "name": "The Rucker #1",
+    "brand": "710 Labs",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "69%",
+    "rating": 8.8,
+    "flavors": [
+      "Berry",
+      "Blueberry",
+      "Diesel",
+      "Earthy",
+      "Flowery",
+      "Lemon",
+      "Pine",
+      "Sweet",
+      "Tropical",
+      "Woody"
+    ],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Humulene"
+    ],
+    "effects": [
+      "Creative",
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Sleepy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-29T01:08:36.506Z"
+  },
+  {
     "name": "Zhem Pai",
     "brand": "Notorious Terpz",
     "form": "Concentrate",
@@ -379,42 +444,6 @@
       "Uplifted"
     ],
     "sharedAt": "2026-12-28T05:18:31.486Z"
-  },
-  {
-    "name": "The Rucker #1",
-    "brand": "710 Labs",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Hybrid",
-    "potency": "69%",
-    "rating": 8.8,
-    "flavors": [
-      "Berry",
-      "Blueberry",
-      "Diesel",
-      "Earthy",
-      "Flowery",
-      "Lemon",
-      "Pine",
-      "Sweet",
-      "Tropical",
-      "Woody"
-    ],
-    "terpenes": [
-      "Caryophyllene",
-      "Limonene",
-      "Humulene"
-    ],
-    "effects": [
-      "Creative",
-      "Energetic",
-      "Focused",
-      "Happy",
-      "Relaxed",
-      "Sleepy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-28T05:18:30.883Z"
   },
   {
     "name": "Chocolate Oranges #25",
