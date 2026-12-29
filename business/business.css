@@ -1,0 +1,74 @@
+/* Business pages only. Shared typography and colors come from preview.css and theme.css. */
+.business { --accent:#335d37; --surface:#fffdf7; --quiet:#505e53 }
+html[data-theme="dark"] .business { --accent:var(--lime); --surface:#11251a; --quiet:#bccbbe }
+.business :focus-visible { outline:3px solid var(--accent); outline-offset:4px }
+.business [hidden] { display:none }
+.business .biz-wrap { width:min(1200px,86%); margin:auto; padding:clamp(36px,6vw,96px) 0 }
+.business .biz-hero,.business .biz-grid,.business .manager-grid { display:grid; gap:20px }
+.business .biz-hero { grid-template-columns:1.13fr 1fr; gap:6%; align-items:center }
+.business .biz-hero > *, .business .manager-grid > * { min-width:0 }
+.business .biz-wrap h1 { font-size:clamp(38px,4.65vw,70px); line-height:1.07; text-wrap:balance }
+.business .biz-wrap h2 { font-size:clamp(30px,3.2vw,48px); line-height:1.13 }
+.business .biz-wrap h3 { margin:16px 0 0; font:800 23px/1.22 Manrope,sans-serif; letter-spacing:-.035em }
+.business .biz-wrap p { color:var(--quiet); line-height:1.65 }
+.business .biz-wrap .intro { font-size:clamp(17px,1.4vw,20px); max-width:60ch; margin:22px 0 30px }
+.business .return { display:inline-block; font-size:14px; margin:0 0 34px; color:var(--quiet); text-decoration:underline; text-underline-offset:4px }
+.business .biz-wrap .eyebrow { color:var(--accent); font-size:12px; letter-spacing:.14em; font-weight:800; text-transform:uppercase; margin:0 0 14px }
+.business .biz-actions,.business .biz-line { display:flex; align-items:center; gap:12px; flex-wrap:wrap }
+.business .biz-line { justify-content:space-between }
+.business .workspace :is(button,select),.business .biz-outline { background:transparent; color:inherit; border:1px solid var(--line); border-radius:28px; padding:12px 18px; min-height:44px; cursor:pointer }
+.business .workspace :is(button,select) { font:inherit; font-weight:700 }
+.business .workspace select { background:var(--surface); max-width:100% }
+.business .biz-wrap .biz-primary,.business .workspace button[aria-pressed="true"] { background:var(--lime); color:#102116; border:1px solid #719246 }
+.business .biz-wrap :is(.button,button,select):hover { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) }
+.business .academy { border:1px solid #44624a; border-radius:32px; padding:clamp(22px,3.2vw,46px); background:radial-gradient(ellipse at 88% 25%,#28583b,transparent 74%),#102d20; color:#f5f6e9 }
+.business .academy .eyebrow { margin-top:40px; color:var(--lime) }
+.business .academy h2 { font-size:clamp(28px,2.7vw,40px) }
+.business .tag { display:inline-block; font-size:12px; font-weight:700; padding:6px 12px; border-radius:22px; border:1px solid var(--line); color:var(--accent) }
+.business .academy .tag { background:var(--lime); color:#102116 }
+.business .records { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5%; max-width:490px; padding:34px 4px; container-type:inline-size }
+.business .records > div { display:grid; gap:10px; padding:8% 11%; border-radius:10px; background:#faf8ee; color:#163525; box-shadow:0 9px 20px #03160930; font-size:clamp(11px,3.6cqw,16px) }
+.business .records .package { transform:rotate(-3deg); background:#e1f1ba; border-top:10px solid #97b96a }
+.business .records .report { transform:rotate(3deg); border-top:10px solid #b0c5b9 }
+.business .records strong { font:800 clamp(19px,8.4cqw,42px)/1.1 Manrope,sans-serif; letter-spacing:-.04em }
+.business .records i { height:26px; background:repeating-linear-gradient(90deg,#163525 0 2px,transparent 2px 5px,#163525 5px 6px,transparent 6px 8px) }
+.business .report i { background:repeating-linear-gradient(#92aa99 0 2px,transparent 2px 8px) }
+.business #roadmap,.business .privacy-note { margin-top:clamp(52px,7vw,100px); border-top:1px solid var(--line); padding-top:48px }
+.business .biz-grid { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.business .biz-card { padding:clamp(22px,2.4vw,34px); background:var(--surface); border:1px solid var(--line); border-radius:24px }
+.business .biz-card p:last-child,.business .privacy-note p { margin-bottom:0 }
+.business .footer-adults { margin:0 auto 22px; padding:0 7vw; max-width:1440px; font-size:14px }
+.business .workspace { max-width:980px; padding-top:28px }
+.business .demo-head { border-bottom:1px solid var(--line); padding-bottom:22px; margin-bottom:26px }
+.business .workspace h1 { font-size:clamp(32px,4vw,48px) }
+.business .workspace h2 { margin-bottom:20px; font-size:clamp(26px,3vw,34px) }
+.business #views,.business .examples { margin-top:28px }
+.business .manager-grid { grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr)) }
+.business .roster { padding:0; list-style:none }
+.business .roster li { border-top:1px solid var(--line); padding:14px 0 }
+.business progress { width:100%; accent-color:#81af46 }
+.business .hint { margin-top:42px; font-size:14px }
+.business #notice { color:var(--accent); margin:20px 0 }
+.business .quiz { max-width:740px }
+.business fieldset { padding:18px; border:1px solid var(--line); border-radius:18px; margin:0 0 26px; min-width:0 }
+.business legend { padding:0 6px; font-weight:700; line-height:1.45 }
+.business fieldset label { display:flex; gap:10px; align-items:baseline; padding:14px 12px; background:var(--surface); border-radius:12px; margin:6px 0; cursor:pointer }
+.business fieldset label:has(:checked) { box-shadow:inset 0 0 0 2px var(--accent) }
+.business input { accent-color:#598139 }
+.business #feedback:not(:empty) { padding:18px; border-left:4px solid var(--accent); line-height:1.6; margin-bottom:24px }
+@media(max-width:960px) {
+  .business .biz-hero { grid-template-columns:1fr; gap:40px }
+  .business .biz-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .business .academy { max-width:580px }
+}
+@media(max-width:600px) {
+  .business .biz-wrap { width:90% }
+  .business .biz-grid { grid-template-columns:1fr }
+  .business .biz-hero .button { width:100% }
+  .business .workspace :is(button,select) { font-size:14px; padding:10px 13px }
+  .business .biz-actions { gap:8px }
+  .business .academy { padding:18px }
+  .business .records { gap:6% }
+  .business .academy small { font-size:11px }
+}
+@media(prefers-reduced-motion:reduce) { html:has(.business) { scroll-behavior:auto } }

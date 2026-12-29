@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academy training demo | Strain Diary Business</title>
+  <meta name="description" content="Practice matching a sample package to a lab report using fictional staff and records.">
+  <link rel="canonical" href="https://straindiary.com/business/demo/">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/preview.css">
+  <link rel="stylesheet" href="/theme.css">
+  
+  <link rel="stylesheet" href="/business/business.css">
+</head>
+<body class="business">
+  <main class="biz-wrap workspace">
+    <div class="biz-line demo-head">
+      <a class="brand" href="/business/"><img src="/assets/app-icon-small.webp" width="38" height="38" alt="">Strain Diary Business</a>
+      <span class="tag">Demo • Fictional data</span>
+    </div>
+    <a class="return" href="/business/">← Back to Business</a>
+    <div class="biz-line">
+      <h1>Harbor Demo</h1>
+      <div class="biz-actions">
+        <label>Demo role <select id="role"><option value="manager">Manager</option></select></label>
+        <button id="reset" type="button">Reset demo</button>
+      </div>
+    </div>
+    <div id="views" class="biz-actions" role="group" aria-label="Workspace sections">
+      <button type="button" data-view="Overview" aria-pressed="true">Overview</button>
+      <button type="button" data-view="Team" aria-pressed="false">Team</button>
+      <button type="button" data-view="Academy" aria-pressed="false">Academy</button>
+    </div>
+    <p id="notice" role="status"></p>
+    <section id="stage" tabindex="-1" aria-label="Workspace content">
+      <noscript>Enable JavaScript to try the interactive training demo.</noscript>
+    </section>
+    <template id="comparison">
+      <div class="records" role="group" aria-label="Sample records to compare">
+          <div class="package"><span>Package</span><strong>H-204</strong><i aria-hidden="true"></i><small>Batch ID</small></div>
+          <div class="report"><span>Lab report</span><strong>H-240</strong><i aria-hidden="true"></i><small>Batch ID</small></div>
+        </div>
+    </template>
+    <p class="hint">Practice only. Nothing is submitted. Refreshing the page clears this demo.</p>
+  </main>
+  <script src="/business/demo/demo.js"></script>
+</body>
+</html>
