@@ -54037,7 +54037,12 @@
     "name": "Toad Venom",
     "type": "",
     "crosses": "Animal Face x Sin Mintz",
-    "terpenes": [],
+    "terpenes": [
+      "Caryophyllene",
+      "Limonene",
+      "Myrcene",
+      "Humulene"
+    ],
     "flavors": [
       "Chemical",
       "Cheese",
@@ -54045,12 +54050,21 @@
       "Earthy",
       "Diesel",
       "Mint",
-      "Peach"
+      "Peach",
+      "Heavy Diesel Gas",
+      "Sharp Chemical Funk",
+      "Savory Cheese",
+      "Sweet Baked Cookie Dough",
+      "Cool Mint",
+      "Tart Sour-Lime"
     ],
     "effects": [
-      "Creative",
-      "Energetic",
-      "Relaxed"
+      "Cerebral",
+      "Euphoric",
+      "Head Rush",
+      "Mood Elevation",
+      "Giggliness",
+      "Creative Focus"
     ]
   },
   {
