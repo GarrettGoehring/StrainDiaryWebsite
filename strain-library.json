@@ -22508,7 +22508,9 @@
       "Caryophyllene Oxide",
       "α-Pinene",
       "Borneol",
-      "Camphene"
+      "Camphene",
+      "d-Limonene",
+      "β-Myrcene"
     ],
     "flavors": [
       "Grape",
@@ -22518,7 +22520,8 @@
     "effects": [
       "Relaxed",
       "Happy",
-      "Euphoric"
+      "Euphoric",
+      "Uplifted"
     ]
   },
   {
@@ -50981,6 +50984,34 @@
     "terpenes": [],
     "flavors": [],
     "effects": []
+  },
+  {
+    "name": "Strawberry dsl cookies",
+    "type": "Hybrid",
+    "crosses": "",
+    "terpenes": [
+      "Camphene",
+      "D-limonene",
+      "β myrcene",
+      "E-caryophyllene",
+      "Ocimenes",
+      "Alpha-pinene",
+      "Linalool",
+      "Beta pinene",
+      "Terpineol",
+      "Endo-Fenchyl Alcohol"
+    ],
+    "flavors": [
+      "Earthy",
+      "Fruit Cocktail",
+      "Gassy"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ]
   },
   {
     "name": "strawberry fields",

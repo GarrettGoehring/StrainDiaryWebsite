@@ -1,5 +1,97 @@
 [
   {
+    "name": "Strawberry dsl cookies",
+    "brand": "Private stock",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "72%",
+    "rating": 8.700000000000001,
+    "flavors": [
+      "Earthy",
+      "Fruit Cocktail",
+      "Gassy"
+    ],
+    "terpenes": [
+      "Camphene",
+      "D-limonene",
+      "β myrcene",
+      "E-caryophyllene",
+      "Ocimenes",
+      "Alpha-pinene",
+      "Linalool",
+      "Beta pinene",
+      "Terpineol",
+      "Endo-Fenchyl Alcohol"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-30T07:24:48.148Z"
+  },
+  {
+    "name": "Grape Gas",
+    "brand": "Ideal",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Indica",
+    "potency": "71%",
+    "rating": 9.200000000000001,
+    "flavors": [
+      "Diesel",
+      "Grape",
+      "Sweet"
+    ],
+    "terpenes": [
+      "β-Caryophyllene",
+      "d-Limonene",
+      "Linalool",
+      "β-Myrcene"
+    ],
+    "effects": [
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-30T07:09:57.842Z"
+  },
+  {
+    "name": "Liferaft #44",
+    "brand": "Private stock",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Sativa",
+    "potency": "74%",
+    "rating": 8.200000000000001,
+    "flavors": [
+      "Earthy",
+      "Fruit Cocktail",
+      "Gassy"
+    ],
+    "terpenes": [
+      "Camphene",
+      "D-limonene",
+      "β myrcene",
+      "E-caryophyllene",
+      "Ocimenes",
+      "Alpha-pinene",
+      "Linalool",
+      "Beta pinene",
+      "Terpineol",
+      "Endo-Fenchyl Alcohol"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-30T06:59:48.222Z"
+  },
+  {
     "name": "Lemon Burger",
     "brand": "Pistil Whip",
     "form": "Flower",
@@ -2556,39 +2648,6 @@
     ],
     "effects": [],
     "sharedAt": "2026-12-24T02:10:50.739Z"
-  },
-  {
-    "name": "Liferaft #44",
-    "brand": "Private stock",
-    "form": "Concentrate",
-    "extractType": "Live Rosin",
-    "type": "Sativa",
-    "potency": "74%",
-    "rating": 8.200000000000001,
-    "flavors": [
-      "Earthy",
-      "Fruit Cocktail",
-      "Gassy"
-    ],
-    "terpenes": [
-      "Camphene",
-      "D-limonene",
-      "β myrcene",
-      "E-caryophyllene",
-      "Ocimenes",
-      "Alpha-pinene",
-      "Linalool",
-      "Beta pinene",
-      "Terpineol",
-      "Endo-Fenchyl Alcohol"
-    ],
-    "effects": [
-      "Energetic",
-      "Focused",
-      "Happy",
-      "Uplifted"
-    ],
-    "sharedAt": "2026-12-16T03:32:34.734Z"
   },
   {
     "name": "Haul",
