@@ -50420,6 +50420,49 @@
     "effects": []
   },
   {
+    "name": "StarB OG",
+    "type": "Hybrid",
+    "crosses": "",
+    "terpenes": [],
+    "flavors": [
+      "Candy",
+      "Floral",
+      "Sweet"
+    ],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ]
+  },
+  {
+    "name": "Starboom 36 #1",
+    "type": "",
+    "crosses": "SB OG x '97 KC36",
+    "terpenes": [
+      "Caryophyllene",
+      "Myrcene",
+      "Limonene"
+    ],
+    "flavors": [
+      "Freshly Sliced Orange",
+      "Tropical Fruit",
+      "Creamy",
+      "Musky"
+    ],
+    "effects": [
+      "Uplifting",
+      "Euphoric",
+      "Boosts Mood",
+      "Focus",
+      "Creative Energy",
+      "Calm",
+      "Tingly Body Relaxation"
+    ]
+  },
+  {
     "name": "Starburst 36",
     "type": "",
     "crosses": "",

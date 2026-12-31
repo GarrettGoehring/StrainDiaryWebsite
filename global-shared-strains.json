@@ -1,5 +1,28 @@
 [
   {
+    "name": "StarB OG",
+    "brand": "Mountain Man Melts",
+    "form": "Concentrate",
+    "extractType": "Live Rosin",
+    "type": "Hybrid",
+    "potency": "50%",
+    "rating": 9,
+    "flavors": [
+      "Candy",
+      "Floral",
+      "Sweet"
+    ],
+    "terpenes": [],
+    "effects": [
+      "Energetic",
+      "Focused",
+      "Happy",
+      "Relaxed",
+      "Uplifted"
+    ],
+    "sharedAt": "2026-12-30T19:33:52.043Z"
+  },
+  {
     "name": "Strawberry dsl cookies",
     "brand": "Private stock",
     "form": "Concentrate",
